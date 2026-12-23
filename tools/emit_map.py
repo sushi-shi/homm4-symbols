@@ -254,10 +254,11 @@ def read_names(target, add, rows, syms):
 
     p = paths.maps(target, "asm-reviews.tsv")
     reviews = read_tsv(p) if os.path.exists(p) else []
+    linker = {q["demangled"]: q["mangled"] for q in syms.values() if q["demangled"]}
     for r in reviews:
         x = int(r["rva"], 16)
         if r["verdict"] in ("new", "changed"):
-            plain(x, r["name"], "C" if r["evidence"].startswith("described:") else "B", "read-" + r["verdict"], r["evidence"])
+            plain(x, linker.get(r["name"], r["name"]), "C" if r["evidence"].startswith("described:") else "B", "read-" + r["verdict"], r["evidence"])
             rows[x].update(demangled=r["name"], map_id=r["map_id"])
         if r["verdict"] in ("confirmed", "renamed"):
             note = r["evidence"] + (f"; shares its body with map {r['also']}" if r["also"] else "")
