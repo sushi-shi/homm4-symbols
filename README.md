@@ -5,6 +5,14 @@ leaked debug-build linker map (Oct 2002). Applies to IDA or Ghidra. Not a decomp
 
 ## Supported versions
 
+**Simplified Chinese 1.1** (`chs-1.1`)
+
+- All 22,296 functions decided; 12,431 named one by one from their code
+  ([`asm-reviews.tsv`](maps/chs-1.1/asm-reviews.tsv)), no symbol used twice
+- What became of each of the 49,062 game functions of the debug build, and who needed the inline ones first
+  ([`debug-functions.tsv`](maps/chs-1.1/debug-functions.tsv))
+- The best names in this repository. There is no Ghidra or IDA export for it yet.
+
 **Traditional Chinese 1.x** (`cht-1.x`)
 - `heroes4.exe` sha256: `e8c0ad0fac9e62bde8764761ec48bce387d0a92f1747eca9c6b79479b1f8d53f`
 - 19,319 functions (A 371 · B 32 · C 71 · D 18,845)

@@ -23,6 +23,14 @@ Everything below is only needed to regenerate `maps/<target>/`.
 | `reviews.tsv` | hash-bound review evidence; exact-identity vetoes and C caps run last, including after manual overrides |
 | `vftable-functions.tsv` / `.json` | structural function certificates and hashes of their executable, inputs, and checking code |
 
+Targets named by reading (`chs-1.1`) have these files instead of `names.tsv`:
+
+| File | What |
+|---|---|
+| `asm-reviews.tsv` | one verdict per function read: `confirmed` or `renamed` with its map symbol, `rejected` (no map symbol, or no function start), `unsure`; `also` lists other symbols that share the body; the evidence names something in the code |
+| `library-names.tsv` | library functions whose map symbol is only an import thunk, or that have none |
+| `debug-functions.tsv` | what became of every game function of the debug map: own code, shared code, or none; and who needed an inline function first |
+
 `name` is the mangled map name, except static-init routines, which get owner-based names.
 `target.json` also sets `address_tag` (currently `CHT_1`) for source address annotations.
 `map_id`/`map_va`/`obj` point back to the original symbol. `via` is empty for names taken straight
@@ -56,10 +64,33 @@ These tiers describe heuristic evidence, not measured name precision or manual a
 | | `evaluate.py` | accuracy report: vftable hierarchy, call-graph consistency, held-out `ret N`, stability |
 | map | `emit_map.py` | alignment + static-init pairs + vftables + RTTI descriptors + manual → `maps/<t>/names.tsv` |
 | | `vftable_functions.py` | executable + RTTI hierarchy + map declarations → checked virtual-function certificates |
+| chain | `chain.py` | exes → function pairs between neighbouring builds, `work/chain/` |
+| | `virtuals.py` | exe RTTI + map → virtual methods identified by override pattern, `work/<t>/virtuals.tsv` |
+| | `carry.py` | both of the above → `maps/<t>/chain-names.tsv` |
+| read | `facts.py` | exe → size, `ret N`, register arguments, calls and references of every function, `work/<t>/facts.pkl` |
+| | `libmatch.py` | COFF archives + exe → statically linked library functions, `work/<t>/libs.tsv` |
+| | `posterior.py` + `fb.c` | all of the above + accepted readings → a probability for every name, `work/<t>/{posterior,inline}.tsv` |
+| | `ghidra/DecompileAll.java` + `decomp_names.py` | Ghidra C of every function with the names known so far, `work/<t>/all.c` |
+| | `asmview.py` | everything known → reading packets, `work/<t>/packets/`; looks up single functions and names |
+| | `verdicts.py` | readers' verdict files → grades, and `maps/<t>/asm-reviews.tsv` |
+| | `inline_uses.py` | accepted names + map order → `maps/<t>/debug-functions.tsv` |
 | generate | `ghidra/ApplyNames.java` | names → Ghidra program `/<t>/heroes4_named`, packed to `work/<t>/heroes4_<t>.gzf` |
 | | `gen_ida.py` | names → `work/<t>/ida_apply.idc` (IDC, runs in IDA Free too) |
 | | `gen_structure.py` | symbols + names + function features → `src-structure/` (flat source inventories and coverage) |
 | infra | `paths.py`, `py` | project layout; offline nix Python with pefile+capstone |
+
+## Naming by reading
+
+Used for `chs-1.1`, where all 22,296 functions are decided: 12,431 names read from the code, no symbol used twice. The
+method and the evidence rules are in [READING.md](READING.md), the reader's task in [READER_BRIEF.md](READER_BRIEF.md).
+
+```
+facts.py, libmatch.py ─→ posterior.py ─→ asmview.py packets ─→ readers ─→ verdicts.py merge ─→ inline_uses.py
+                              ↑_____________________ accepted names __________________|
+```
+
+The guesses of `posterior.py` with p ≥ 0.9 were right for 97-99% of the functions read afterwards (96% in the last, hardest
+part). Some guesses were swapped on purpose to test the readers; `verdicts.py score` counts how many of those they noticed.
 
 ## Running
 

@@ -8,7 +8,11 @@ Put the names from a leaked **debug-build linker map** of HoMM4 onto **retail ex
 export Ghidra/IDA databases. Not a decompilation. Every emitted name carries a tier (A/B/C/D) and
 its evidence; never emit one without them.
 
-Hop chain: `map → cht-1.x` (structural, first pass done) → `gog-3.0` (release↔release, same
+**`chs-1.1` is the reference build:** its functions were named one by one from assembly and Ghidra C
+(`maps/chs-1.1/asm-reviews.tsv`, tools/README.md "Naming by reading"). Names for the other builds should come from it
+through function pairs (`chain.py`); the tier-D names of `cht-1.x` predate it and many are wrong.
+
+Older hop chain: `map → cht-1.x` (structural, first pass done) → `gog-3.0` (release↔release, same
 aligner, direct) → the community exe, if it patches `heroes4.exe` (unchecked).
 
 ## Environment
@@ -50,7 +54,10 @@ Planned: typed `this`-calls (an ECX=`this` call inside `C::m` must reach a metho
   a 2.2GS exe, likely the CHS Gathering Storm disc from a non-NWC shop (`C:\work\game`;
   NWC uses `C:\Work\…`). The debug exe and PDB were never found.
 - Format: segments, "Publics by Value", "Static symbols" (not globally sorted), `FIXUPS:` lines
-  (start rva + 32-bit deltas, 274,411 `.text` sites, no targets). Row:
+  (start rva + 32-bit deltas, no targets). They hold **every relocation site, calls included**, not
+  only absolute addresses: VC6 `/Od /GZ` output of the STL templates reproduces 241 of 300 map
+  functions with the same size and all the same site offsets (76 when calls are left out). A source
+  candidate built `/Od /GZ` can therefore be checked against the map. Row:
   `SSSS:OOOOOOOO name VA [f] [i] [lib:]obj`; always use the VA column. No sizes: `symbols.tsv`
   sizes are gaps, i.e. upper bounds.
 - 71,988 symbols, 585 game TUs in alphabetical link order. Functions: 9,469 plain, 32,923 inline,
@@ -62,7 +69,8 @@ Planned: typed `this`-calls (an ECX=`this` call inside `C::m` must reach a metho
 
 - **Link order preserved:** same TU order, same plain/static function order within each;
   `.CRT$XCU` strictly increasing. Library TUs differ (release LIBCMT/libcpmt).
-- **`/Gr`:** map `__cdecl` is release `__fastcall` (first two dword integral args in ECX/EDX,
+- **`/Gr` in the 1.x builds only** (CHT, CHS, RU 1.0, and the campaign editor); 2.2 to Complete use
+  the default convention. There, map `__cdecl` is release `__fastcall` (first two dword integral args in ECX/EDX,
   hidden return pointer first; callee pops the rest; modelled in `tools/sig.py`). Library code
   (zlib, comm_library, CRT) stays cdecl. Ctors of classes with virtual bases take a hidden int
   (extra `ret 4`).
@@ -81,16 +89,31 @@ Planned: typed `this`-calls (an ECX=`this` call inside `C::m` must reach a metho
   (per-build ordinal). Shapes verified under wine by `name_dyninit.py`. Map `.bss` order is not
   definition order.
 
+- **Back ends differ:** RU 1.0, CHS 1.1 (partly), US 2.2 and Complete are SP5 (8966); CHT 1.x is
+  9044, CHS 2.2GS and Polish 3.0 are 8799, CHT GS and WoW are RTM (8168). All are `/O2` with the
+  default CPU target. Names travel best between builds of one back end: CHT 1.x shares 2,694
+  identical bodies with Complete, US 2.2 shares 10,659.
+
+## Carrying names between builds
+
+- `chain.py` pairs functions of neighbouring builds (identical masked bodies, then callees, then
+  gaps in link order). It never reads names, RTTI or vftables. Separate routes agree on 99.5-99.9%.
+- `virtuals.py` identifies virtual methods by which classes override each slot. It never uses
+  order; 850 of 857 plain names on cht-1.x still fall in link order.
+- `carry.py` combines both into `maps/<target>/chain-names.tsv`. Its D names have a supported
+  function correspondence but an unreviewed source name. It is not merged into `names.tsv` yet.
+
 ## Open work
 
 - cht-1.x: ~1,800 unmatched plain functions; 6,900 tier-C names to review.
 - Name CRT/libcpmt with Ghidra Function ID (release LIBCMT).
 - Multi-name labels for ICF-folded functions; data labels (strings, RTTI, globals).
 - Propagate vftable slot names down the hierarchy to unmatched overrides.
-- GOG 3.0 needs the user's exe. Confirm community-version facts first (web search needs permission).
+- GOG 3.0 (sha256 `b7c2f6ca…`) is the same link as `complete-3.0`: `.rdata` and `.data` are identical, `.text` differs only in
+  GOG's patch at 0x8d3750 (cave 0x411114) and in stray `call [import]` bytes behind `ret`, left by the disc protection.
 - Complete DVD English `complete-3.0`: 9,808 RTTI descriptors + 1,354 primary vftables (A),
   and 4,823 functions (A 116 / B 30 / C 106 / D 4,571) after review closure and vftable recovery. The local
-  exe SHA-256 is recorded in `target.json`; GOG equivalence is unverified.
+  exe SHA-256 is recorded in `target.json`; GOG equivalence is checked (above).
   `source: cht-1.x` selects the release branch of `pipeline.sh`; `align.py --source cht-1.x`
   uses normalized assembly and the shared C core, not CHT static-init ordinal pairing.
   Raw correspondence checks and two withheld named slot warnings are documented in the README.
