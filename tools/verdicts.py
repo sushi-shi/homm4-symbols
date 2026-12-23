@@ -93,4 +93,10 @@ def merge(target):
 
 
 if __name__ == "__main__":
-    score(sys.argv[1], sys.argv[3:]) if sys.argv[2] == "score" else merge(sys.argv[1])
+    match sys.argv[1:]:
+        case [target, "score", *packets]:
+            score(target, packets)
+        case [target, "merge"]:
+            merge(target)
+        case _:
+            sys.exit(__doc__)

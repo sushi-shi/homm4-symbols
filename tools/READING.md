@@ -148,7 +148,7 @@ Complete has the two expansions: about four in five functions still have a map s
   all packets.
 - **Script actions** have other slots here: 3 read, 4 read_from_map, 5 write, 6 add_icons, 7 to 11 execute for global,
   army, object, town, hero (each with the execution context by reference), 12 finish_execute, which runs after the dialog.
-- **Merged bodies.** The linker keeps the first of several equal bodies, and that can be another one than in chs-1.1. The
+- **Merged bodies.** The linker keeps one of several equal bodies: usually the first, but not always, and not always the one kept in chs-1.1. The
   name that fits this place (obj, neighbours, table slot) goes into `map_id`, the old one into `also`.
 - `map::~map` calls `begin` (de90); `_Tree::~_Tree` does the same work without that call.
 - Do not invent when the purpose is unclear: `unsure`, with what the code does in the evidence.

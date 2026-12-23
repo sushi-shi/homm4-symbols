@@ -23,7 +23,7 @@ leaked debug-build linker map (Oct 2002). Applies to IDA or Ghidra. Not a decomp
 
 **Complete DVD, English 3.0WoW** (`complete-3.0`)
 - `heroes4.exe` sha256: `2eb82f32ab744ad7c272e32a950adcef3f20d8ab27572023f1084fd6519f61f2`
-- 22,454 of 24,611 functions (A 1,672 · B 12,164 · C 8,618): names carried from Simplified Chinese 1.1 through the builds between
+- 23,354 of 24,611 functions (A 3,246 · B 12,412 · C 7,696): names carried from Simplified Chinese 1.1 through the builds between
   them (B, C), being read one by one (A)
 - 2,621 vftables (A 1,777 · B 844), 9,808 RTTI descriptors (A)
 - [Executable SHA-256 identity](maps/complete-3.0/target.json). The GOG release (sha256 `b7c2f6ca…`) has the same

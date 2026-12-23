@@ -31,10 +31,13 @@ Named by reading: A read from the code, identical library bytes, or a thunk of s
 function named by its relocations or callers, static-init pieces; C a reader was unsure or the owner of a static is.
 """
 import argparse
+import bisect
+import collections
 import csv
 import hashlib
 import json
 import os
+import re
 import sys
 
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
@@ -158,10 +161,52 @@ def built_globals(target, source, rows):
     return out
 
 
+def place_template_statics(rows, syms):
+    """Correct the file of start-up functions for template statics (`X$tinit`): one stands behind its file's last function.
+
+        footprint.obj  | functions | $tinit |  font... would come before it: files are linked in alphabetical order
+        foreign_...obj | functions | $tinit |
+
+    More of them before the next known file belong to files without a known function: they get no file.
+    """
+    of = {r["sema"]: r["id"] for r in read_tsv(paths.symbols("dyninit.tsv")) if r["role"] == "tinit"}
+    stem = lambda o: o.removesuffix(".obj")
+    plain = [(x, stem(r["obj"])) for x, r in sorted(rows.items())
+             if r["kind"] == "func" and r["tier"] in "AB" and "$" not in r["name"] and r["map_id"]
+             and not syms[r["map_id"]]["lib"] and syms[r["map_id"]]["inline"] == syms[r["map_id"]]["static"] == "0"]
+    tails, last, back = [], [], []                            # the longest run in alphabetical order; the rest is misnamed
+    for i, (_, o) in enumerate(plain):
+        k = bisect.bisect_right(tails, o)
+        back.append(last[k - 1] if k else None)
+        tails[k:k + 1], last[k:k + 1] = [o], [i]
+    run, i = [], last[-1] if last else None
+    while i is not None:
+        run.append(plain[i]); i = back[i]
+    run.reverse()
+    log = collections.Counter()
+    taken = {r["name"] for r in rows.values() if r["kind"] == "func"}
+    for x, r in sorted(rows.items()):
+        m = re.fullmatch(r"(\w+)(\$tinit\d*)", r["name"]) if r["kind"] == "func" and r["tier"] != "A" else None
+        i = bisect.bisect_left(run, (x, ""))
+        if not m or not 0 < i < len(run) or run[i - 1][1] <= m[1] < run[i][1]:
+            continue
+        name = run[i - 1][1] + m[2]
+        if name in taken:
+            if not re.fullmatch(r"xcu\d+", m[1]):
+                r.update(name=m[2], demangled="", tier="C", method="dyninit-place", map_id="", map_va="", obj="",
+                         evidence=f"its file lies between {run[i - 1][1]} and {run[i][1]}")
+                log["left without a file"] += 1
+            continue
+        taken.add(name)
+        i = of.get(name, "")
+        r.update(name=name, demangled="", tier="C", method="dyninit-place", map_id=i, map_va=syms[i]["va"] if i else "",
+                 obj=syms[i]["obj"] if i else "", evidence=f"stands behind the last function of {name.partition('$')[0]}")
+        log["named for the file they stand behind"] += 1
+    print("start-up functions:", dict(log), file=sys.stderr)
+
+
 def read_names(target, add, rows, syms):
     """Function names of a target whose code was read (tools/README.md, "Naming by reading")."""
-    import re
-
     import asmview
     import virtuals
     os.environ["HOMM4_NO_CONTROLS"] = "1"
@@ -243,6 +288,7 @@ def read_names(target, add, rows, syms):
     for x in V.F:                                    # start-up and exit routines without a map partner: role and owner only
         if x not in rows and x in V.static:
             plain(x, V.static[x], "C", "dyninit-role", "start-up or exit routine; no single map symbol fits")
+    place_template_statics(rows, syms)
     left = [x for x in V.F if x not in rows]
     no = {int(r["rva"], 16) for r in reviews if r["verdict"] == "rejected"}
     print(f"{len(V.F)} functions; without a name {len(left)}, of these {len(no & set(left))} have none in the map by a reader's verdict",

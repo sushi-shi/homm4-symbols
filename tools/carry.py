@@ -117,12 +117,17 @@ class Build:
             for y in ys:
                 self.callers[y].add(x)
         self.vars = {x: [a for a in f["refs"] if self.variable(a)] for x, f in self.F.items()}
+        self.stores = {x: frozenset(self.at[a] for a in f["refs"] if a in self.at) for x, f in self.F.items()}
 
     @functools.lru_cache(None)
-    def ops(self, x):
-        """The first instructions without operands (and without the filler between functions)."""
+    def code(self, x):
+        """The first instructions without operands (and without the filler between functions); offsets of the members used."""
         md = capstone.Cs(capstone.CS_ARCH_X86, capstone.CS_MODE_32)
-        return [i[2] for i in md.disasm_lite(self.img[x:x + min(self.F[x]["size"], 1500)], x) if i[2] not in ("nop", "int3")]
+        code = [i[2:] for i in md.disasm_lite(self.img[x:x + min(self.F[x]["size"], 1500)], x) if i[2] not in ("nop", "int3")]
+        return [op for op, _ in code], [int(d, 0) for _, a in code for d in re.findall(r"\[e(?:[abcd]x|[sd]i) \+ (0x[0-9a-f]+|\d+)\]", a)]
+
+    def ops(self, x):
+        return self.code(x)[0]
 
     @staticmethod
     def key(cls):
@@ -172,8 +177,21 @@ def globals_of(S, T, pairs):
     return {u: c.most_common(1)[0][0] for u, c in votes.items() if c.most_common(1)[0][1] >= max(3, .8 * sum(c.values()))}
 
 
+def members_of(S, T, pairs):
+    """{(class, offset): offset here}: members move when a class grows, but all methods of a class agree where to."""
+    votes = collections.defaultdict(collections.Counter)
+    for x, y in pairs.items():
+        if x in S.scope and (likeness(S, T, x, y) or 0) > .9:
+            a, b = S.code(x)[1], T.code(y)[1]
+            if len(a) == len(b):
+                for u, v in set(zip(a, b)):
+                    votes[S.scope[x], u][v] += 1
+    return {u: c.most_common(1)[0][0] for u, c in votes.items() if c.most_common(1)[0][1] >= max(3, .8 * sum(c.values()))}
+
+
 def contradicted(S, T, pairs):
     """Pairs whose masked parts say something else."""
+    place = members_of(S, T, pairs)
     var, back = globals_of(S, T, pairs), {y: x for x, y in pairs.items()}
     bad = {}
     for x, y in pairs.items():
@@ -195,6 +213,12 @@ def contradicted(S, T, pairs):
         if here and there and not here & there:
             bad[x] = "has other callers"
             continue
+        a, b = S.code(x)[1], T.code(y)[1]
+        if x in S.scope and len(a) == len(b):
+            known = [(place[S.scope[x], u], v) for u, v in zip(a, b) if (S.scope[x], u) in place]
+            if 2 * sum(u != v for u, v in known) > len(known):
+                bad[x] = "uses other members"
+                continue
         a, b = S.F[x], T.F[y]
         good, wrong, other = 0, 0, []
         if len(a["refs"]) == len(b["refs"]):
@@ -236,20 +260,55 @@ def extend(S, T, pairs):
 
 
 def same_variables(S, T, pairs):
-    """Open functions that use the same variables and have the same instructions, one candidate on either side."""
+    """Open functions with the same variables, vftables and instructions, one candidate on either side."""
     var, taken = globals_of(S, T, pairs), set(pairs.values())
     here = collections.defaultdict(list)
     for y, vs in T.vars.items():
-        if vs and y not in taken:
-            here[frozenset(vs)].append(y)
+        if (vs or T.stores[y]) and y not in taken:
+            here[frozenset(vs), T.stores[y]].append(y)
     best = collections.defaultdict(list)
     for x, vs in S.vars.items():
-        if vs and x not in pairs and all(v in var for v in vs):
-            for y in here.get(frozenset(var[v] for v in vs), ()):
+        if (vs or S.stores[x]) and x not in pairs and all(v in var for v in vs):
+            for y in here.get((frozenset(var[v] for v in vs), S.stores[x]), ()):
                 if not other_arguments(S, T, x, y) and (l := likeness(S, T, x, y) or 0) >= .85:
                     best[x].append((l, y)); best[-y].append((l, x))
     clear = lambda c: len(c) == 1 or sorted(c)[-1][0] > sorted(c)[-2][0] + .04
     return {x: max(c)[1] for x, c in best.items() if x > 0 and clear(c) and clear(best[-max(c)[1]]) and max(best[-max(c)[1]])[1] == x}
+
+
+def twins(S, T, pairs, names):
+    """Methods of a class that differ only in the member they use, such as its setters: members keep their order.
+
+    Looked for between the counterparts of the file's functions before and after them; the place must say the same.
+    """
+    alike, here, order = collections.defaultdict(list), collections.defaultdict(list), sorted(S.F)
+    shape = lambda B, x: (tuple(B.code(x)[0]), len(B.code(x)[1]))
+    for x in S.scope:
+        if x in S.F and len(S.code(x)[0]) >= 5:
+            alike[shape(S, x), S.scope[x], names[x]["obj"]].append(x)
+    alike = {k: sorted(xs) for k, xs in alike.items() if len(xs) > 1}
+    shapes = {k for k, _, _ in alike}
+    for y in sorted(T.F):
+        if (k := shape(T, y)) in shapes:
+            here[k].append(y)
+
+    def beside(x, way, obj):
+        i = bisect.bisect_left(order, x) + way
+        for z in order[i:i + 12] if way > 0 else order[max(0, i - 11):i + 1][::-1]:
+            if z in pairs and z in names and names[z]["obj"] == obj:
+                return pairs[z]
+
+    out = {}
+    for (k, _, obj), xs in alike.items():
+        low, high = beside(xs[0], -1, obj), beside(xs[-1], 1, obj)
+        if low is None or high is None or not low < high < low + 0x8000:
+            continue
+        ys = [y for y in here[k] if low < y < high]
+        a, b = [S.code(x)[1] for x in xs], [T.code(y)[1] for y in ys]
+        ranks = [[sorted(m).index(o) for o in m] for m in (a, b)]
+        if ranks[0] == ranks[1] and len(set(ranks[0])) == len(xs):
+            out.update(zip(xs, ys))
+    return out
 
 
 def statics(T, target):
@@ -277,15 +336,17 @@ def statics(T, target):
 
 
 def fixed(target, names):
-    """Pairs that readers of the target decided: their map id leads back to the function of the source."""
+    """Pairs that readers of the target decided, by map id; and the functions they found to be new, which have none."""
     p = paths.maps(target, "asm-reviews.tsv")
     ids = collections.defaultdict(list)
     for x, r in names.items():
         if r["map_id"]:
             ids[r["map_id"]].append(x)
-    rows = [r for r in read_tsv(p) if r["verdict"] in ("confirmed", "renamed", "changed")] if os.path.exists(p) else []
+    all_rows = read_tsv(p) if os.path.exists(p) else []
+    rows = [r for r in all_rows if r["verdict"] in ("confirmed", "renamed", "changed")]
     count = collections.Counter(r["map_id"] for r in rows)
-    return {ids[r["map_id"]][0]: int(r["rva"], 16) for r in rows if len(ids[r["map_id"]]) == 1 and count[r["map_id"]] == 1}
+    pairs = {ids[r["map_id"]][0]: int(r["rva"], 16) for r in rows if len(ids[r["map_id"]]) == 1 and count[r["map_id"]] == 1}
+    return pairs, {int(r["rva"], 16) for r in all_rows if r["verdict"] == "new" and not r["map_id"]}
 
 
 def moved(pairs, p, names, merged):
@@ -309,15 +370,17 @@ def main(target, source, chain, *specs):
     S, T = Build(source), Build(target)
     names = {int(r["rva"], 16): r for r in read_tsv(paths.maps(source, "names.tsv")) if r["kind"] == "func"}
     S.free = {x for x, r in names.items() if r["demangled"] and "virtual" not in r["demangled"] and "deleting dtor" not in r["demangled"]}
+    S.scope = {x: re.sub(r"\(.*", "", r["demangled"].split("__thiscall ")[1]).rpartition("::")[0]
+               for x, r in names.items() if "__thiscall " in r["demangled"] and "`" not in r["demangled"]}
     S.members = {x for x, r in names.items() if "__thiscall" in r["demangled"]}
-    S.fixed = fixed(target, names)
+    S.fixed, unpaired = fixed(target, names)
     votes = routes(chain, specs)
     p = {}
     clear = lambda c: len(c) == 1 or c.most_common(2)[0][1] >= 3 and c.most_common(2)[1][1] == 1
     sure = one_to_one([(c.most_common(1)[0][1], x, c.most_common(1)[0][0]) for x, c in votes.items() if clear(c) and x in S.F and c.most_common(1)[0][0] in T.F])
     for x, y in sure.items():
         p[x] = 1.0 if votes[x][y] >= 3 and len(votes[x]) == 1 else .8
-    decided = set(S.fixed.values())
+    decided = set(S.fixed.values()) | unpaired
     sure = {**{x: y for x, y in sure.items() if y not in decided}, **S.fixed}
     p.update(dict.fromkeys(S.fixed, 1.0))
     p = {x: p[x] for x in sure}
@@ -332,19 +395,26 @@ def main(target, source, chain, *specs):
     weed()
     for level in range(12):
         new = [(sum(c.values()), x, c.most_common(1)[0][0]) for x, c in extend(S, T, pairs).items() if len(c) == 1]
-        got = one_to_one([(s, x, y) for s, x, y in new if x in S.F and y in T.F and alike(S, T, x, y, 2.5) and (x, y) not in barred])
+        got = one_to_one([(s, x, y) for s, x, y in new if x in S.F and y in T.F and alike(S, T, x, y, 2.5) and (x, y) not in barred and y not in unpaired])
         n = {x: s for s, x, _ in new}
         for x, y in got.items():
             pairs[x], p[x] = y, .8 if n[x] >= 2 else .6
         log["extended"] += len(got)
         weed()
-        also = {x: y for x, y in same_variables(S, T, pairs).items() if (x, y) not in barred}
+        also = {x: y for x, y in same_variables(S, T, pairs).items() if (x, y) not in barred and y not in unpaired}
         for x, y in also.items():
             pairs[x], p[x] = y, .8
         log["same variables"] += len(also)
         weed()
         if not got and not also:
             break
+    back = {y: x for x, y in pairs.items()}
+    for x, y in twins(S, T, pairs, names).items():
+        if x not in S.fixed and y not in decided and pairs.get(x) != y:
+            log["twins", "other" if x in pairs or y in back else "new"] += 1
+            if y in back and pairs.get(back[y]) == y:
+                pairs.pop(back[y]); p.pop(back[y])
+            pairs[x], p[x] = y, .8
     for x, y in pairs.items():
         if x not in S.fixed and (other_arguments(S, T, x, y) or (likeness(S, T, x, y) or 1) < .75):
             p[x] = .6
