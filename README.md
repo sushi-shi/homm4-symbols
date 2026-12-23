@@ -24,7 +24,8 @@ leaked debug-build linker map (Oct 2002). Applies to IDA or Ghidra. Not a decomp
 - `heroes4.exe` sha256: `2eb82f32ab744ad7c272e32a950adcef3f20d8ab27572023f1084fd6519f61f2`
 - 4,823 functions (A 116 · B 30 · C 106 · D 4,571), transferred by CHT ↔ Complete assembly comparison
 - 9,808 RTTI descriptors and 1,354 primary vftables (A)
-- [Executable SHA-256 identity](maps/complete-3.0/target.json); GOG equivalence is unverified
+- [Executable SHA-256 identity](maps/complete-3.0/target.json). The GOG release (sha256 `b7c2f6ca…`) has the same
+  code and data at the same addresses, apart from one patch and leftovers of the disc protection
 
 The names only fit these exact exes. Check yours with `sha256sum heroes4.exe`.
 
