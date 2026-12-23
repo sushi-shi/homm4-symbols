@@ -91,6 +91,10 @@ def propose(tables, bases, fam, names):
             places[x].append((c, o, k))
             if x in names and (m := method(names[x])):
                 votes[fam[c, o, k]][x] = m
+    for x, ps in places.items():
+        if len(fs := {fam[p] for p in ps}) > 1:              # equal bodies of several methods, merged under one name
+            for f in fs:
+                votes[f].pop(x, None)
     out = {}
     for x, ps in places.items():
         fams = {fam[p] for p in ps}
@@ -117,8 +121,8 @@ def main(target):
     for r in read_tsv(p) if os.path.exists(p) else ():
         x = int(r["rva"], 16)
         names.pop(x, None); known.pop(x, None)
-        if r["verdict"] in ("confirmed", "renamed", "new"):
-            names[x], known[x] = syms[r["map_id"]]["demangled"] if r["map_id"] else r["name"], r["map_id"]
+        if r["verdict"] in ("confirmed", "renamed", "changed", "new"):
+            names[x], known[x] = r["name"] or syms[r["map_id"]]["demangled"], r["map_id"]
     got = propose(tables, bases, fam, names)
     plain = lambda s: re.sub(r"(\.cpp)\d+", r"\1", re.sub(r"\b(?:class|struct|enum|union) ", "", s)).lower()
     by = collections.defaultdict(set)

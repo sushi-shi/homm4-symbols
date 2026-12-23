@@ -19,7 +19,8 @@ Routes compare code with its addresses masked, so all of them can swap two class
 A pair is dropped when the vtables it sits in or stores belong to other classes, when more of its texts and
 callees disagree than agree, or when a member function pops other arguments and has quite another size. Other
 arguments at a similar size are a changed signature: the pair stays, but only as a guess. So does a pair with less
-than three quarters of its instructions in common; below .6 it is dropped. What readers of the newer build
+than three quarters of its instructions in common; below .6 it is dropped. A pair also has to use the same variables and
+to share a caller. What readers of the newer build
 decided (maps/<target>/asm-reviews.tsv) stands, and helps to place its neighbours. The extension then finds the right partner. The lists are the calls of a function, the functions it hands to others (atexit), its vtables, and the start-up table.
 
   p 1.0  three or more routes, all ending at the same function
@@ -27,6 +28,7 @@ decided (maps/<target>/asm-reviews.tsv) stands, and helps to place its neighbour
   p 0.6  an extension that one place supports
 Only p 1.0 counts as proven (asmview.py ANCHOR); HELD of those are kept open so that readers measure them.
 """
+import bisect
 import collections
 import csv
 import difflib
@@ -97,6 +99,8 @@ class Build:
     def __init__(self, target):
         self.F = pickle.load(open(paths.work(target, "facts.pkl"), "rb"))
         self.img = bytes(pefile.PE(paths.exe(target), fast_load=True).get_memory_mapped_image())
+        s = next(s for s in pefile.PE(paths.exe(target), fast_load=True).sections if s.Name.rstrip(b"\0") == b".data")
+        self.data = s.VirtualAddress, s.VirtualAddress + s.Misc_VirtualSize
         go = lambda y: virtuals.follow_thunk(self.img, y)
         self.calls = {x: [go(y) for y in f["calls"] if y in self.F] for x, f in self.F.items()}
         self.gives = {x: [y for y in f["refs"] if y in self.F] for x, f in self.F.items()}
@@ -108,6 +112,11 @@ class Build:
             self.at[int(v["rva"], 16)] = k
             for y in slots:
                 self.within[y].add(k)
+        self.callers = collections.defaultdict(set)
+        for x, ys in self.calls.items():
+            for y in ys:
+                self.callers[y].add(x)
+        self.vars = {x: [a for a in f["refs"] if self.variable(a)] for x, f in self.F.items()}
 
     @functools.lru_cache(None)
     def ops(self, x):
@@ -119,6 +128,10 @@ class Build:
     def key(cls):
         """Class name without what changes from build to build: the case and time stamp of an anonymous namespace."""
         return re.sub(r"(\.cpp)\d+", r"\1", norm(cls)).lower()
+
+    def variable(self, a):
+        """An address in .data that is neither a text nor a vftable."""
+        return self.data[0] <= a < self.data[1] and a not in self.at and not self.text(a)
 
     def text(self, a):
         s = self.img[a:a + 60].split(b"\0")[0] if 0 < a < len(self.img) else b""
@@ -145,8 +158,23 @@ def alike(S, T, x, y, most):
     return 1 / most < (S.F[x]["size"] + 24) / (T.F[y]["size"] + 24) < most
 
 
+def globals_of(S, T, pairs):
+    """Variables of the source and their counterparts, by the votes of paired functions that name equally many.
+
+    Every std::map type has its own end node, for example, which tells the many equal tree functions apart.
+    """
+    votes = collections.defaultdict(collections.Counter)
+    for x, y in pairs.items():
+        a, b = S.vars[x], T.vars[y]
+        if a and len(a) == len(b) and (likeness(S, T, x, y) or 0) > .9:
+            for u, v in set(zip(a, b)):
+                votes[u][v] += 1
+    return {u: c.most_common(1)[0][0] for u, c in votes.items() if c.most_common(1)[0][1] >= max(3, .8 * sum(c.values()))}
+
+
 def contradicted(S, T, pairs):
     """Pairs whose masked parts say something else."""
+    var, back = globals_of(S, T, pairs), {y: x for x, y in pairs.items()}
     bad = {}
     for x, y in pairs.items():
         if x in S.fixed:
@@ -163,8 +191,12 @@ def contradicted(S, T, pairs):
         if other_arguments(S, T, x, y) and not alike(S, T, x, y, 1.6):
             bad[x] = "pops other arguments"
             continue
+        here, there = {pairs[c] for c in S.callers[x] if c in pairs}, {c for c in T.callers[y] if c in back}
+        if here and there and not here & there:
+            bad[x] = "has other callers"
+            continue
         a, b = S.F[x], T.F[y]
-        good = wrong = 0
+        good, wrong, other = 0, 0, []
         if len(a["refs"]) == len(b["refs"]):
             for u, v in zip(a["refs"], b["refs"]):
                 if u in S.at and v in T.at:
@@ -172,12 +204,17 @@ def contradicted(S, T, pairs):
                         bad[x] = "stores the vtable of another class"
                 elif S.text(u) and T.text(v):
                     good, wrong = good + (S.text(u) == T.text(v)), wrong + (S.text(u) != T.text(v))
+        if len(S.vars[x]) == len(T.vars[y]):
+            for u, v in zip(S.vars[x], T.vars[y]):
+                if u in var:
+                    good, wrong = good + (var[u] == v), wrong + (var[u] != v)
+                    other += [u] if var[u] != v else []
         if len(a["calls"]) == len(b["calls"]):
             for u, v in zip(S.calls[x], T.calls[y]):
                 if u in pairs:
                     good, wrong = good + (pairs[u] == v), wrong + (pairs[u] != v)
-        if wrong > good:
-            bad.setdefault(x, "texts or callees differ")
+        if wrong > good or other and wrong >= good:
+            bad.setdefault(x, "uses other variables" if other else "texts or callees differ")
     return bad
 
 
@@ -196,6 +233,23 @@ def extend(S, T, pairs):
             for u, v in set(gaps(a[0], b[0], pairs, taken)):
                 votes[u][v] += 2
     return votes
+
+
+def same_variables(S, T, pairs):
+    """Open functions that use the same variables and have the same instructions, one candidate on either side."""
+    var, taken = globals_of(S, T, pairs), set(pairs.values())
+    here = collections.defaultdict(list)
+    for y, vs in T.vars.items():
+        if vs and y not in taken:
+            here[frozenset(vs)].append(y)
+    best = collections.defaultdict(list)
+    for x, vs in S.vars.items():
+        if vs and x not in pairs and all(v in var for v in vs):
+            for y in here.get(frozenset(var[v] for v in vs), ()):
+                if not other_arguments(S, T, x, y) and (l := likeness(S, T, x, y) or 0) >= .85:
+                    best[x].append((l, y)); best[-y].append((l, x))
+    clear = lambda c: len(c) == 1 or sorted(c)[-1][0] > sorted(c)[-2][0] + .04
+    return {x: max(c)[1] for x, c in best.items() if x > 0 and clear(c) and clear(best[-max(c)[1]]) and max(best[-max(c)[1]])[1] == x}
 
 
 def statics(T, target):
@@ -235,13 +289,20 @@ def fixed(target, names):
 
 
 def moved(pairs, p, names, merged):
-    """Bodies that stand for several functions and lie among another file's functions than in the source.
+    """Bodies that stand for several functions and lie among another file's functions than in the source: {x: files here}.
 
     The linker keeps one copy of equal bodies, and a newer build may keep another one.
     """
     objs = [(y, names[x]["obj"]) for x, y in sorted(pairs.items(), key=lambda q: q[1]) if x in names and p[x] == 1]
-    near = {y: {o for _, o in objs[max(0, i - 6):i] + objs[i + 1:i + 7]} for i, (y, _) in enumerate(objs)}
-    return [x for x, y in pairs.items() if x in merged and x in names and names[x]["obj"] not in near.get(y, {names[x]["obj"]})]
+    at = [y for y, _ in objs]
+    out = {}
+    for x, y in pairs.items():
+        if x in merged and x in names:
+            i = bisect.bisect_left(at, y)
+            near = collections.Counter(o for a, o in objs[max(0, i - 6):i + 7] if a != y)
+            if near and names[x]["obj"] not in near:
+                out[x] = near
+    return out
 
 
 def main(target, source, chain, *specs):
@@ -277,17 +338,32 @@ def main(target, source, chain, *specs):
             pairs[x], p[x] = y, .8 if n[x] >= 2 else .6
         log["extended"] += len(got)
         weed()
-        if not got:
+        also = {x: y for x, y in same_variables(S, T, pairs).items() if (x, y) not in barred}
+        for x, y in also.items():
+            pairs[x], p[x] = y, .8
+        log["same variables"] += len(also)
+        weed()
+        if not got and not also:
             break
     for x, y in pairs.items():
         if x not in S.fixed and (other_arguments(S, T, x, y) or (likeness(S, T, x, y) or 1) < .75):
             p[x] = .6
         elif x not in S.fixed and x in names and "bitset<" in names[x]["demangled"]:
             p[x] = min(p[x], .8)                                   # sized by an enumeration, which a newer build may extend
-    also = {int(r["rva"], 16) for r in read_tsv(paths.maps(source, "asm-reviews.tsv")) if r["also"]}
-    for x in moved(pairs, p, names, also):
-        p[x] = min(p[x], .8) if x not in S.fixed else p[x]
-        log["merged body, now among another file's functions"] += 1
+    tips = paths.work(target, "leads.tsv")                 # a reader of another packet doubted these
+    doubted = {int(r["rva"], 16) for r in read_tsv(tips)} if os.path.exists(tips) else set()
+    p.update({x: min(p[x], .8) for x, y in pairs.items() if y in doubted and x not in S.fixed})
+    also = {int(r["rva"], 16): r["also"].split(",") for r in read_tsv(paths.maps(source, "asm-reviews.tsv")) if r["also"]}
+    syms = {s["id"]: s for s in read_tsv(paths.symbols("symbols.tsv"))}
+    for x, near in moved(pairs, p, names, also).items():
+        if x in S.fixed:
+            continue
+        p[x] = min(p[x], .8)
+        here = [i for i in also[x] if i in syms and syms[i]["obj"] in near]
+        log["merged body among another file's functions", "named for that file" if len(here) == 1 and near[syms[here[0]]["obj"]] > 2 else "old name"] += 1
+        if len(here) == 1 and near[syms[here[0]]["obj"]] > 2:
+            q = syms[here[0]]
+            names[x] = dict(names[x], name=q["mangled"], demangled=q["demangled"], map_id=q["id"], obj=q["obj"])
     rows = {y: (p[x], x, names[x]) for x, y in pairs.items() if x in names}
     can = sorted(y for y, (q, x, r) in rows.items() if q == 1 and r["method"] == "read")
     held = set(random.Random(20021224).sample(can, min(HELD, len(can))))

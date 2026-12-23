@@ -126,8 +126,8 @@ Complete has the two expansions: about four in five functions still have a map s
   build. Check that **this** code does it. The body may have grown: the same function with an expansion's
   additions keeps its name (say what was added). A different function in the same place is `renamed`, `new` or `rejected`.
 - `slot says ... (n votes, m against)`: the method whose table slot this function fills, from the named functions
-  in the same slot of related classes. With two votes or more and none against it was
-  right in 1,197 of 1,201 tests; the other four are small bodies merged with an unrelated function. Its class comes
+  in the same slot of related classes. It was right in
+  2,481 of 2,485 tests, with one vote too; the other four are small bodies merged with an unrelated function. Its class comes
   from the exe's own type data. Take it, but look at the body.
 - **`changed`**: the function of map symbol `map_id`, but its signature or class is another one now. `name` holds the
   new declaration, `evidence` says what changed. Typical cases:
