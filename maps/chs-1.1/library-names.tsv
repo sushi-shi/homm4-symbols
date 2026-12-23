@@ -1,0 +1,18 @@
+rva	map_id	name	evidence
+44e470	40912	??3@YAXPAX@Z	SmartHeap static library; the map links the DLL and lists the import thunk; also _free (40928)
+44ed00	40923	_MemInitDefaultPool@0	creates the default pool a1cce4 once under the library lock and returns it
+450950	40930	__expand	SmartHeap static library; the map lists the import thunk
+450980	40931	__heapadd	SmartHeap static library; the map lists the import thunk
+450990	40934	__heapwalk	SmartHeap static library; the map lists the import thunk
+450a20	40935	__heapused	SmartHeap static library; the map lists the import thunk
+450a50	40936	__heapmin	SmartHeap static library; the map lists the import thunk
+450a80	40932	__heapchk	SmartHeap static library; the map lists the import thunk
+450aa0	40933	__heapset	SmartHeap static library; the map lists the import thunk
+44e4b0		MemPoolWalk	not in the map; recognised as SmartHeap API
+44eec0		MemPoolPreAllocate	not in the map; recognised as SmartHeap API
+44f930		MemAllocPtr	not in the map; recognised as SmartHeap API
+44fee0		MemFreePtr	not in the map; recognised as SmartHeap API
+4500b0		MemReAllocPtr	not in the map; recognised as SmartHeap API
+450760		MemSizePtr	not in the map; recognised as SmartHeap API
+450ab0		shi_New	not in the map; recognised as SmartHeap API
+450df0		MemDefaultErrorHandler	not in the map; recognised as SmartHeap API

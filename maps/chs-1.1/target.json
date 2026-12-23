@@ -1,0 +1,8 @@
+{
+  "id": "chs-1.1",
+  "exe": "binaries/chs-1.1/heroes4.exe",
+  "sha256": "749411d9854988cbdf6e4a6d3d9b67fe9bb517cf95c32840e6eb6957bb7f3c18",
+  "version": "Simplified Chinese 1.1 retail, PE linked 2002-07-04",
+  "image_base": "0x400000",
+  "funclets_rva": "4707d0"
+}
