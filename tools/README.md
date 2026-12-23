@@ -23,7 +23,7 @@ Everything below is only needed to regenerate `maps/<target>/`.
 | `reviews.tsv` | hash-bound review evidence; exact-identity vetoes and C caps run last, including after manual overrides |
 | `vftable-functions.tsv` / `.json` | structural function certificates and hashes of their executable, inputs, and checking code |
 
-Targets named by reading (`chs-1.1`) have these files instead of `names.tsv`:
+Targets named by reading (`chs-1.1`) take the function names in `names.tsv` from these files, not from an alignment:
 
 | File | What |
 |---|---|

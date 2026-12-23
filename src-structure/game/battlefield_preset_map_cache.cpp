@@ -1,24 +1,24 @@
 // battlefield_preset_map_cache.cpp — generated source carcass, not a buildable reconstruction.
 // Source [B]: inferred .cpp basename from map object; extension not recorded
-// Target: cht-1.x; sha256=e8c0ad0fac9e62bde8764761ec48bce387d0a92f1747eca9c6b79479b1f8d53f
-// Accounted 44/69 (A:30 B:2 C:0); unaccounted 25; skipped std 1.
+// Target: chs-1.1; sha256=749411d9854988cbdf6e4a6d3d9b67fe9bb517cf95c32840e6eb6957bb7f3c18
+// Accounted 46/69 (A:42 B:4 C:0); unaccounted 23; skipped std 1.
 // Debug signatures; arg_N names are synthetic. Bodies and initial values are unavailable.
 // map:N identifies ../symbols.tsv map_id (full signatures, evidence, and address provenance).
-// VA_CHT_1/DATA_CHT_1: absolute VAs; confidence: A/B/C. Pointer-chain evidence uses RVAs.
+// VA_CHS_1_1/DATA_CHS_1_1: absolute VAs; confidence: A/B/C. Pointer-chain evidence uses RVAs.
 
 #include "../va.h"
 
 // === .text (35 symbols) ===
 
-// name:A; map symbol; map:17559
-VA_CHT_1(UNACCOUNTED, UNKNOWN_SIZE)
+// confidence:A; read; returns "battlefield_preset_map"; slot 3 of the resource cache subobject of t_battlefield_preset_map_cache_data; map:17559
+VA_CHS_1_1(0x0056cdd0, 0x6)
 char const* t_battlefield_preset_map_cache_data::get_prefix() const
 {
     // Body unavailable.
 }
 
-// confidence:D; align-order; retn,stable,vslot;review-status=unreviewed;classification=D:not-a-best-guess; map:17560
-VA_CHT_1(0x00567ea0, 0x88)
+// confidence:A; read; reads a local t_battlefield_preset_map from the streambuf, then news a 0x20-byte t_battlefield_preset_map_in_game from it; slot 5 of the cache data; map:17560
+VA_CHS_1_1(0x0056cde0, 0x88)
 t_battlefield_preset_map_in_game* t_battlefield_preset_map_cache_data::do_read(
     std::basic_streambuf<char, std::char_traits<char>>& arg_0,
     t_progress_handler* arg_1
@@ -27,51 +27,51 @@ t_battlefield_preset_map_in_game* t_battlefield_preset_map_cache_data::do_read(
     // Body unavailable.
 }
 
-// confidence:D; align-order; retn,stable,vptr;review-status=unreviewed;classification=D:not-a-best-guess; map:17561
-VA_CHT_1(0x00567f30, 0xc4)
+// confidence:A; read; stores vftable t_battlefield_preset_map_cache, news 0x48-byte t_battlefield_preset_map_cache_data with the string argument and counts it into +4; map:17561
+VA_CHS_1_1(0x0056ce70, 0xc4)
 t_battlefield_preset_map_cache::t_battlefield_preset_map_cache(std::string const& arg_0)
 {
     // Body unavailable.
 }
 
-// confidence:D; dyninit-tinit; owner-conf-B;review-status=unreviewed;classification=D:not-a-best-guess; map:69033; name:B (dyninit; see ledger)
-VA_CHT_1_COMPGEN(0x00568290, 0x20, STATIC_INIT_DISPATCH, battlefield_preset_map_cache)
+// confidence:B; dyninit-tinit; owner-conf-B; map:69033; name:B (dyninit; see ledger)
+VA_CHS_1_1_COMPGEN(0x0056d1f0, 0x20, STATIC_INIT_DISPATCH, battlefield_preset_map_cache)
 
-// confidence:D; align-band; retn,stable,vslot;review-status=unreviewed;classification=D:not-a-best-guess; map:17562
-VA_CHT_1_COMPGEN(0x00568000, 0x1e, VECTOR_DELETING_DTOR, t_battlefield_preset_map_cache)
+// name:A; map symbol; map:17562
+VA_CHS_1_1_COMPGEN(UNACCOUNTED, UNKNOWN_SIZE, VECTOR_DELETING_DTOR, t_battlefield_preset_map_cache)
 
-// name:A; map symbol; map:17563
-VA_CHT_1_COMPGEN(UNACCOUNTED, UNKNOWN_SIZE, SCALAR_DELETING_DTOR, t_battlefield_preset_map_cache)
+// confidence:A; read; slot 0 of t_battlefield_preset_map_cache and of its abstract cache: calls the destructor 16cf60, deletes on bit 0; shares its body with map 17562,17581,17582; map:17563
+VA_CHS_1_1_COMPGEN(0x0056cf40, 0x1e, SCALAR_DELETING_DTOR, t_battlefield_preset_map_cache)
 
-// name:A; map symbol; map:17564
-VA_CHT_1(UNACCOUNTED, UNKNOWN_SIZE)
+// confidence:A; read; destructor called by the cache's deleting dtor and by the atexit stubs of the static caches: stores the abstract cache vftable and releases the counted data at +4; shares its body with map 17570; map:17564
+VA_CHS_1_1(0x0056cf60, 0x1d)
 t_battlefield_preset_map_cache::~t_battlefield_preset_map_cache()
 {
     // Body unavailable.
 }
 
 // name:A; map symbol; map:17565
-VA_CHT_1(UNACCOUNTED, UNKNOWN_SIZE)
+VA_CHS_1_1(UNACCOUNTED, UNKNOWN_SIZE)
 t_battlefield_preset_map_cache_data::t_battlefield_preset_map_cache_data(std::string const& arg_0)
 {
     // Body unavailable.
 }
 
-// confidence:D; align-band; retn,stable,vslot;review-status=unreviewed;classification=D:not-a-best-guess; map:17566
-VA_CHT_1_COMPGEN(0x00568040, 0x1e, SCALAR_DELETING_DTOR, t_battlefield_preset_map_cache_data)
+// name:A; map symbol; map:17566
+VA_CHS_1_1_COMPGEN(UNACCOUNTED, UNKNOWN_SIZE, SCALAR_DELETING_DTOR, t_battlefield_preset_map_cache_data)
 
-// name:A; map symbol; map:17567
-VA_CHT_1_COMPGEN(UNACCOUNTED, UNKNOWN_SIZE, VECTOR_DELETING_DTOR, t_battlefield_preset_map_cache_data)
+// confidence:A; read; slot 0 of t_battlefield_preset_map_cache_data: calls its destructor 16cfa0, deletes on bit 0; shares its body with map 17566; map:17567
+VA_CHS_1_1_COMPGEN(0x0056cf80, 0x1e, VECTOR_DELETING_DTOR, t_battlefield_preset_map_cache_data)
 
-// name:A; map symbol; map:17568
-VA_CHT_1(UNACCOUNTED, UNKNOWN_SIZE)
+// confidence:A; read; called by the t_battlefield_preset_map_cache_data deleting dtor 16cf80: deletes the data at +0x44, frees the name, releases the file, destroys t_cache_base and the lock; map:17568
+VA_CHS_1_1(0x0056cfa0, 0xd7)
 t_battlefield_preset_map_cache_data::~t_battlefield_preset_map_cache_data()
 {
     // Body unavailable.
 }
 
 // name:A; map symbol; map:17569
-VA_CHT_1(UNACCOUNTED, UNKNOWN_SIZE)
+VA_CHS_1_1(UNACCOUNTED, UNKNOWN_SIZE)
 t_abstract_cache<t_battlefield_preset_map_in_game>::t_abstract_cache<t_battlefield_preset_map_in_game>(
     t_abstract_cache_data<t_battlefield_preset_map_in_game>* arg_0
 )
@@ -79,15 +79,15 @@ t_abstract_cache<t_battlefield_preset_map_in_game>::t_abstract_cache<t_battlefie
     // Body unavailable.
 }
 
-// confidence:D; align-band; retn,stable,vptr;review-status=unreviewed;classification=D:not-a-best-guess; map:17570
-VA_CHT_1(0x00568020, 0x1d)
+// name:A; map symbol; map:17570
+VA_CHS_1_1(UNACCOUNTED, UNKNOWN_SIZE)
 t_abstract_cache<t_battlefield_preset_map_in_game>::~t_abstract_cache<t_battlefield_preset_map_in_game>()
 {
     // Body unavailable.
 }
 
 // name:A; map symbol; map:17571
-VA_CHT_1(UNACCOUNTED, UNKNOWN_SIZE)
+VA_CHS_1_1(UNACCOUNTED, UNKNOWN_SIZE)
 void t_abstract_cache<t_battlefield_preset_map_in_game>::set(
     t_abstract_cache_data<t_battlefield_preset_map_in_game>* arg_0
 )
@@ -96,7 +96,7 @@ void t_abstract_cache<t_battlefield_preset_map_in_game>::set(
 }
 
 // name:A; map symbol; map:17572
-VA_CHT_1(UNACCOUNTED, UNKNOWN_SIZE)
+VA_CHS_1_1(UNACCOUNTED, UNKNOWN_SIZE)
 t_abstract_resource_cache_data<t_battlefield_preset_map_in_game>::t_abstract_resource_cache_data<t_battlefield_preset_map_in_game>(
     std::string const& arg_0
 )
@@ -104,8 +104,8 @@ t_abstract_resource_cache_data<t_battlefield_preset_map_in_game>::t_abstract_res
     // Body unavailable.
 }
 
-// confidence:D; align-band; retn,stable,vptr;review-status=unreviewed;classification=D:not-a-best-guess; map:17573
-VA_CHT_1(0x00568130, 0x49)
+// confidence:A; read; stores vftable t_abstract_cache_data<t_battlefield_preset_map_in_game>, destroys the lock at +8, ends on vftable t_counted_object; map:17573
+VA_CHS_1_1(0x0056d080, 0x49)
 t_abstract_cache_data<t_battlefield_preset_map_in_game>::~t_abstract_cache_data<t_battlefield_preset_map_in_game>(
 
 )
@@ -113,8 +113,8 @@ t_abstract_cache_data<t_battlefield_preset_map_in_game>::~t_abstract_cache_data<
     // Body unavailable.
 }
 
-// confidence:D; align-band; retn,stable,vptr;review-status=unreviewed;classification=D:not-a-best-guess; map:17574
-VA_CHT_1(0x00568060, 0xcb)
+// confidence:A; read; destructor called by the t_abstract_resource_cache_data deleting dtor 16d0f0: stores that class's vftables, deletes +0x44, destroys t_cache_base and the abstract data; map:17574
+VA_CHS_1_1(0x0056d110, 0xd7)
 t_abstract_resource_cache_data<t_battlefield_preset_map_in_game>::~t_abstract_resource_cache_data<t_battlefield_preset_map_in_game>(
 
 )
@@ -123,21 +123,21 @@ t_abstract_resource_cache_data<t_battlefield_preset_map_in_game>::~t_abstract_re
 }
 
 // name:A; map symbol; map:17575
-VA_CHT_1(UNACCOUNTED, UNKNOWN_SIZE)
+VA_CHS_1_1(UNACCOUNTED, UNKNOWN_SIZE)
 int t_abstract_resource_cache_data<t_battlefield_preset_map_in_game>::get_load_cost()
 {
     // Body unavailable.
 }
 
 // name:A; map symbol; map:17576
-VA_CHT_1(UNACCOUNTED, UNKNOWN_SIZE)
+VA_CHS_1_1(UNACCOUNTED, UNKNOWN_SIZE)
 void t_abstract_resource_cache_data<t_battlefield_preset_map_in_game>::add_reference()
 {
     // Body unavailable.
 }
 
 // name:A; map symbol; map:17577
-VA_CHT_1(UNACCOUNTED, UNKNOWN_SIZE)
+VA_CHS_1_1(UNACCOUNTED, UNKNOWN_SIZE)
 t_battlefield_preset_map_in_game* t_abstract_resource_cache_data<t_battlefield_preset_map_in_game>::do_get(
     t_progress_handler* arg_0
 )
@@ -146,21 +146,21 @@ t_battlefield_preset_map_in_game* t_abstract_resource_cache_data<t_battlefield_p
 }
 
 // name:A; map symbol; map:17578
-VA_CHT_1(UNACCOUNTED, UNKNOWN_SIZE)
+VA_CHS_1_1(UNACCOUNTED, UNKNOWN_SIZE)
 void t_abstract_resource_cache_data<t_battlefield_preset_map_in_game>::release_memory()
 {
     // Body unavailable.
 }
 
 // name:A; map symbol; map:17579
-VA_CHT_1(UNACCOUNTED, UNKNOWN_SIZE)
+VA_CHS_1_1(UNACCOUNTED, UNKNOWN_SIZE)
 void t_abstract_resource_cache_data<t_battlefield_preset_map_in_game>::remove_reference()
 {
     // Body unavailable.
 }
 
 // name:A; map symbol; map:17580
-VA_CHT_1(UNACCOUNTED, UNKNOWN_SIZE)
+VA_CHS_1_1(UNACCOUNTED, UNKNOWN_SIZE)
 bool t_abstract_resource_cache_data<t_battlefield_preset_map_in_game>::read(
     std::basic_streambuf<char, std::char_traits<char>>& arg_0,
     t_progress_handler* arg_1
@@ -170,13 +170,13 @@ bool t_abstract_resource_cache_data<t_battlefield_preset_map_in_game>::read(
 }
 
 // name:A; map symbol; map:17581
-VA_CHT_1_COMPGEN(UNACCOUNTED, UNKNOWN_SIZE, VECTOR_DELETING_DTOR, "t_abstract_cache<t_battlefield_preset_map_in_game>")
+VA_CHS_1_1_COMPGEN(UNACCOUNTED, UNKNOWN_SIZE, VECTOR_DELETING_DTOR, "t_abstract_cache<t_battlefield_preset_map_in_game>")
 
 // name:A; map symbol; map:17582
-VA_CHT_1_COMPGEN(UNACCOUNTED, UNKNOWN_SIZE, SCALAR_DELETING_DTOR, "t_abstract_cache<t_battlefield_preset_map_in_game>")
+VA_CHS_1_1_COMPGEN(UNACCOUNTED, UNKNOWN_SIZE, SCALAR_DELETING_DTOR, "t_abstract_cache<t_battlefield_preset_map_in_game>")
 
 // name:A; map symbol; map:17583
-VA_CHT_1(UNACCOUNTED, UNKNOWN_SIZE)
+VA_CHS_1_1(UNACCOUNTED, UNKNOWN_SIZE)
 t_counted_ptr<t_abstract_cache_data<t_battlefield_preset_map_in_game>>::~t_counted_ptr<t_abstract_cache_data<t_battlefield_preset_map_in_game>>(
 
 )
@@ -184,20 +184,20 @@ t_counted_ptr<t_abstract_cache_data<t_battlefield_preset_map_in_game>>::~t_count
     // Body unavailable.
 }
 
-// confidence:D; align-band; retn,stable,vslot;review-status=unreviewed;classification=D:not-a-best-guess; map:17584
-VA_CHT_1_COMPGEN(0x00568180, 0x1e, VECTOR_DELETING_DTOR, "t_abstract_cache_data<t_battlefield_preset_map_in_game>")
+// name:A; map symbol; map:17584
+VA_CHS_1_1_COMPGEN(UNACCOUNTED, UNKNOWN_SIZE, VECTOR_DELETING_DTOR, "t_abstract_cache_data<t_battlefield_preset_map_in_game>")
 
-// name:A; map symbol; map:17585
-VA_CHT_1_COMPGEN(UNACCOUNTED, UNKNOWN_SIZE, SCALAR_DELETING_DTOR, "t_abstract_cache_data<t_battlefield_preset_map_in_game>")
+// confidence:B; anchor; virtual; map:17585
+VA_CHS_1_1_COMPGEN(0x0056d0d0, 0x1e, SCALAR_DELETING_DTOR, "t_abstract_cache_data<t_battlefield_preset_map_in_game>")
 
-// confidence:D; align-band; retn,stable,vslot;review-status=unreviewed;classification=D:not-a-best-guess; map:17586
-VA_CHT_1_COMPGEN(0x005681a0, 0x1e, SCALAR_DELETING_DTOR, "t_abstract_resource_cache_data<t_battlefield_preset_map_in_game>")
+// name:A; map symbol; map:17586
+VA_CHS_1_1_COMPGEN(UNACCOUNTED, UNKNOWN_SIZE, SCALAR_DELETING_DTOR, "t_abstract_resource_cache_data<t_battlefield_preset_map_in_game>")
 
-// name:A; map symbol; map:17587
-VA_CHT_1_COMPGEN(UNACCOUNTED, UNKNOWN_SIZE, VECTOR_DELETING_DTOR, "t_abstract_resource_cache_data<t_battlefield_preset_map_in_game>")
+// confidence:A; read; slot 0 of t_abstract_resource_cache_data<t_battlefield_preset_map_in_game>: calls 16d110, deletes on bit 0; shares its body with map 17586; map:17587
+VA_CHS_1_1_COMPGEN(0x0056d0f0, 0x1e, VECTOR_DELETING_DTOR, "t_abstract_resource_cache_data<t_battlefield_preset_map_in_game>")
 
-// confidence:D; align-band; retn,stable,vptr;review-status=unreviewed;classification=D:not-a-best-guess; map:17588
-VA_CHT_1(0x005681c0, 0xcb)
+// name:A; map symbol; map:17588
+VA_CHS_1_1(UNACCOUNTED, UNKNOWN_SIZE)
 t_abstract_cache_data<t_battlefield_preset_map_in_game>::t_abstract_cache_data<t_battlefield_preset_map_in_game>(
 
 )
@@ -206,7 +206,7 @@ t_abstract_cache_data<t_battlefield_preset_map_in_game>::t_abstract_cache_data<t
 }
 
 // name:A; map symbol; map:17589
-VA_CHT_1(UNACCOUNTED, UNKNOWN_SIZE)
+VA_CHS_1_1(UNACCOUNTED, UNKNOWN_SIZE)
 t_counted_ptr<t_abstract_cache_data<t_battlefield_preset_map_in_game>>::t_counted_ptr<t_abstract_cache_data<t_battlefield_preset_map_in_game>>(
     t_abstract_cache_data<t_battlefield_preset_map_in_game>* arg_0
 )
@@ -215,7 +215,7 @@ t_counted_ptr<t_abstract_cache_data<t_battlefield_preset_map_in_game>>::t_counte
 }
 
 // name:A; map symbol; map:17590
-VA_CHT_1(UNACCOUNTED, UNKNOWN_SIZE)
+VA_CHS_1_1(UNACCOUNTED, UNKNOWN_SIZE)
 t_counted_ptr<t_abstract_cache_data<t_battlefield_preset_map_in_game>>& t_counted_ptr<t_abstract_cache_data<t_battlefield_preset_map_in_game>>::operator=(
     t_abstract_cache_data<t_battlefield_preset_map_in_game>* arg_0
 )
@@ -223,116 +223,116 @@ t_counted_ptr<t_abstract_cache_data<t_battlefield_preset_map_in_game>>& t_counte
     // Body unavailable.
 }
 
-// confidence:D; align-order; stable;review-status=unreviewed;classification=D:not-a-best-guess; map:17591
-VA_CHT_1_COMPGEN(0x005682c0, 0x8, VECTOR_DELETING_DTOR, t_battlefield_preset_map_cache_data)
+// confidence:A; thunk; adjusts this by 0x10 and jumps to 16cf80; map:17591
+VA_CHS_1_1_COMPGEN(0x0056d210, 0x8, VECTOR_DELETING_DTOR, t_battlefield_preset_map_cache_data)
 
-// name:A; map symbol; map:17592
-VA_CHT_1_COMPGEN(UNACCOUNTED, UNKNOWN_SIZE, VECTOR_DELETING_DTOR, "t_abstract_resource_cache_data<t_battlefield_preset_map_in_game>")
+// confidence:A; thunk; adjusts this by 0x10 and jumps to 16d0f0; map:17592
+VA_CHS_1_1_COMPGEN(0x0056d220, 0x8, VECTOR_DELETING_DTOR, "t_abstract_resource_cache_data<t_battlefield_preset_map_in_game>")
 
 // === .rdata (7 symbols) ===
 
 // confidence:A; rtti-name; map:43703
-DATA_CHT_1_COMPGEN(0x008d7470, "const t_battlefield_preset_map_cache::`vftable'")
+DATA_CHS_1_1_COMPGEN(0x008e43a0, "const t_battlefield_preset_map_cache::`vftable'")
 
 // confidence:A; rtti-name; map:43704
-DATA_CHT_1_COMPGEN(0x008d7440, "const t_battlefield_preset_map_cache_data::`vftable'{for `t_abstract_resource_cache_base'}")
+DATA_CHS_1_1_COMPGEN(0x008e4370, "const t_battlefield_preset_map_cache_data::`vftable'{for `t_abstract_resource_cache_base'}")
 
 // confidence:B; rtti-order; map:43705
-DATA_CHT_1_COMPGEN(0x008d7424, "const t_battlefield_preset_map_cache_data::`vftable'{for `t_abstract_cache_data<t_battlefield_preset_map_in_game>'}")
+DATA_CHS_1_1_COMPGEN(0x008e4354, "const t_battlefield_preset_map_cache_data::`vftable'{for `t_abstract_cache_data<t_battlefield_preset_map_in_game>'}")
 
 // confidence:A; rtti-name; map:43706
-DATA_CHT_1_COMPGEN(0x008d7478, "const t_abstract_cache<t_battlefield_preset_map_in_game>::`vftable'")
+DATA_CHS_1_1_COMPGEN(0x008e43a8, "const t_abstract_cache<t_battlefield_preset_map_in_game>::`vftable'")
 
 // confidence:A; rtti-name; map:43707
-DATA_CHT_1_COMPGEN(0x008d7480, "const t_abstract_resource_cache_data<t_battlefield_preset_map_in_game>::`vftable'{for `t_abstract_resource_cache_base'}")
+DATA_CHS_1_1_COMPGEN(0x008e43b0, "const t_abstract_resource_cache_data<t_battlefield_preset_map_in_game>::`vftable'{for `t_abstract_resource_cache_base'}")
 
 // confidence:B; rtti-order; map:43708
-DATA_CHT_1_COMPGEN(0x008d7498, "const t_abstract_resource_cache_data<t_battlefield_preset_map_in_game>::`vftable'{for `t_abstract_cache_data<t_battlefield_preset_map_in_game>'}")
+DATA_CHS_1_1_COMPGEN(0x008e43c8, "const t_abstract_resource_cache_data<t_battlefield_preset_map_in_game>::`vftable'{for `t_abstract_cache_data<t_battlefield_preset_map_in_game>'}")
 
 // confidence:A; rtti-name; map:43709
-DATA_CHT_1_COMPGEN(0x008d7458, "const t_abstract_cache_data<t_battlefield_preset_map_in_game>::`vftable'")
+DATA_CHS_1_1_COMPGEN(0x008e4388, "const t_abstract_cache_data<t_battlefield_preset_map_in_game>::`vftable'")
 
 // === .rdata$r (22 symbols) ===
 
-// confidence:A; rtti-base-descriptor; type-name=.?AV?$t_abstract_cache@Vt_battlefield_preset_map_in_game@@@@;bcd=501028;pmd=0,-1,0;attributes=0;validated-hierarchy-link; map:50141
-DATA_CHT_1_COMPGEN(0x00901028, "t_abstract_cache<t_battlefield_preset_map_in_game>::`RTTI Base Class Descriptor at (0, -1, 0, 0)'")
+// confidence:A; rtti-base-descriptor; type-name=.?AV?$t_abstract_cache@Vt_battlefield_preset_map_in_game@@@@;bcd=50efd8;pmd=0,-1,0;attributes=0;validated-hierarchy-link; map:50141
+DATA_CHS_1_1_COMPGEN(0x0090efd8, "t_abstract_cache<t_battlefield_preset_map_in_game>::`RTTI Base Class Descriptor at (0, -1, 0, 0)'")
 
-// confidence:A; rtti-base-descriptor; type-name=.?AVt_battlefield_preset_map_cache@@;bcd=501040;pmd=0,-1,0;attributes=0;validated-hierarchy-link; map:50142
-DATA_CHT_1_COMPGEN(0x00901040, "t_battlefield_preset_map_cache::`RTTI Base Class Descriptor at (0, -1, 0, 0)'")
+// confidence:A; rtti-base-descriptor; type-name=.?AVt_battlefield_preset_map_cache@@;bcd=50eff0;pmd=0,-1,0;attributes=0;validated-hierarchy-link; map:50142
+DATA_CHS_1_1_COMPGEN(0x0090eff0, "t_battlefield_preset_map_cache::`RTTI Base Class Descriptor at (0, -1, 0, 0)'")
 
-// confidence:A; rtti-base-array-pointer; type-name=.?AVt_battlefield_preset_map_cache@@;vft=4d7470;col=501074;td=5951d0;chd=501064;offset=0;cdOffset=0;validated-hierarchy; map:50143
-DATA_CHT_1_COMPGEN(0x00901058, "t_battlefield_preset_map_cache::`RTTI Base Class Array'")
+// confidence:A; rtti-base-array-pointer; type-name=.?AVt_battlefield_preset_map_cache@@;vft=4e43a0;col=50f028;td=5ae500;chd=50f018;offset=0;cdOffset=0;validated-hierarchy; map:50143
+DATA_CHS_1_1_COMPGEN(0x0090f008, "t_battlefield_preset_map_cache::`RTTI Base Class Array'")
 
-// confidence:A; rtti-hierarchy-pointer; type-name=.?AVt_battlefield_preset_map_cache@@;vft=4d7470;col=501074;td=5951d0;chd=501064;offset=0;cdOffset=0;validated-hierarchy; map:50144
-DATA_CHT_1_COMPGEN(0x00901064, "t_battlefield_preset_map_cache::`RTTI Class Hierarchy Descriptor'")
+// confidence:A; rtti-hierarchy-pointer; type-name=.?AVt_battlefield_preset_map_cache@@;vft=4e43a0;col=50f028;td=5ae500;chd=50f018;offset=0;cdOffset=0;validated-hierarchy; map:50144
+DATA_CHS_1_1_COMPGEN(0x0090f018, "t_battlefield_preset_map_cache::`RTTI Class Hierarchy Descriptor'")
 
-// confidence:A; rtti-col-pointer; type-name=.?AVt_battlefield_preset_map_cache@@;vft=4d7470;col=501074;td=5951d0;chd=501064;offset=0;cdOffset=0;validated-hierarchy; map:50145
-DATA_CHT_1_COMPGEN(0x00901074, "const t_battlefield_preset_map_cache::`RTTI Complete Object Locator'")
+// confidence:A; rtti-col-pointer; type-name=.?AVt_battlefield_preset_map_cache@@;vft=4e43a0;col=50f028;td=5ae500;chd=50f018;offset=0;cdOffset=0;validated-hierarchy; map:50145
+DATA_CHS_1_1_COMPGEN(0x0090f028, "const t_battlefield_preset_map_cache::`RTTI Complete Object Locator'")
 
-// confidence:A; rtti-col-pointer; type-name=.?AVt_battlefield_preset_map_cache_data@@;vft=4d7440;col=5010c0;td=5952a4;chd=501144;offset=16;cdOffset=0;validated-hierarchy; map:50146
-DATA_CHT_1_COMPGEN(0x009010c0, "const t_battlefield_preset_map_cache_data::`RTTI Complete Object Locator'{for `t_abstract_resource_cache_base'}")
+// confidence:A; rtti-col-pointer; type-name=.?AVt_battlefield_preset_map_cache_data@@;vft=4e4370;col=50f040;td=5ae588;chd=50f0b0;offset=16;cdOffset=0;validated-hierarchy; map:50146
+DATA_CHS_1_1_COMPGEN(0x0090f040, "const t_battlefield_preset_map_cache_data::`RTTI Complete Object Locator'{for `t_abstract_resource_cache_base'}")
 
-// confidence:A; rtti-base-descriptor; type-name=.?AV?$t_abstract_cache_data@Vt_battlefield_preset_map_in_game@@@@;bcd=5010d4;pmd=0,-1,0;attributes=0;validated-hierarchy-link; map:50147
-DATA_CHT_1_COMPGEN(0x009010d4, "t_abstract_cache_data<t_battlefield_preset_map_in_game>::`RTTI Base Class Descriptor at (0, -1, 0, 0)'")
+// confidence:A; rtti-base-descriptor; type-name=.?AV?$t_abstract_cache_data@Vt_battlefield_preset_map_in_game@@@@;bcd=50f0d8;pmd=0,-1,0;attributes=0;validated-hierarchy-link; map:50147
+DATA_CHS_1_1_COMPGEN(0x0090f0d8, "t_abstract_cache_data<t_battlefield_preset_map_in_game>::`RTTI Base Class Descriptor at (0, -1, 0, 0)'")
 
-// confidence:A; rtti-base-descriptor; type-name=.?AV?$t_abstract_resource_cache_data@Vt_battlefield_preset_map_in_game@@@@;bcd=5010ec;pmd=0,-1,0;attributes=0;validated-hierarchy-link; map:50148
-DATA_CHT_1_COMPGEN(0x009010ec, "t_abstract_resource_cache_data<t_battlefield_preset_map_in_game>::`RTTI Base Class Descriptor at (0, -1, 0, 0)'")
+// confidence:A; rtti-base-descriptor; type-name=.?AV?$t_abstract_resource_cache_data@Vt_battlefield_preset_map_in_game@@@@;bcd=50f058;pmd=0,-1,0;attributes=0;validated-hierarchy-link; map:50148
+DATA_CHS_1_1_COMPGEN(0x0090f058, "t_abstract_resource_cache_data<t_battlefield_preset_map_in_game>::`RTTI Base Class Descriptor at (0, -1, 0, 0)'")
 
-// confidence:A; rtti-base-descriptor; type-name=.?AVt_battlefield_preset_map_cache_data@@;bcd=501104;pmd=0,-1,0;attributes=0;validated-hierarchy-link; map:50149
-DATA_CHT_1_COMPGEN(0x00901104, "t_battlefield_preset_map_cache_data::`RTTI Base Class Descriptor at (0, -1, 0, 0)'")
+// confidence:A; rtti-base-descriptor; type-name=.?AVt_battlefield_preset_map_cache_data@@;bcd=50f070;pmd=0,-1,0;attributes=0;validated-hierarchy-link; map:50149
+DATA_CHS_1_1_COMPGEN(0x0090f070, "t_battlefield_preset_map_cache_data::`RTTI Base Class Descriptor at (0, -1, 0, 0)'")
 
-// confidence:A; rtti-base-array-pointer; type-name=.?AVt_battlefield_preset_map_cache_data@@;vft=4d7440;col=5010c0;td=5952a4;chd=501144;offset=16;cdOffset=0;validated-hierarchy; map:50150
-DATA_CHT_1_COMPGEN(0x0090111c, "t_battlefield_preset_map_cache_data::`RTTI Base Class Array'")
+// confidence:A; rtti-base-array-pointer; type-name=.?AVt_battlefield_preset_map_cache_data@@;vft=4e4370;col=50f040;td=5ae588;chd=50f0b0;offset=16;cdOffset=0;validated-hierarchy; map:50150
+DATA_CHS_1_1_COMPGEN(0x0090f088, "t_battlefield_preset_map_cache_data::`RTTI Base Class Array'")
 
-// confidence:A; rtti-hierarchy-pointer; type-name=.?AVt_battlefield_preset_map_cache_data@@;vft=4d7440;col=5010c0;td=5952a4;chd=501144;offset=16;cdOffset=0;validated-hierarchy; map:50151
-DATA_CHT_1_COMPGEN(0x00901144, "t_battlefield_preset_map_cache_data::`RTTI Class Hierarchy Descriptor'")
+// confidence:A; rtti-hierarchy-pointer; type-name=.?AVt_battlefield_preset_map_cache_data@@;vft=4e4370;col=50f040;td=5ae588;chd=50f0b0;offset=16;cdOffset=0;validated-hierarchy; map:50151
+DATA_CHS_1_1_COMPGEN(0x0090f0b0, "t_battlefield_preset_map_cache_data::`RTTI Class Hierarchy Descriptor'")
 
 // name:A; map symbol; map:50152
-DATA_CHT_1_COMPGEN(UNACCOUNTED, "const t_battlefield_preset_map_cache_data::`RTTI Complete Object Locator'{for `t_abstract_cache_data<t_battlefield_preset_map_in_game>'}")
+DATA_CHS_1_1_COMPGEN(UNACCOUNTED, "const t_battlefield_preset_map_cache_data::`RTTI Complete Object Locator'{for `t_abstract_cache_data<t_battlefield_preset_map_in_game>'}")
 
-// confidence:A; rtti-base-array-pointer; type-name=.?AV?$t_abstract_cache@Vt_battlefield_preset_map_in_game@@@@;vft=4d7478;col=501180;td=595188;chd=501170;offset=0;cdOffset=0;validated-hierarchy; map:50153
-DATA_CHT_1_COMPGEN(0x00901168, "t_abstract_cache<t_battlefield_preset_map_in_game>::`RTTI Base Class Array'")
+// confidence:A; rtti-base-array-pointer; type-name=.?AV?$t_abstract_cache@Vt_battlefield_preset_map_in_game@@@@;vft=4e43a8;col=50f148;td=5ae4b8;chd=50f138;offset=0;cdOffset=0;validated-hierarchy; map:50153
+DATA_CHS_1_1_COMPGEN(0x0090f12c, "t_abstract_cache<t_battlefield_preset_map_in_game>::`RTTI Base Class Array'")
 
-// confidence:A; rtti-hierarchy-pointer; type-name=.?AV?$t_abstract_cache@Vt_battlefield_preset_map_in_game@@@@;vft=4d7478;col=501180;td=595188;chd=501170;offset=0;cdOffset=0;validated-hierarchy; map:50154
-DATA_CHT_1_COMPGEN(0x00901170, "t_abstract_cache<t_battlefield_preset_map_in_game>::`RTTI Class Hierarchy Descriptor'")
+// confidence:A; rtti-hierarchy-pointer; type-name=.?AV?$t_abstract_cache@Vt_battlefield_preset_map_in_game@@@@;vft=4e43a8;col=50f148;td=5ae4b8;chd=50f138;offset=0;cdOffset=0;validated-hierarchy; map:50154
+DATA_CHS_1_1_COMPGEN(0x0090f138, "t_abstract_cache<t_battlefield_preset_map_in_game>::`RTTI Class Hierarchy Descriptor'")
 
-// confidence:A; rtti-col-pointer; type-name=.?AV?$t_abstract_cache@Vt_battlefield_preset_map_in_game@@@@;vft=4d7478;col=501180;td=595188;chd=501170;offset=0;cdOffset=0;validated-hierarchy; map:50155
-DATA_CHT_1_COMPGEN(0x00901180, "const t_abstract_cache<t_battlefield_preset_map_in_game>::`RTTI Complete Object Locator'")
+// confidence:A; rtti-col-pointer; type-name=.?AV?$t_abstract_cache@Vt_battlefield_preset_map_in_game@@@@;vft=4e43a8;col=50f148;td=5ae4b8;chd=50f138;offset=0;cdOffset=0;validated-hierarchy; map:50155
+DATA_CHS_1_1_COMPGEN(0x0090f148, "const t_abstract_cache<t_battlefield_preset_map_in_game>::`RTTI Complete Object Locator'")
 
-// confidence:A; rtti-col-pointer; type-name=.?AV?$t_abstract_resource_cache_data@Vt_battlefield_preset_map_in_game@@@@;vft=4d7480;col=5011dc;td=595250;chd=5011cc;offset=16;cdOffset=0;validated-hierarchy; map:50156
-DATA_CHT_1_COMPGEN(0x009011dc, "const t_abstract_resource_cache_data<t_battlefield_preset_map_in_game>::`RTTI Complete Object Locator'{for `t_abstract_resource_cache_base'}")
+// confidence:A; rtti-col-pointer; type-name=.?AV?$t_abstract_resource_cache_data@Vt_battlefield_preset_map_in_game@@@@;vft=4e43b0;col=50f160;td=5ae530;chd=50f1a0;offset=16;cdOffset=0;validated-hierarchy; map:50156
+DATA_CHS_1_1_COMPGEN(0x0090f160, "const t_abstract_resource_cache_data<t_battlefield_preset_map_in_game>::`RTTI Complete Object Locator'{for `t_abstract_resource_cache_base'}")
 
-// confidence:A; rtti-base-array-pointer; type-name=.?AV?$t_abstract_resource_cache_data@Vt_battlefield_preset_map_in_game@@@@;vft=4d7480;col=5011dc;td=595250;chd=5011cc;offset=16;cdOffset=0;validated-hierarchy; map:50157
-DATA_CHT_1_COMPGEN(0x009011a8, "t_abstract_resource_cache_data<t_battlefield_preset_map_in_game>::`RTTI Base Class Array'")
+// confidence:A; rtti-base-array-pointer; type-name=.?AV?$t_abstract_resource_cache_data@Vt_battlefield_preset_map_in_game@@@@;vft=4e43b0;col=50f160;td=5ae530;chd=50f1a0;offset=16;cdOffset=0;validated-hierarchy; map:50157
+DATA_CHS_1_1_COMPGEN(0x0090f178, "t_abstract_resource_cache_data<t_battlefield_preset_map_in_game>::`RTTI Base Class Array'")
 
-// confidence:A; rtti-hierarchy-pointer; type-name=.?AV?$t_abstract_resource_cache_data@Vt_battlefield_preset_map_in_game@@@@;vft=4d7480;col=5011dc;td=595250;chd=5011cc;offset=16;cdOffset=0;validated-hierarchy; map:50158
-DATA_CHT_1_COMPGEN(0x009011cc, "t_abstract_resource_cache_data<t_battlefield_preset_map_in_game>::`RTTI Class Hierarchy Descriptor'")
+// confidence:A; rtti-hierarchy-pointer; type-name=.?AV?$t_abstract_resource_cache_data@Vt_battlefield_preset_map_in_game@@@@;vft=4e43b0;col=50f160;td=5ae530;chd=50f1a0;offset=16;cdOffset=0;validated-hierarchy; map:50158
+DATA_CHS_1_1_COMPGEN(0x0090f1a0, "t_abstract_resource_cache_data<t_battlefield_preset_map_in_game>::`RTTI Class Hierarchy Descriptor'")
 
 // name:A; map symbol; map:50159
-DATA_CHT_1_COMPGEN(UNACCOUNTED, "const t_abstract_resource_cache_data<t_battlefield_preset_map_in_game>::`RTTI Complete Object Locator'{for `t_abstract_cache_data<t_battlefield_preset_map_in_game>'}")
+DATA_CHS_1_1_COMPGEN(UNACCOUNTED, "const t_abstract_resource_cache_data<t_battlefield_preset_map_in_game>::`RTTI Complete Object Locator'{for `t_abstract_cache_data<t_battlefield_preset_map_in_game>'}")
 
-// confidence:A; rtti-base-array-pointer; type-name=.?AV?$t_abstract_cache_data@Vt_battlefield_preset_map_in_game@@@@;vft=4d7458;col=5010ac;td=595200;chd=50109c;offset=0;cdOffset=0;validated-hierarchy; map:50160
-DATA_CHT_1_COMPGEN(0x00901088, "t_abstract_cache_data<t_battlefield_preset_map_in_game>::`RTTI Base Class Array'")
+// confidence:A; rtti-base-array-pointer; type-name=.?AV?$t_abstract_cache_data@Vt_battlefield_preset_map_in_game@@@@;vft=4e4388;col=50f118;td=5ae5c0;chd=50f108;offset=0;cdOffset=0;validated-hierarchy; map:50160
+DATA_CHS_1_1_COMPGEN(0x0090f0f0, "t_abstract_cache_data<t_battlefield_preset_map_in_game>::`RTTI Base Class Array'")
 
-// confidence:A; rtti-hierarchy-pointer; type-name=.?AV?$t_abstract_cache_data@Vt_battlefield_preset_map_in_game@@@@;vft=4d7458;col=5010ac;td=595200;chd=50109c;offset=0;cdOffset=0;validated-hierarchy; map:50161
-DATA_CHT_1_COMPGEN(0x0090109c, "t_abstract_cache_data<t_battlefield_preset_map_in_game>::`RTTI Class Hierarchy Descriptor'")
+// confidence:A; rtti-hierarchy-pointer; type-name=.?AV?$t_abstract_cache_data@Vt_battlefield_preset_map_in_game@@@@;vft=4e4388;col=50f118;td=5ae5c0;chd=50f108;offset=0;cdOffset=0;validated-hierarchy; map:50161
+DATA_CHS_1_1_COMPGEN(0x0090f108, "t_abstract_cache_data<t_battlefield_preset_map_in_game>::`RTTI Class Hierarchy Descriptor'")
 
-// confidence:A; rtti-col-pointer; type-name=.?AV?$t_abstract_cache_data@Vt_battlefield_preset_map_in_game@@@@;vft=4d7458;col=5010ac;td=595200;chd=50109c;offset=0;cdOffset=0;validated-hierarchy; map:50162
-DATA_CHT_1_COMPGEN(0x009010ac, "const t_abstract_cache_data<t_battlefield_preset_map_in_game>::`RTTI Complete Object Locator'")
+// confidence:A; rtti-col-pointer; type-name=.?AV?$t_abstract_cache_data@Vt_battlefield_preset_map_in_game@@@@;vft=4e4388;col=50f118;td=5ae5c0;chd=50f108;offset=0;cdOffset=0;validated-hierarchy; map:50162
+DATA_CHS_1_1_COMPGEN(0x0090f118, "const t_abstract_cache_data<t_battlefield_preset_map_in_game>::`RTTI Complete Object Locator'")
 
 // === .data (5 symbols) ===
 
-// confidence:A; rtti-type-name; type-name=.?AV?$t_abstract_cache@Vt_battlefield_preset_map_in_game@@@@;td=595188;validated-header; map:58038
-DATA_CHT_1_COMPGEN(0x00995188, "t_abstract_cache<t_battlefield_preset_map_in_game> `RTTI Type Descriptor'")
+// confidence:A; rtti-type-name; type-name=.?AV?$t_abstract_cache@Vt_battlefield_preset_map_in_game@@@@;td=5ae4b8;validated-header; map:58038
+DATA_CHS_1_1_COMPGEN(0x009ae4b8, "t_abstract_cache<t_battlefield_preset_map_in_game> `RTTI Type Descriptor'")
 
-// confidence:A; rtti-type-name; type-name=.?AVt_battlefield_preset_map_cache@@;td=5951d0;validated-header; map:58039
-DATA_CHT_1_COMPGEN(0x009951d0, "t_battlefield_preset_map_cache `RTTI Type Descriptor'")
+// confidence:A; rtti-type-name; type-name=.?AVt_battlefield_preset_map_cache@@;td=5ae500;validated-header; map:58039
+DATA_CHS_1_1_COMPGEN(0x009ae500, "t_battlefield_preset_map_cache `RTTI Type Descriptor'")
 
-// confidence:A; rtti-type-name; type-name=.?AV?$t_abstract_cache_data@Vt_battlefield_preset_map_in_game@@@@;td=595200;validated-header; map:58040
-DATA_CHT_1_COMPGEN(0x00995200, "t_abstract_cache_data<t_battlefield_preset_map_in_game> `RTTI Type Descriptor'")
+// confidence:A; rtti-type-name; type-name=.?AV?$t_abstract_cache_data@Vt_battlefield_preset_map_in_game@@@@;td=5ae5c0;validated-header; map:58040
+DATA_CHS_1_1_COMPGEN(0x009ae5c0, "t_abstract_cache_data<t_battlefield_preset_map_in_game> `RTTI Type Descriptor'")
 
-// confidence:A; rtti-type-name; type-name=.?AV?$t_abstract_resource_cache_data@Vt_battlefield_preset_map_in_game@@@@;td=595250;validated-header; map:58041
-DATA_CHT_1_COMPGEN(0x00995250, "t_abstract_resource_cache_data<t_battlefield_preset_map_in_game> `RTTI Type Descriptor'")
+// confidence:A; rtti-type-name; type-name=.?AV?$t_abstract_resource_cache_data@Vt_battlefield_preset_map_in_game@@@@;td=5ae530;validated-header; map:58041
+DATA_CHS_1_1_COMPGEN(0x009ae530, "t_abstract_resource_cache_data<t_battlefield_preset_map_in_game> `RTTI Type Descriptor'")
 
-// confidence:A; rtti-type-name; type-name=.?AVt_battlefield_preset_map_cache_data@@;td=5952a4;validated-header; map:58042
-DATA_CHT_1_COMPGEN(0x009952a4, "t_battlefield_preset_map_cache_data `RTTI Type Descriptor'")
+// confidence:A; rtti-type-name; type-name=.?AVt_battlefield_preset_map_cache_data@@;td=5ae588;validated-header; map:58042
+DATA_CHS_1_1_COMPGEN(0x009ae588, "t_battlefield_preset_map_cache_data `RTTI Type Descriptor'")

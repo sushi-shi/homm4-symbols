@@ -1,42 +1,42 @@
 // adv_object_list_image.cpp — generated source carcass, not a buildable reconstruction.
 // Source [B]: inferred .cpp basename from map object; extension not recorded
-// Target: cht-1.x; sha256=e8c0ad0fac9e62bde8764761ec48bce387d0a92f1747eca9c6b79479b1f8d53f
-// Accounted 16/40 (A:1 B:0 C:0); unaccounted 24; skipped std 4.
+// Target: chs-1.1; sha256=749411d9854988cbdf6e4a6d3d9b67fe9bb517cf95c32840e6eb6957bb7f3c18
+// Accounted 16/40 (A:10 B:2 C:4); unaccounted 24; skipped std 4.
 // Debug signatures; arg_N names are synthetic. Bodies and initial values are unavailable.
 // map:N identifies ../symbols.tsv map_id (full signatures, evidence, and address provenance).
-// VA_CHT_1/DATA_CHT_1: absolute VAs; confidence: A/B/C. Pointer-chain evidence uses RVAs.
+// VA_CHS_1_1/DATA_CHS_1_1: absolute VAs; confidence: A/B/C. Pointer-chain evidence uses RVAs.
 
 #include "../va.h"
 
 // === .text (39 symbols) ===
 
-// confidence:D; dyninit-init; owner-conf-C;review-status=unreviewed;classification=D:not-a-best-guess; map:70989; name:C (dyninit; see ledger)
-VA_CHT_1_COMPGEN(0x004450c0, 0x15, STATIC_INIT_DISPATCH, "adv_object_list_image#1")
+// confidence:C; dyninit-init; owner-conf-C; map:70989; name:C (dyninit; see ledger)
+VA_CHS_1_1_COMPGEN(0x00446070, 0x15, STATIC_INIT_DISPATCH, "adv_object_list_image#1")
 
 // name:C; dyninit; see ledger; map:70990
-VA_CHT_1_COMPGEN(UNACCOUNTED, UNKNOWN_SIZE, STATIC_CTOR, "adv_object_list_image#1")
+VA_CHS_1_1_COMPGEN(UNACCOUNTED, UNKNOWN_SIZE, STATIC_CTOR, "adv_object_list_image#1")
 
-// confidence:D; dyninit-init; owner-conf-C;review-status=unreviewed;classification=D:not-a-best-guess; map:70991; name:C (dyninit; see ledger)
-VA_CHT_1_COMPGEN(0x004450e0, 0x11, STATIC_INIT_DISPATCH, "adv_object_list_image#2")
+// confidence:C; dyninit-init; owner-conf-C; map:70991; name:C (dyninit; see ledger)
+VA_CHS_1_1_COMPGEN(0x00446090, 0x11, STATIC_INIT_DISPATCH, "adv_object_list_image#2")
 
-// confidence:D; dyninit-ctor; owner-conf-C;review-status=unreviewed;classification=D:not-a-best-guess; map:70992; name:C (dyninit; see ledger)
-VA_CHT_1_COMPGEN(0x00445100, 0xd7, STATIC_CTOR, "adv_object_list_image#2")
+// confidence:C; dyninit-ctor; owner-conf-C; map:70992; name:C (dyninit; see ledger)
+VA_CHS_1_1_COMPGEN(0x004460b0, 0xd8, STATIC_CTOR, "adv_object_list_image#2")
 
 // name:C; dyninit; see ledger; map:70993
-VA_CHT_1_COMPGEN(UNACCOUNTED, UNKNOWN_SIZE, STATIC_ATEXIT, "adv_object_list_image#2")
+VA_CHS_1_1_COMPGEN(UNACCOUNTED, UNKNOWN_SIZE, STATIC_ATEXIT, "adv_object_list_image#2")
 
-// confidence:D; dyninit-dtor; owner-conf-C;review-status=unreviewed;classification=D:not-a-best-guess; map:70994; name:C (dyninit; see ledger)
-VA_CHT_1_COMPGEN(0x004451e0, 0xa, STATIC_DTOR, "adv_object_list_image#2")
+// confidence:C; dyninit-dtor; owner-conf-C; map:70994; name:C (dyninit; see ledger)
+VA_CHS_1_1_COMPGEN(0x00446190, 0xa, STATIC_DTOR, "adv_object_list_image#2")
 
-// confidence:D; align-order; retn,stable;review-status=unreviewed;classification=D:not-a-best-guess; map:5009
-VA_CHT_1(0x004451f0, 0x122)
+// confidence:A; read; constructor: zeroes two cached pointers, string, two int slots, image buffer, map renderer; loads the static "town.graph" group and stores mode at +0x30; map:5009
+VA_CHS_1_1(0x004461a0, 0x125)
 t_adv_object_list_image::t_adv_object_list_image(t_adv_object_list_image::t_mode arg_0)
 {
     // Body unavailable.
 }
 
-// confidence:D; align-order; stable;review-status=unreviewed;classification=D:not-a-best-guess; map:5010
-VA_CHT_1(0x00445320, 0x15a)
+// confidence:A; read; unconditionally news a t_micro_map_renderer from map, position, point and bitmap layer and stores it at +0x2c; returns nothing: create_renderer, not get_map_renderer; map:5010
+VA_CHS_1_1(0x004462d0, 0x176)
 void t_adv_object_list_image::create_renderer(
     t_adventure_map const& arg_0,
     int arg_1,
@@ -47,8 +47,8 @@ void t_adv_object_list_image::create_renderer(
     // Body unavailable.
 }
 
-// confidence:D; align-order; stable;review-status=unreviewed;classification=D:not-a-best-guess; map:5011
-VA_CHT_1(0x00445480, 0xef)
+// confidence:A; read; if +0x2c is null calls 462d0 with the same arguments, then returns the renderer at +0x2c: get_map_renderer; map:5011
+VA_CHS_1_1(0x00446450, 0xef)
 t_micro_map_renderer& t_adv_object_list_image::get_map_renderer(
     t_adventure_map const& arg_0,
     int arg_1,
@@ -59,8 +59,8 @@ t_micro_map_renderer& t_adv_object_list_image::get_map_renderer(
     // Body unavailable.
 }
 
-// confidence:D; align-order; stable;review-status=unreviewed;classification=D:not-a-best-guess; map:5012
-VA_CHT_1(0x00445570, 0x293)
+// confidence:A; read; finds bar and "shadow" layers by name, counts legal and built t_town_building entries of a town, draws a bar of built/legal width; ret 48 = two strings by value + 4 args; map:5012
+VA_CHS_1_1(0x00446540, 0x29f)
 void t_adv_object_list_image::draw_bar(
     std::string arg_0,
     std::string arg_1,
@@ -73,75 +73,75 @@ void t_adv_object_list_image::draw_bar(
     // Body unavailable.
 }
 
-// confidence:D; align-order; retn,stable;review-status=unreviewed;classification=D:not-a-best-guess; map:5013
-VA_CHT_1(0x00445810, 0x265)
+// confidence:A; read; returns the image buffer at +0x20; if empty draws terrain and object layers and calls draw_bar with "creatures"; map:5013
+VA_CHS_1_1(0x004467e0, 0x265)
 t_image_buffer const& t_adv_object_list_image::get_bitmap()
 {
     // Body unavailable.
 }
 
-// confidence:D; align-order; retn,stable;review-status=unreviewed;classification=D:not-a-best-guess; map:5014
-VA_CHT_1(0x00445a80, 0x200)
+// confidence:A; read; stores the dwelling at +0x34, sets keyword name, get_town_thumbnail of its alignment, terrain of its trigger cell; map:5014
+VA_CHS_1_1(0x00446a50, 0x206)
 void t_adv_object_list_image::set_dwelling(t_adv_dwelling* arg_0)
 {
     // Body unavailable.
 }
 
-// confidence:D; align-order; retn,stable;review-status=unreviewed;classification=D:not-a-best-guess; map:5015
-VA_CHT_1(0x00445c80, 0x22b)
+// confidence:A; read; compares town buildings bitset, picks "village"/"fort"/... from building bits 3..5, thumbnail and terrain of the town; map:5015
+VA_CHS_1_1(0x00446c60, 0x28b)
 void t_adv_object_list_image::set_town(t_town* arg_0)
 {
     // Body unavailable.
 }
 
-// confidence:D; dyninit-tinit; owner-conf-B;review-status=unreviewed;classification=D:not-a-best-guess; map:70995; name:B (dyninit; see ledger)
-VA_CHT_1(0x00445f70, 0x20)
+// confidence:B; dyninit-tinit; owner-conf-B; map:70995; name:B (dyninit; see ledger)
+VA_CHS_1_1(0x00446fc0, 0x20)
 // adv_object_list_image$tinit1
 // Function body not reconstructed; signature retained as a comment.
 
-// confidence:D; dyninit-tinit; owner-conf-B;review-status=unreviewed;classification=D:not-a-best-guess; map:70997; name:B (dyninit; see ledger)
-VA_CHT_1(0x00445f90, 0x5c)
+// confidence:B; dyninit-tinit; owner-conf-B; map:70997; name:B (dyninit; see ledger)
+VA_CHS_1_1(0x00446fe0, 0x5c)
 // adv_object_list_image$tinit2
 // Function body not reconstructed; signature retained as a comment.
 
 // name:B; dyninit; see ledger; map:70998
-VA_CHT_1(UNACCOUNTED, UNKNOWN_SIZE)
+VA_CHS_1_1(UNACCOUNTED, UNKNOWN_SIZE)
 // adv_object_list_image$tatexit2
 // Function body not reconstructed; signature retained as a comment.
 
 // name:B; dyninit; see ledger; map:70999
-VA_CHT_1(UNACCOUNTED, UNKNOWN_SIZE)
+VA_CHS_1_1(UNACCOUNTED, UNKNOWN_SIZE)
 // adv_object_list_image$tatexit3
 // Function body not reconstructed; signature retained as a comment.
 
 // name:B; dyninit; see ledger; map:71000
-VA_CHT_1(UNACCOUNTED, UNKNOWN_SIZE)
+VA_CHS_1_1(UNACCOUNTED, UNKNOWN_SIZE)
 // adv_object_list_image$tatexit4
 // Function body not reconstructed; signature retained as a comment.
 
 // name:A; map symbol; map:5016
-VA_CHT_1(UNACCOUNTED, UNKNOWN_SIZE)
+VA_CHS_1_1(UNACCOUNTED, UNKNOWN_SIZE)
 t_counted_ptr<t_micro_map_renderer>::~t_counted_ptr<t_micro_map_renderer>()
 {
     // Body unavailable.
 }
 
 // name:A; map symbol; map:5017
-VA_CHT_1(UNACCOUNTED, UNKNOWN_SIZE)
+VA_CHS_1_1(UNACCOUNTED, UNKNOWN_SIZE)
 t_map_rect_2d::t_map_rect_2d(t_map_point_2d const& arg_0, t_map_point_2d const& arg_1)
 {
     // Body unavailable.
 }
 
-// confidence:D; align-band; retn,stable;review-status=unreviewed;classification=D:not-a-best-guess; map:5018
-VA_CHT_1(0x00445f40, 0x2f)
+// name:A; map symbol; map:5018
+VA_CHS_1_1(UNACCOUNTED, UNKNOWN_SIZE)
 bool t_abstract_town::is_legal(t_town_building arg_0) const
 {
     // Body unavailable.
 }
 
 // name:A; map symbol; map:5019
-VA_CHT_1(UNACCOUNTED, UNKNOWN_SIZE)
+VA_CHS_1_1(UNACCOUNTED, UNKNOWN_SIZE)
 void t_bitmap_layer::draw_to(
     t_screen_rect arg_0,
     t_abstract_bitmap<unsigned short>& arg_1,
@@ -152,84 +152,84 @@ void t_bitmap_layer::draw_to(
 }
 
 // name:A; map symbol; map:5020
-VA_CHT_1(UNACCOUNTED, UNKNOWN_SIZE)
+VA_CHS_1_1(UNACCOUNTED, UNKNOWN_SIZE)
 std::bitset<43> const& t_abstract_town::get_buildings() const
 {
     // Body unavailable.
 }
 
 // name:A; map symbol; map:5021
-VA_CHT_1(UNACCOUNTED, UNKNOWN_SIZE)
+VA_CHS_1_1(UNACCOUNTED, UNKNOWN_SIZE)
 int t_bitmap_layer::get_height() const
 {
     // Body unavailable.
 }
 
 // name:A; map symbol; map:5022
-VA_CHT_1(UNACCOUNTED, UNKNOWN_SIZE)
+VA_CHS_1_1(UNACCOUNTED, UNKNOWN_SIZE)
 int t_bitmap_layer::get_width() const
 {
     // Body unavailable.
 }
 
 // name:A; map symbol; map:5023
-VA_CHT_1(UNACCOUNTED, UNKNOWN_SIZE)
+VA_CHS_1_1(UNACCOUNTED, UNKNOWN_SIZE)
 void t_bitmap_layer::draw_to(t_abstract_bitmap<unsigned short>& arg_0) const
 {
     // Body unavailable.
 }
 
 // name:A; map symbol; map:5024
-VA_CHT_1(UNACCOUNTED, UNKNOWN_SIZE)
+VA_CHS_1_1(UNACCOUNTED, UNKNOWN_SIZE)
 t_town_type t_abstract_town::get_type() const
 {
     // Body unavailable.
 }
 
 // name:A; map symbol; map:5025
-VA_CHT_1(UNACCOUNTED, UNKNOWN_SIZE)
+VA_CHS_1_1(UNACCOUNTED, UNKNOWN_SIZE)
 t_terrain_type t_town::get_terrain() const
 {
     // Body unavailable.
 }
 
-// confidence:D; align-band; retn,stable;review-status=unreviewed;classification=D:not-a-best-guess; map:5027
-VA_CHT_1(0x00445eb0, 0x89)
+// confidence:A; read; t_cached_ptr copy ctor: copies pointer pair, adds a reference and locks the resource; create_renderer passes its t_cached_ptr<t_bitmap_layer> argument by value with it; map:5027
+VA_CHS_1_1(0x00446ef0, 0x9e)
 t_cached_ptr<t_bitmap_layer>::t_cached_ptr<t_bitmap_layer>(t_cached_ptr<t_bitmap_layer> const& arg_0)
 {
     // Body unavailable.
 }
 
 // name:A; map symbol; map:5030
-VA_CHT_1(UNACCOUNTED, UNKNOWN_SIZE)
+VA_CHS_1_1(UNACCOUNTED, UNKNOWN_SIZE)
 t_counted_ptr<t_adventure_object>::t_counted_ptr<t_adventure_object>()
 {
     // Body unavailable.
 }
 
 // name:A; map symbol; map:5031
-VA_CHT_1(UNACCOUNTED, UNKNOWN_SIZE)
+VA_CHS_1_1(UNACCOUNTED, UNKNOWN_SIZE)
 t_adventure_object* t_counted_ptr<t_adventure_object>::get() const
 {
     // Body unavailable.
 }
 
 // name:A; map symbol; map:5032
-VA_CHT_1(UNACCOUNTED, UNKNOWN_SIZE)
+VA_CHS_1_1(UNACCOUNTED, UNKNOWN_SIZE)
 t_counted_ptr<t_adventure_object>& t_counted_ptr<t_adventure_object>::operator=(t_adventure_object* arg_0)
 {
     // Body unavailable.
 }
 
-// name:A; map symbol; map:5033
-VA_CHT_1(UNACCOUNTED, UNKNOWN_SIZE)
+// confidence:A; read; zeroes the counted cache pointer and the object pointer, unwinding the first; the map renderer's shroud member it builds is then assigned from t_abstract_cache<t_bitmap_group>::get; map:5033
+VA_CHS_1_1(0x004ba2a0, 0x33)
 t_cached_ptr<t_bitmap_group>::t_cached_ptr<t_bitmap_group>()
 {
     // Body unavailable.
 }
 
 // name:A; map symbol; map:5034
-VA_CHT_1(UNACCOUNTED, UNKNOWN_SIZE)
+VA_CHS_1_1(UNACCOUNTED, UNKNOWN_SIZE)
 t_cached_ptr<t_bitmap_group>& t_cached_ptr<t_bitmap_group>::operator=(
     t_cached_ptr<t_bitmap_group> const& arg_0
 )
@@ -238,21 +238,21 @@ t_cached_ptr<t_bitmap_group>& t_cached_ptr<t_bitmap_group>::operator=(
 }
 
 // name:A; map symbol; map:5035
-VA_CHT_1(UNACCOUNTED, UNKNOWN_SIZE)
+VA_CHS_1_1(UNACCOUNTED, UNKNOWN_SIZE)
 t_counted_ptr<t_micro_map_renderer>::t_counted_ptr<t_micro_map_renderer>()
 {
     // Body unavailable.
 }
 
 // name:A; map symbol; map:5036
-VA_CHT_1(UNACCOUNTED, UNKNOWN_SIZE)
+VA_CHS_1_1(UNACCOUNTED, UNKNOWN_SIZE)
 t_micro_map_renderer* t_counted_ptr<t_micro_map_renderer>::get() const
 {
     // Body unavailable.
 }
 
 // name:A; map symbol; map:5037
-VA_CHT_1(UNACCOUNTED, UNKNOWN_SIZE)
+VA_CHS_1_1(UNACCOUNTED, UNKNOWN_SIZE)
 t_counted_ptr<t_micro_map_renderer>& t_counted_ptr<t_micro_map_renderer>::operator=(
     t_micro_map_renderer* arg_0
 )
@@ -261,14 +261,14 @@ t_counted_ptr<t_micro_map_renderer>& t_counted_ptr<t_micro_map_renderer>::operat
 }
 
 // name:A; map symbol; map:5038
-VA_CHT_1(UNACCOUNTED, UNKNOWN_SIZE)
+VA_CHS_1_1(UNACCOUNTED, UNKNOWN_SIZE)
 t_micro_map_renderer& t_counted_ptr<t_micro_map_renderer>::operator*() const
 {
     // Body unavailable.
 }
 
 // name:A; map symbol; map:5039
-VA_CHT_1(UNACCOUNTED, UNKNOWN_SIZE)
+VA_CHS_1_1(UNACCOUNTED, UNKNOWN_SIZE)
 void t_cached_ptr<t_bitmap_group>::assign(t_bitmap_group* arg_0, t_cached_ptr_base const& arg_1)
 {
     // Body unavailable.
@@ -276,5 +276,5 @@ void t_cached_ptr<t_bitmap_group>::assign(t_bitmap_group* arg_0, t_cached_ptr_ba
 
 // === .data (1 symbols) ===
 
-// confidence:A; rtti-type-name; type-name=.?AVt_town@@;td=588f24;validated-header; map:57513
-DATA_CHT_1_COMPGEN(0x00988f24, "t_town `RTTI Type Descriptor'")
+// confidence:A; rtti-type-name; type-name=.?AVt_town@@;td=5a2038;validated-header; map:57513
+DATA_CHS_1_1_COMPGEN(0x009a2038, "t_town `RTTI Type Descriptor'")

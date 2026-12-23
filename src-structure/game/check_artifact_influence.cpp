@@ -1,55 +1,55 @@
 // check_artifact_influence.cpp — generated source carcass, not a buildable reconstruction.
 // Source [A]: anonymous-namespace source tag: C:\work\game\check_artifact_influence.cpp
-// Target: cht-1.x; sha256=e8c0ad0fac9e62bde8764761ec48bce387d0a92f1747eca9c6b79479b1f8d53f
-// Accounted 38/65 (A:18 B:0 C:0); unaccounted 27; skipped std 25.
+// Target: chs-1.1; sha256=749411d9854988cbdf6e4a6d3d9b67fe9bb517cf95c32840e6eb6957bb7f3c18
+// Accounted 40/65 (A:23 B:11 C:6); unaccounted 25; skipped std 25.
 // Debug signatures; arg_N names are synthetic. Bodies and initial values are unavailable.
 // map:N identifies ../symbols.tsv map_id (full signatures, evidence, and address provenance).
-// VA_CHT_1/DATA_CHT_1: absolute VAs; confidence: A/B/C. Pointer-chain evidence uses RVAs.
+// VA_CHS_1_1/DATA_CHS_1_1: absolute VAs; confidence: A/B/C. Pointer-chain evidence uses RVAs.
 
 #include "../va.h"
 
 // === .text (47 symbols) ===
 
-// confidence:D; dyninit-init; owner-conf-C;review-status=unreviewed;classification=D:not-a-best-guess; map:68209; name:C (dyninit; see ledger)
-VA_CHT_1_COMPGEN(0x005a66b0, 0x15, STATIC_INIT_DISPATCH, "check_artifact_influence#1")
+// confidence:C; dyninit-init; owner-conf-C; map:68209; name:C (dyninit; see ledger)
+VA_CHS_1_1_COMPGEN(0x005acba0, 0x15, STATIC_INIT_DISPATCH, "check_artifact_influence#1")
 
 // name:C; dyninit; see ledger; map:68210
-VA_CHT_1_COMPGEN(UNACCOUNTED, UNKNOWN_SIZE, STATIC_CTOR, "check_artifact_influence#1")
+VA_CHS_1_1_COMPGEN(UNACCOUNTED, UNKNOWN_SIZE, STATIC_CTOR, "check_artifact_influence#1")
 
-// confidence:D; dyninit-init; owner-conf-C;review-status=unreviewed;classification=D:not-a-best-guess; map:68211; name:C (dyninit; see ledger)
-VA_CHT_1_COMPGEN(0x005a66d0, 0x15, STATIC_INIT_DISPATCH, "check_artifact_influence#2")
+// confidence:C; dyninit-init; owner-conf-C; map:68211; name:C (dyninit; see ledger)
+VA_CHS_1_1_COMPGEN(0x005acbc0, 0x15, STATIC_INIT_DISPATCH, "check_artifact_influence#2")
 
 // name:C; dyninit; see ledger; map:68212
-VA_CHT_1_COMPGEN(UNACCOUNTED, UNKNOWN_SIZE, STATIC_CTOR, "check_artifact_influence#2")
+VA_CHS_1_1_COMPGEN(UNACCOUNTED, UNKNOWN_SIZE, STATIC_CTOR, "check_artifact_influence#2")
 
-// confidence:D; dyninit-init; owner-conf-C;review-status=unreviewed;classification=D:not-a-best-guess; map:68213; name:C (dyninit; see ledger)
-VA_CHT_1_COMPGEN(0x005a66f0, 0x15, STATIC_INIT_DISPATCH, "check_artifact_influence#3")
+// confidence:C; dyninit-init; owner-conf-C; map:68213; name:C (dyninit; see ledger)
+VA_CHS_1_1_COMPGEN(0x005acbe0, 0x15, STATIC_INIT_DISPATCH, "check_artifact_influence#3")
 
 // name:C; dyninit; see ledger; map:68214
-VA_CHT_1_COMPGEN(UNACCOUNTED, UNKNOWN_SIZE, STATIC_CTOR, "check_artifact_influence#3")
+VA_CHS_1_1_COMPGEN(UNACCOUNTED, UNKNOWN_SIZE, STATIC_CTOR, "check_artifact_influence#3")
 
-// confidence:D; dyninit-init; owner-conf-C;review-status=unreviewed;classification=D:not-a-best-guess; map:68215; name:C (dyninit; see ledger)
-VA_CHT_1_COMPGEN(0x005a6710, 0x15, STATIC_INIT_DISPATCH, "check_artifact_influence#4")
+// confidence:C; dyninit-init; owner-conf-C; map:68215; name:C (dyninit; see ledger)
+VA_CHS_1_1_COMPGEN(0x005acc00, 0x15, STATIC_INIT_DISPATCH, "check_artifact_influence#4")
 
 // name:C; dyninit; see ledger; map:68216
-VA_CHT_1_COMPGEN(UNACCOUNTED, UNKNOWN_SIZE, STATIC_CTOR, "check_artifact_influence#4")
+VA_CHS_1_1_COMPGEN(UNACCOUNTED, UNKNOWN_SIZE, STATIC_CTOR, "check_artifact_influence#4")
 
-// confidence:D; dyninit-init; owner-conf-C;review-status=unreviewed;classification=D:not-a-best-guess; map:68217; name:C (dyninit; see ledger)
-VA_CHT_1_COMPGEN(0x005a6730, 0x10, STATIC_INIT_DISPATCH, "check_artifact_influence#5")
+// confidence:C; dyninit-init; owner-conf-C; map:68217; name:C (dyninit; see ledger)
+VA_CHS_1_1_COMPGEN(0x005acc20, 0x10, STATIC_INIT_DISPATCH, "check_artifact_influence#5")
 
 // name:C; dyninit; see ledger; map:68218
-VA_CHT_1_COMPGEN(UNACCOUNTED, UNKNOWN_SIZE, STATIC_CTOR, "check_artifact_influence#5")
+VA_CHS_1_1_COMPGEN(UNACCOUNTED, UNKNOWN_SIZE, STATIC_CTOR, "check_artifact_influence#5")
 
-// confidence:D; dyninit-init; owner-conf-C;review-status=unreviewed;classification=D:not-a-best-guess; map:68219; name:C (dyninit; see ledger)
-VA_CHT_1_COMPGEN(0x005a6740, 0x15, STATIC_INIT_DISPATCH, "check_artifact_influence#6")
+// confidence:C; dyninit-init; owner-conf-C; map:68219; name:C (dyninit; see ledger)
+VA_CHS_1_1_COMPGEN(0x005acc30, 0x15, STATIC_INIT_DISPATCH, "check_artifact_influence#6")
 
 // name:C; dyninit; see ledger; map:68220
-VA_CHT_1_COMPGEN(UNACCOUNTED, UNKNOWN_SIZE, STATIC_CTOR, "check_artifact_influence#6")
+VA_CHS_1_1_COMPGEN(UNACCOUNTED, UNKNOWN_SIZE, STATIC_CTOR, "check_artifact_influence#6")
 
 namespace {
 
 // name:A; map symbol; map:19355
-VA_CHT_1(UNACCOUNTED, UNKNOWN_SIZE)
+VA_CHS_1_1(UNACCOUNTED, UNKNOWN_SIZE)
 t_influence_visitor::t_influence_visitor(
     t_combat_creature const& arg_0,
     t_combat_creature const& arg_1,
@@ -60,50 +60,50 @@ t_influence_visitor::t_influence_visitor(
     // Body unavailable.
 }
 
-// confidence:D; align-order; retn,stable;review-status=unreviewed;classification=D:not-a-best-guess; map:19356
-VA_CHT_1(0x005a6760, 0x7e)
+// confidence:A; read; switches on the effect's target kind (+8), tests the friendly flag +0x18 of the visitor and whether the influenced creature has a hero; all visit methods call it first; map:19356
+VA_CHS_1_1(0x005acc50, 0x9c)
 bool t_influence_visitor::check_target(t_artifact_effect& arg_0) const
 {
     // Body unavailable.
 }
 
-// confidence:D; align-order; retn,stable,vslot;review-status=unreviewed;classification=D:not-a-best-guess; map:19357
-VA_CHT_1(0x005a6800, 0xe7)
+// confidence:B; anchor; virtual; map:19357
+VA_CHS_1_1(0x005accf0, 0x12e)
 bool t_influence_visitor::visit(t_artifact_effect& arg_0)
 {
     // Body unavailable.
 }
 
-// confidence:D; align-order; retn,stable,vslot;review-status=unreviewed;classification=D:not-a-best-guess; map:19358
-VA_CHT_1(0x005a6b00, 0x30)
+// confidence:B; anchor; virtual; map:19358
+VA_CHS_1_1(0x005ace20, 0x1c8)
 bool t_influence_visitor::visit_ability(t_artifact_prop::t_give_ability& arg_0)
 {
     // Body unavailable.
 }
 
-// confidence:D; align-order; retn,stable,vslot;review-status=unreviewed;classification=D:not-a-best-guess; map:19359
-VA_CHT_1(0x005a6b30, 0x1ea)
+// confidence:B; anchor; virtual; map:19359
+VA_CHS_1_1(0x005acff0, 0x30)
 bool t_influence_visitor::visit_combat(t_artifact_prop::t_combat& arg_0)
 {
     // Body unavailable.
 }
 
-// name:A; map symbol; map:19360
-VA_CHT_1(UNACCOUNTED, UNKNOWN_SIZE)
+// confidence:B; anchor; virtual; map:19360
+VA_CHS_1_1(0x005ad020, 0x1ec)
 bool t_influence_visitor::visit_spell(t_artifact_prop::t_single_spell& arg_0)
 {
     // Body unavailable.
 }
 
-// confidence:D; align-order; retn,stable,vslot;review-status=unreviewed;classification=D:not-a-best-guess; map:19361
-VA_CHT_1(0x005a6d20, 0x30)
+// confidence:B; anchor; virtual; map:19361
+VA_CHS_1_1(0x005ad210, 0x30)
 bool t_influence_visitor::visit_spell_cost(t_artifact_prop::t_spell_cost_base& arg_0)
 {
     // Body unavailable.
 }
 
-// name:A; map symbol; map:19362
-VA_CHT_1(UNACCOUNTED, UNKNOWN_SIZE)
+// confidence:B; anchor; virtual; map:19362
+VA_CHS_1_1(0x005ad240, 0x126)
 bool t_influence_visitor::visit_spell_list(t_artifact_prop::t_spell_list_effect& arg_0)
 {
     // Body unavailable.
@@ -111,8 +111,8 @@ bool t_influence_visitor::visit_spell_list(t_artifact_prop::t_spell_list_effect&
 
 } // anonymous namespace
 
-// confidence:D; align-order; retn,stable;review-status=unreviewed;classification=D:not-a-best-guess; map:19363
-VA_CHT_1(0x005a6e70, 0xbb)
+// confidence:A; read; gets the first creature's hero, builds a t_influence_visitor on the stack with both creatures, distance, bonus and is_friendly, and calls t_hero::accept; map:19363
+VA_CHS_1_1(0x005ad370, 0xbb)
 void check_artifact_influence(
     t_combat_creature const& arg_0,
     t_combat_creature const& arg_1,
@@ -126,35 +126,35 @@ void check_artifact_influence(
 namespace {
 
 // name:A; map symbol; map:19364
-VA_CHT_1(UNACCOUNTED, UNKNOWN_SIZE)
+VA_CHS_1_1(UNACCOUNTED, UNKNOWN_SIZE)
 t_artifact_attribute_visitor::t_artifact_attribute_visitor(t_combat_creature& arg_0)
 {
     // Body unavailable.
 }
 
-// confidence:D; align-order; retn,stable,vslot;review-status=unreviewed;classification=D:not-a-best-guess; map:19365
-VA_CHT_1(0x005a6f40, 0x6b)
+// confidence:B; anchor; virtual; map:19365
+VA_CHS_1_1(0x005ad430, 0x6b)
 bool t_artifact_attribute_visitor::visit(t_artifact_effect& arg_0)
 {
     // Body unavailable.
 }
 
-// confidence:D; align-order; retn,stable,vslot;review-status=unreviewed;classification=D:not-a-best-guess; map:19366
-VA_CHT_1(0x005a6fb0, 0x2b)
+// confidence:B; anchor; virtual; map:19366
+VA_CHS_1_1(0x005ad4a0, 0x2b)
 bool t_artifact_attribute_visitor::visit_ability(t_artifact_prop::t_give_ability& arg_0)
 {
     // Body unavailable.
 }
 
-// confidence:D; align-order; retn,stable,vslot;review-status=unreviewed;classification=D:not-a-best-guess; map:19367
-VA_CHT_1(0x005a6fe0, 0xd2)
+// confidence:B; anchor; virtual; map:19367
+VA_CHS_1_1(0x005ad4d0, 0xd3)
 bool t_artifact_attribute_visitor::visit_spell(t_artifact_prop::t_single_spell& arg_0)
 {
     // Body unavailable.
 }
 
-// confidence:D; align-order; retn,stable,vslot;review-status=unreviewed;classification=D:not-a-best-guess; map:19368
-VA_CHT_1(0x005a70c0, 0x11c)
+// confidence:B; anchor; virtual; map:19368
+VA_CHS_1_1(0x005ad5b0, 0x122)
 bool t_artifact_attribute_visitor::visit_spell_list(t_artifact_prop::t_spell_list_effect& arg_0)
 {
     // Body unavailable.
@@ -162,8 +162,8 @@ bool t_artifact_attribute_visitor::visit_spell_list(t_artifact_prop::t_spell_lis
 
 } // anonymous namespace
 
-// confidence:D; align-order; retn,stable;review-status=unreviewed;classification=D:not-a-best-guess; map:19369
-VA_CHT_1(0x005a71e0, 0x71)
+// confidence:A; read; gets the creature's hero, builds a t_artifact_attribute_visitor on the stack and calls t_hero::accept; called by the t_combat_creature constructor; map:19369
+VA_CHS_1_1(0x005ad6e0, 0x71)
 void check_artifacts(t_combat_creature& arg_0)
 {
     // Body unavailable.
@@ -172,14 +172,14 @@ void check_artifacts(t_combat_creature& arg_0)
 namespace {
 
 // name:A; map symbol; map:19370
-VA_CHT_1(UNACCOUNTED, UNKNOWN_SIZE)
+VA_CHS_1_1(UNACCOUNTED, UNKNOWN_SIZE)
 t_spell_attack_visitor::t_spell_attack_visitor(t_combat_creature& arg_0, t_combat_creature& arg_1, bool arg_2)
 {
     // Body unavailable.
 }
 
-// confidence:D; align-order; retn,stable,vslot;review-status=unreviewed;classification=D:not-a-best-guess; map:19371
-VA_CHT_1(0x005a7260, 0x1c7)
+// confidence:A; read; builds the combat_action_cause_effect message with keyword %spell and calls cast_and_mirror with the effect's spell; the only method t_spell_attack_visitor overrides (slot 11); map:19371
+VA_CHS_1_1(0x005ad760, 0x1d2)
 bool t_spell_attack_visitor::visit_spell_attack(t_artifact_prop::t_spell_with_attack_base& arg_0)
 {
     // Body unavailable.
@@ -187,26 +187,26 @@ bool t_spell_attack_visitor::visit_spell_attack(t_artifact_prop::t_spell_with_at
 
 } // anonymous namespace
 
-// confidence:D; align-order; retn,stable;review-status=unreviewed;classification=D:not-a-best-guess; map:19372
-VA_CHT_1(0x005a7440, 0x83)
+// confidence:A; read; gets the attacker's hero, builds a t_spell_attack_visitor on the stack with both creatures and the bool, and calls t_hero::accept; called by t_attack::resolve; map:19372
+VA_CHS_1_1(0x005ad950, 0x83)
 void check_artifact_spell_attack(t_combat_creature& arg_0, t_combat_creature& arg_1, bool arg_2)
 {
     // Body unavailable.
 }
 
-// confidence:D; dyninit-tinit; owner-conf-B;review-status=unreviewed;classification=D:not-a-best-guess; map:68221; name:B (dyninit; see ledger)
-VA_CHT_1_COMPGEN(0x005a7940, 0x20, STATIC_INIT_DISPATCH, check_artifact_influence)
+// confidence:B; dyninit-tinit; owner-conf-B; map:68221; name:B (dyninit; see ledger)
+VA_CHS_1_1_COMPGEN(0x005ade70, 0x20, STATIC_INIT_DISPATCH, check_artifact_influence)
 
 // name:A; map symbol; map:19373
-VA_CHT_1_COMPGEN(UNACCOUNTED, UNKNOWN_SIZE, VECTOR_DELETING_DTOR, t_influence_visitor)
+VA_CHS_1_1_COMPGEN(UNACCOUNTED, UNKNOWN_SIZE, VECTOR_DELETING_DTOR, t_influence_visitor)
 
 // name:A; map symbol; map:19374
-VA_CHT_1_COMPGEN(UNACCOUNTED, UNKNOWN_SIZE, SCALAR_DELETING_DTOR, t_influence_visitor)
+VA_CHS_1_1_COMPGEN(UNACCOUNTED, UNKNOWN_SIZE, SCALAR_DELETING_DTOR, t_influence_visitor)
 
 namespace {
 
 // name:A; map symbol; map:19375
-VA_CHT_1(UNACCOUNTED, UNKNOWN_SIZE)
+VA_CHS_1_1(UNACCOUNTED, UNKNOWN_SIZE)
 t_influence_visitor::~t_influence_visitor()
 {
     // Body unavailable.
@@ -215,22 +215,22 @@ t_influence_visitor::~t_influence_visitor()
 } // anonymous namespace
 
 // name:A; map symbol; map:19376
-VA_CHT_1(UNACCOUNTED, UNKNOWN_SIZE)
+VA_CHS_1_1(UNACCOUNTED, UNKNOWN_SIZE)
 int t_artifact_prop::t_spell_cost_base::get_percentage() const
 {
     // Body unavailable.
 }
 
 // name:A; map symbol; map:19377
-VA_CHT_1_COMPGEN(UNACCOUNTED, UNKNOWN_SIZE, SCALAR_DELETING_DTOR, t_artifact_attribute_visitor)
+VA_CHS_1_1_COMPGEN(UNACCOUNTED, UNKNOWN_SIZE, SCALAR_DELETING_DTOR, t_artifact_attribute_visitor)
 
 // name:A; map symbol; map:19378
-VA_CHT_1_COMPGEN(UNACCOUNTED, UNKNOWN_SIZE, VECTOR_DELETING_DTOR, t_artifact_attribute_visitor)
+VA_CHS_1_1_COMPGEN(UNACCOUNTED, UNKNOWN_SIZE, VECTOR_DELETING_DTOR, t_artifact_attribute_visitor)
 
 namespace {
 
 // name:A; map symbol; map:19379
-VA_CHT_1(UNACCOUNTED, UNKNOWN_SIZE)
+VA_CHS_1_1(UNACCOUNTED, UNKNOWN_SIZE)
 t_artifact_attribute_visitor::~t_artifact_attribute_visitor()
 {
     // Body unavailable.
@@ -239,43 +239,43 @@ t_artifact_attribute_visitor::~t_artifact_attribute_visitor()
 } // anonymous namespace
 
 // name:A; map symbol; map:19380
-VA_CHT_1(UNACCOUNTED, UNKNOWN_SIZE)
+VA_CHS_1_1(UNACCOUNTED, UNKNOWN_SIZE)
 void t_combat_creature::add_movement(int arg_0)
 {
     // Body unavailable.
 }
 
 // name:A; map symbol; map:19381
-VA_CHT_1(UNACCOUNTED, UNKNOWN_SIZE)
+VA_CHS_1_1(UNACCOUNTED, UNKNOWN_SIZE)
 void t_combat_creature::set_block_chance(int arg_0)
 {
     // Body unavailable.
 }
 
 // name:A; map symbol; map:19382
-VA_CHT_1(UNACCOUNTED, UNKNOWN_SIZE)
+VA_CHS_1_1(UNACCOUNTED, UNKNOWN_SIZE)
 void t_combat_creature::set_guardian_robe(int arg_0)
 {
     // Body unavailable.
 }
 
 // name:A; map symbol; map:19383
-VA_CHT_1(UNACCOUNTED, UNKNOWN_SIZE)
+VA_CHS_1_1(UNACCOUNTED, UNKNOWN_SIZE)
 void t_combat_creature::set_ability(t_creature_ability arg_0, bool arg_1)
 {
     // Body unavailable.
 }
 
 // name:A; map symbol; map:19384
-VA_CHT_1_COMPGEN(UNACCOUNTED, UNKNOWN_SIZE, SCALAR_DELETING_DTOR, t_spell_attack_visitor)
+VA_CHS_1_1_COMPGEN(UNACCOUNTED, UNKNOWN_SIZE, SCALAR_DELETING_DTOR, t_spell_attack_visitor)
 
 // name:A; map symbol; map:19385
-VA_CHT_1_COMPGEN(UNACCOUNTED, UNKNOWN_SIZE, VECTOR_DELETING_DTOR, t_spell_attack_visitor)
+VA_CHS_1_1_COMPGEN(UNACCOUNTED, UNKNOWN_SIZE, VECTOR_DELETING_DTOR, t_spell_attack_visitor)
 
 namespace {
 
 // name:A; map symbol; map:19386
-VA_CHT_1(UNACCOUNTED, UNKNOWN_SIZE)
+VA_CHS_1_1(UNACCOUNTED, UNKNOWN_SIZE)
 t_spell_attack_visitor::~t_spell_attack_visitor()
 {
     // Body unavailable.
@@ -284,71 +284,71 @@ t_spell_attack_visitor::~t_spell_attack_visitor()
 } // anonymous namespace
 
 // name:A; map symbol; map:19387
-VA_CHT_1(UNACCOUNTED, UNKNOWN_SIZE)
+VA_CHS_1_1(UNACCOUNTED, UNKNOWN_SIZE)
 bool t_artifact_prop::t_attack::affects(bool arg_0) const
 {
     // Body unavailable.
 }
 
 // name:A; map symbol; map:19412
-VA_CHT_1_COMPGEN(UNACCOUNTED, UNKNOWN_SIZE, SCALAR_DELETING_DTOR, t_artifact_spell_immunity)
+VA_CHS_1_1_COMPGEN(UNACCOUNTED, UNKNOWN_SIZE, SCALAR_DELETING_DTOR, t_artifact_spell_immunity)
 
 // === .rdata (3 symbols) ===
 
 // confidence:A; rtti-name; map:43869
-DATA_CHT_1_COMPGEN(0x008d9074, "const t_influence_visitor::`vftable'")
+DATA_CHS_1_1_COMPGEN(0x008e5fa4, "const t_influence_visitor::`vftable'")
 
 // confidence:A; rtti-name; map:43870
-DATA_CHT_1_COMPGEN(0x008d90b4, "const t_artifact_attribute_visitor::`vftable'")
+DATA_CHS_1_1_COMPGEN(0x008e5fe4, "const t_artifact_attribute_visitor::`vftable'")
 
 // confidence:A; rtti-name; map:43871
-DATA_CHT_1_COMPGEN(0x008d90f4, "const t_spell_attack_visitor::`vftable'")
+DATA_CHS_1_1_COMPGEN(0x008e6024, "const t_spell_attack_visitor::`vftable'")
 
 // === .rdata$r (12 symbols) ===
 
-// confidence:A; rtti-base-descriptor; type-name=.?AVt_influence_visitor@?%C:\Work\game\check_artifact_influence.cpp3111531505@@;bcd=503204;pmd=0,-1,0;attributes=0;validated-hierarchy-link; map:50595
-DATA_CHT_1_COMPGEN(0x00903204, "t_influence_visitor::`RTTI Base Class Descriptor at (0, -1, 0, 0)'")
+// confidence:A; rtti-base-descriptor; type-name=.?AVt_influence_visitor@?%C:\work\game\check_artifact_influence.cpp312346287@@;bcd=5114d0;pmd=0,-1,0;attributes=0;validated-hierarchy-link; map:50595
+DATA_CHS_1_1_COMPGEN(0x009114d0, "t_influence_visitor::`RTTI Base Class Descriptor at (0, -1, 0, 0)'")
 
-// confidence:A; rtti-base-array-pointer; type-name=.?AVt_influence_visitor@?%C:\Work\game\check_artifact_influence.cpp3111531505@@;vft=4d9074;col=503238;td=598578;chd=503228;offset=0;cdOffset=0;validated-hierarchy; map:50596
-DATA_CHT_1_COMPGEN(0x0090321c, "t_influence_visitor::`RTTI Base Class Array'")
+// confidence:A; rtti-base-array-pointer; type-name=.?AVt_influence_visitor@?%C:\work\game\check_artifact_influence.cpp312346287@@;vft=4e5fa4;col=511508;td=5b1928;chd=5114f8;offset=0;cdOffset=0;validated-hierarchy; map:50596
+DATA_CHS_1_1_COMPGEN(0x009114e8, "t_influence_visitor::`RTTI Base Class Array'")
 
-// confidence:A; rtti-hierarchy-pointer; type-name=.?AVt_influence_visitor@?%C:\Work\game\check_artifact_influence.cpp3111531505@@;vft=4d9074;col=503238;td=598578;chd=503228;offset=0;cdOffset=0;validated-hierarchy; map:50597
-DATA_CHT_1_COMPGEN(0x00903228, "t_influence_visitor::`RTTI Class Hierarchy Descriptor'")
+// confidence:A; rtti-hierarchy-pointer; type-name=.?AVt_influence_visitor@?%C:\work\game\check_artifact_influence.cpp312346287@@;vft=4e5fa4;col=511508;td=5b1928;chd=5114f8;offset=0;cdOffset=0;validated-hierarchy; map:50597
+DATA_CHS_1_1_COMPGEN(0x009114f8, "t_influence_visitor::`RTTI Class Hierarchy Descriptor'")
 
-// confidence:A; rtti-col-pointer; type-name=.?AVt_influence_visitor@?%C:\Work\game\check_artifact_influence.cpp3111531505@@;vft=4d9074;col=503238;td=598578;chd=503228;offset=0;cdOffset=0;validated-hierarchy; map:50598
-DATA_CHT_1_COMPGEN(0x00903238, "const t_influence_visitor::`RTTI Complete Object Locator'")
+// confidence:A; rtti-col-pointer; type-name=.?AVt_influence_visitor@?%C:\work\game\check_artifact_influence.cpp312346287@@;vft=4e5fa4;col=511508;td=5b1928;chd=5114f8;offset=0;cdOffset=0;validated-hierarchy; map:50598
+DATA_CHS_1_1_COMPGEN(0x00911508, "const t_influence_visitor::`RTTI Complete Object Locator'")
 
-// confidence:A; rtti-base-descriptor; type-name=.?AVt_artifact_attribute_visitor@?%C:\Work\game\check_artifact_influence.cpp3111531505@@;bcd=50324c;pmd=0,-1,0;attributes=0;validated-hierarchy-link; map:50599
-DATA_CHT_1_COMPGEN(0x0090324c, "t_artifact_attribute_visitor::`RTTI Base Class Descriptor at (0, -1, 0, 0)'")
+// confidence:A; rtti-base-descriptor; type-name=.?AVt_artifact_attribute_visitor@?%C:\work\game\check_artifact_influence.cpp312346287@@;bcd=511520;pmd=0,-1,0;attributes=0;validated-hierarchy-link; map:50599
+DATA_CHS_1_1_COMPGEN(0x00911520, "t_artifact_attribute_visitor::`RTTI Base Class Descriptor at (0, -1, 0, 0)'")
 
-// confidence:A; rtti-base-array-pointer; type-name=.?AVt_artifact_attribute_visitor@?%C:\Work\game\check_artifact_influence.cpp3111531505@@;vft=4d90b4;col=503280;td=5985d0;chd=503270;offset=0;cdOffset=0;validated-hierarchy; map:50600
-DATA_CHT_1_COMPGEN(0x00903264, "t_artifact_attribute_visitor::`RTTI Base Class Array'")
+// confidence:A; rtti-base-array-pointer; type-name=.?AVt_artifact_attribute_visitor@?%C:\work\game\check_artifact_influence.cpp312346287@@;vft=4e5fe4;col=511558;td=5b1980;chd=511548;offset=0;cdOffset=0;validated-hierarchy; map:50600
+DATA_CHS_1_1_COMPGEN(0x00911538, "t_artifact_attribute_visitor::`RTTI Base Class Array'")
 
-// confidence:A; rtti-hierarchy-pointer; type-name=.?AVt_artifact_attribute_visitor@?%C:\Work\game\check_artifact_influence.cpp3111531505@@;vft=4d90b4;col=503280;td=5985d0;chd=503270;offset=0;cdOffset=0;validated-hierarchy; map:50601
-DATA_CHT_1_COMPGEN(0x00903270, "t_artifact_attribute_visitor::`RTTI Class Hierarchy Descriptor'")
+// confidence:A; rtti-hierarchy-pointer; type-name=.?AVt_artifact_attribute_visitor@?%C:\work\game\check_artifact_influence.cpp312346287@@;vft=4e5fe4;col=511558;td=5b1980;chd=511548;offset=0;cdOffset=0;validated-hierarchy; map:50601
+DATA_CHS_1_1_COMPGEN(0x00911548, "t_artifact_attribute_visitor::`RTTI Class Hierarchy Descriptor'")
 
-// confidence:A; rtti-col-pointer; type-name=.?AVt_artifact_attribute_visitor@?%C:\Work\game\check_artifact_influence.cpp3111531505@@;vft=4d90b4;col=503280;td=5985d0;chd=503270;offset=0;cdOffset=0;validated-hierarchy; map:50602
-DATA_CHT_1_COMPGEN(0x00903280, "const t_artifact_attribute_visitor::`RTTI Complete Object Locator'")
+// confidence:A; rtti-col-pointer; type-name=.?AVt_artifact_attribute_visitor@?%C:\work\game\check_artifact_influence.cpp312346287@@;vft=4e5fe4;col=511558;td=5b1980;chd=511548;offset=0;cdOffset=0;validated-hierarchy; map:50602
+DATA_CHS_1_1_COMPGEN(0x00911558, "const t_artifact_attribute_visitor::`RTTI Complete Object Locator'")
 
-// confidence:A; rtti-base-descriptor; type-name=.?AVt_spell_attack_visitor@?%C:\Work\game\check_artifact_influence.cpp3111531505@@;bcd=503294;pmd=0,-1,0;attributes=0;validated-hierarchy-link; map:50603
-DATA_CHT_1_COMPGEN(0x00903294, "t_spell_attack_visitor::`RTTI Base Class Descriptor at (0, -1, 0, 0)'")
+// confidence:A; rtti-base-descriptor; type-name=.?AVt_spell_attack_visitor@?%C:\work\game\check_artifact_influence.cpp312346287@@;bcd=511570;pmd=0,-1,0;attributes=0;validated-hierarchy-link; map:50603
+DATA_CHS_1_1_COMPGEN(0x00911570, "t_spell_attack_visitor::`RTTI Base Class Descriptor at (0, -1, 0, 0)'")
 
-// confidence:A; rtti-base-array-pointer; type-name=.?AVt_spell_attack_visitor@?%C:\Work\game\check_artifact_influence.cpp3111531505@@;vft=4d90f4;col=5032c8;td=598638;chd=5032b8;offset=0;cdOffset=0;validated-hierarchy; map:50604
-DATA_CHT_1_COMPGEN(0x009032ac, "t_spell_attack_visitor::`RTTI Base Class Array'")
+// confidence:A; rtti-base-array-pointer; type-name=.?AVt_spell_attack_visitor@?%C:\work\game\check_artifact_influence.cpp312346287@@;vft=4e6024;col=5115a8;td=5b19e0;chd=511598;offset=0;cdOffset=0;validated-hierarchy; map:50604
+DATA_CHS_1_1_COMPGEN(0x00911588, "t_spell_attack_visitor::`RTTI Base Class Array'")
 
-// confidence:A; rtti-hierarchy-pointer; type-name=.?AVt_spell_attack_visitor@?%C:\Work\game\check_artifact_influence.cpp3111531505@@;vft=4d90f4;col=5032c8;td=598638;chd=5032b8;offset=0;cdOffset=0;validated-hierarchy; map:50605
-DATA_CHT_1_COMPGEN(0x009032b8, "t_spell_attack_visitor::`RTTI Class Hierarchy Descriptor'")
+// confidence:A; rtti-hierarchy-pointer; type-name=.?AVt_spell_attack_visitor@?%C:\work\game\check_artifact_influence.cpp312346287@@;vft=4e6024;col=5115a8;td=5b19e0;chd=511598;offset=0;cdOffset=0;validated-hierarchy; map:50605
+DATA_CHS_1_1_COMPGEN(0x00911598, "t_spell_attack_visitor::`RTTI Class Hierarchy Descriptor'")
 
-// confidence:A; rtti-col-pointer; type-name=.?AVt_spell_attack_visitor@?%C:\Work\game\check_artifact_influence.cpp3111531505@@;vft=4d90f4;col=5032c8;td=598638;chd=5032b8;offset=0;cdOffset=0;validated-hierarchy; map:50606
-DATA_CHT_1_COMPGEN(0x009032c8, "const t_spell_attack_visitor::`RTTI Complete Object Locator'")
+// confidence:A; rtti-col-pointer; type-name=.?AVt_spell_attack_visitor@?%C:\work\game\check_artifact_influence.cpp312346287@@;vft=4e6024;col=5115a8;td=5b19e0;chd=511598;offset=0;cdOffset=0;validated-hierarchy; map:50606
+DATA_CHS_1_1_COMPGEN(0x009115a8, "const t_spell_attack_visitor::`RTTI Complete Object Locator'")
 
 // === .data (3 symbols) ===
 
-// confidence:A; rtti-type-name; type-name=.?AVt_influence_visitor@?%C:\Work\game\check_artifact_influence.cpp3111531505@@;td=598578;validated-header; map:58165
-DATA_CHT_1_COMPGEN(0x00998578, "t_influence_visitor `RTTI Type Descriptor'")
+// confidence:A; rtti-type-name; type-name=.?AVt_influence_visitor@?%C:\work\game\check_artifact_influence.cpp312346287@@;td=5b1928;validated-header; map:58165
+DATA_CHS_1_1_COMPGEN(0x009b1928, "t_influence_visitor `RTTI Type Descriptor'")
 
-// confidence:A; rtti-type-name; type-name=.?AVt_artifact_attribute_visitor@?%C:\Work\game\check_artifact_influence.cpp3111531505@@;td=5985d0;validated-header; map:58166
-DATA_CHT_1_COMPGEN(0x009985d0, "t_artifact_attribute_visitor `RTTI Type Descriptor'")
+// confidence:A; rtti-type-name; type-name=.?AVt_artifact_attribute_visitor@?%C:\work\game\check_artifact_influence.cpp312346287@@;td=5b1980;validated-header; map:58166
+DATA_CHS_1_1_COMPGEN(0x009b1980, "t_artifact_attribute_visitor `RTTI Type Descriptor'")
 
-// confidence:A; rtti-type-name; type-name=.?AVt_spell_attack_visitor@?%C:\Work\game\check_artifact_influence.cpp3111531505@@;td=598638;validated-header; map:58167
-DATA_CHT_1_COMPGEN(0x00998638, "t_spell_attack_visitor `RTTI Type Descriptor'")
+// confidence:A; rtti-type-name; type-name=.?AVt_spell_attack_visitor@?%C:\work\game\check_artifact_influence.cpp312346287@@;td=5b19e0;validated-header; map:58167
+DATA_CHS_1_1_COMPGEN(0x009b19e0, "t_spell_attack_visitor `RTTI Type Descriptor'")

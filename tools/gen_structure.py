@@ -364,6 +364,8 @@ def main(target):
     for r in names:
         if r["tier"] not in {"A", "B", "C", "D"} or not r["method"]:
             raise ValueError(f"retail name missing tier/method: {r['rva']}")
+        if not r["map_id"] and r["method"].startswith(("library-", "thunk", "dyninit-")):
+            continue                                     # named in the exe, but no symbol of the map to list it under
         if r["map_id"] not in by_id:
             raise ValueError(f"retail name has unknown map_id: {r['rva']}")
         retail[r["map_id"]].append(dict(r, display_size=r["size"] or function_sizes.get(int(r["rva"], 16), "")))

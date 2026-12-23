@@ -1,30 +1,30 @@
 // flotsam.cpp — generated source carcass, not a buildable reconstruction.
 // Source [B]: inferred .cpp basename from map object; extension not recorded
-// Target: cht-1.x; sha256=e8c0ad0fac9e62bde8764761ec48bce387d0a92f1747eca9c6b79479b1f8d53f
-// Accounted 25/37 (A:13 B:2 C:0); unaccounted 12; skipped std 1.
+// Target: chs-1.1; sha256=749411d9854988cbdf6e4a6d3d9b67fe9bb517cf95c32840e6eb6957bb7f3c18
+// Accounted 25/37 (A:18 B:6 C:1); unaccounted 12; skipped std 1.
 // Debug signatures; arg_N names are synthetic. Bodies and initial values are unavailable.
 // map:N identifies ../symbols.tsv map_id (full signatures, evidence, and address provenance).
-// VA_CHT_1/DATA_CHT_1: absolute VAs; confidence: A/B/C. Pointer-chain evidence uses RVAs.
+// VA_CHS_1_1/DATA_CHS_1_1: absolute VAs; confidence: A/B/C. Pointer-chain evidence uses RVAs.
 
 #include "../va.h"
 
 // === .text (17 symbols) ===
 
-// confidence:D; dyninit-init; owner-conf-C;review-status=unreviewed;classification=D:not-a-best-guess; map:65423; name:C (dyninit; see ledger)
-VA_CHT_1_COMPGEN(0x006ae0b0, 0x1c, STATIC_INIT_DISPATCH, "flotsam#1")
+// confidence:C; dyninit-init; owner-conf-C; map:65423; name:C (dyninit; see ledger)
+VA_CHS_1_1_COMPGEN(0x006b7540, 0x1c, STATIC_INIT_DISPATCH, "flotsam#1")
 
 // name:C; dyninit; see ledger; map:65424
-VA_CHT_1_COMPGEN(UNACCOUNTED, UNKNOWN_SIZE, STATIC_CTOR, "flotsam#1")
+VA_CHS_1_1_COMPGEN(UNACCOUNTED, UNKNOWN_SIZE, STATIC_CTOR, "flotsam#1")
 
-// confidence:D; align-order; retn,stable,vptr;review-status=unreviewed;classification=D:not-a-best-guess; map:26303
-VA_CHT_1(0x006ae0d0, 0x16f)
+// confidence:A; read; stores the t_flotsam vftables after copying the stationary object, then rolls 5..10 at +0x4c and (10 - roll) * 100 gold at +0x48; map:26303
+VA_CHS_1_1(0x006b7560, 0x16b)
 t_flotsam::t_flotsam(t_stationary_adventure_object const& arg_0)
 {
     // Body unavailable.
 }
 
-// confidence:D; align-order; retn,stable,vslot;review-status=unreviewed;classification=D:not-a-best-guess; map:26304
-VA_CHT_1(0x006ae2d0, 0x388)
+// confidence:A; read; slot 3 of t_flotsam: adds the amounts at +0x48 and +0x4c to two materials of the owner, shows the dialog with both and removes the object; ret 0x10; map:26304
+VA_CHS_1_1(0x006b7760, 0x39e)
 void t_flotsam::activate_trigger(
     t_army* arg_0,
     t_adv_map_point const& arg_1,
@@ -35,8 +35,8 @@ void t_flotsam::activate_trigger(
     // Body unavailable.
 }
 
-// confidence:D; align-order; retn,stable,vslot;review-status=unreviewed;classification=D:not-a-best-guess; map:26305
-VA_CHT_1(0x006ae660, 0x79)
+// confidence:B; anchor; virtual; map:26305
+VA_CHS_1_1(0x006b7b00, 0x79)
 bool t_flotsam::read(
     std::basic_streambuf<char, std::char_traits<char>>& arg_0,
     t_qualified_adv_object_type const& arg_1,
@@ -46,57 +46,57 @@ bool t_flotsam::read(
     // Body unavailable.
 }
 
-// confidence:D; align-order; retn,stable;review-status=unreviewed;classification=D:not-a-best-guess; map:26306
-VA_CHT_1(0x006ae6e0, 0x69)
+// confidence:B; anchor; virtual; map:26306
+VA_CHS_1_1(0x006b7b80, 0x69)
 bool t_flotsam::write(std::basic_streambuf<char, std::char_traits<char>>& arg_0) const
 {
     // Body unavailable.
 }
 
-// confidence:D; align-order; retn,stable,vslot;review-status=unreviewed;classification=D:not-a-best-guess; map:26307
-VA_CHT_1(0x006ae750, 0x2e)
+// confidence:B; anchor; virtual; map:26307
+VA_CHS_1_1(0x006b7bf0, 0x2e)
 float t_flotsam::ai_value(t_adventure_ai const& arg_0, t_creature_array const& arg_1, int arg_2) const
 {
     // Body unavailable.
 }
 
-// confidence:D; dyninit-tinit; owner-conf-B;review-status=unreviewed;classification=D:not-a-best-guess; map:65425; name:B (dyninit; see ledger)
-VA_CHT_1_COMPGEN(0x006ae8d0, 0x20, STATIC_INIT_DISPATCH, flotsam)
+// confidence:B; dyninit-tinit; owner-conf-B; map:65425; name:B (dyninit; see ledger)
+VA_CHS_1_1_COMPGEN(0x006b7d80, 0x20, STATIC_INIT_DISPATCH, flotsam)
 
-// confidence:D; align-band; retn,stable,vslot;review-status=unreviewed;classification=D:not-a-best-guess; map:26308
-VA_CHT_1_COMPGEN(0x006ae240, 0x2d, SCALAR_DELETING_DTOR, t_flotsam)
+// name:A; map symbol; map:26308
+VA_CHS_1_1_COMPGEN(UNACCOUNTED, UNKNOWN_SIZE, SCALAR_DELETING_DTOR, t_flotsam)
 
-// name:A; map symbol; map:26309
-VA_CHT_1_COMPGEN(UNACCOUNTED, UNKNOWN_SIZE, VECTOR_DELETING_DTOR, t_flotsam)
+// confidence:A; read; slot 0 of t_flotsam: calls 2b7700, destroys the virtual base at +0x54, tests bit 0 and frees; shares its body with map 26308; map:26309
+VA_CHS_1_1_COMPGEN(0x006b76d0, 0x2d, VECTOR_DELETING_DTOR, t_flotsam)
 
-// confidence:D; align-band; retn,stable;review-status=unreviewed;classification=D:not-a-best-guess; map:26310
-VA_CHT_1(0x006ae270, 0x57)
+// name:A; map symbol; map:26310
+VA_CHS_1_1(UNACCOUNTED, UNKNOWN_SIZE)
 // public: void t_flotsam::`vbase dtor'(void)
 // Function body not reconstructed; signature retained as a comment.
 
-// name:A; map symbol; map:26311
-VA_CHT_1(UNACCOUNTED, UNKNOWN_SIZE)
+// confidence:A; read; called by slot 0 of t_flotsam: ~t_adventure_object, then ~t_abstract_stationary_adv_object at +0x4c; map:26311
+VA_CHS_1_1(0x006b7700, 0x57)
 t_flotsam::~t_flotsam()
 {
     // Body unavailable.
 }
 
 // name:A; map symbol; map:26312
-VA_CHT_1(UNACCOUNTED, UNKNOWN_SIZE)
+VA_CHS_1_1(UNACCOUNTED, UNKNOWN_SIZE)
 t_object_registration<t_flotsam>::t_object_registration<t_flotsam>(t_adv_object_type arg_0)
 {
     // Body unavailable.
 }
 
 // name:A; map symbol; map:26313
-VA_CHT_1(UNACCOUNTED, UNKNOWN_SIZE)
+VA_CHS_1_1(UNACCOUNTED, UNKNOWN_SIZE)
 t_object_factory<t_flotsam>::t_object_factory<t_flotsam>()
 {
     // Body unavailable.
 }
 
-// confidence:A; align-band; retn,stable,vslot;vftable-certificate=2ae780:26314;class=t_object_factory<class t_flotsam>;proof=unique-hierarchy-method-and-slot-cleanup;cleanup=8;checked-rtti-and-raw-slots;vft=4e182c,col=50c224,offset=0,slot=0,entry=2ae780; map:26314
-VA_CHT_1(0x006ae780, 0x14a)
+// confidence:A; read; slot 0 of t_object_factory<t_flotsam>: operator new(0x60), builds a temporary stationary object and calls the t_flotsam constructor; map:26314
+VA_CHS_1_1(0x006b7c20, 0x157)
 t_stationary_adventure_object* t_object_factory<t_flotsam>::create(
     std::string const& arg_0,
     t_qualified_adv_object_type const& arg_1
@@ -105,74 +105,74 @@ t_stationary_adventure_object* t_object_factory<t_flotsam>::create(
     // Body unavailable.
 }
 
-// name:A; map symbol; map:26315
-VA_CHT_1_COMPGEN(UNACCOUNTED, UNKNOWN_SIZE, VECTOR_DELETING_DTOR, t_flotsam)
+// confidence:A; thunk; adjusts this by 0x8 and jumps to 2b76d0; map:26315
+VA_CHS_1_1_COMPGEN(0x006b7da0, 0x8, VECTOR_DELETING_DTOR, t_flotsam)
 
-// confidence:D; align-order; stable;review-status=unreviewed;classification=D:not-a-best-guess; map:26316
-VA_CHT_1_COMPGEN(0x006ae900, 0xb, VECTOR_DELETING_DTOR, t_flotsam)
+// name:A; map symbol; map:26316
+VA_CHS_1_1_COMPGEN(UNACCOUNTED, UNKNOWN_SIZE, VECTOR_DELETING_DTOR, t_flotsam)
 
 // === .rdata (7 symbols) ===
 
 // name:A; map symbol; map:44521
-DATA_CHT_1_COMPGEN(UNACCOUNTED, "const t_flotsam::`vftable'{for `t_adv_object_map_info'}")
+DATA_CHS_1_1_COMPGEN(UNACCOUNTED, "const t_flotsam::`vftable'{for `t_adv_object_map_info'}")
 
 // confidence:A; rtti-name; map:44522
-DATA_CHT_1_COMPGEN(0x008e1834, "const t_flotsam::`vftable'")
+DATA_CHS_1_1_COMPGEN(0x008ee64c, "const t_flotsam::`vftable'")
 
 // confidence:B; rtti-order; map:44523
-DATA_CHT_1_COMPGEN(0x008e18f4, "const t_flotsam::`vftable'{for `t_adventure_object_memory_cache_refrence'}")
+DATA_CHS_1_1_COMPGEN(0x008ee70c, "const t_flotsam::`vftable'{for `t_adventure_object_memory_cache_refrence'}")
 
 // confidence:B; rtti-order; map:44524
-DATA_CHT_1_COMPGEN(0x008e18fc, "const t_flotsam::`vftable'{for `t_counted_object'}")
+DATA_CHS_1_1_COMPGEN(0x008ee714, "const t_flotsam::`vftable'{for `t_counted_object'}")
 
 // name:A; map symbol; map:44525
-DATA_CHT_1_COMPGEN(UNACCOUNTED, "const t_flotsam::`vbtable'{for `t_adventure_object'}")
+DATA_CHS_1_1_COMPGEN(UNACCOUNTED, "const t_flotsam::`vbtable'{for `t_adventure_object'}")
 
 // name:A; map symbol; map:44526
-DATA_CHT_1_COMPGEN(UNACCOUNTED, "const t_flotsam::`vbtable'{for `t_abstract_stationary_adv_object'}")
+DATA_CHS_1_1_COMPGEN(UNACCOUNTED, "const t_flotsam::`vbtable'{for `t_abstract_stationary_adv_object'}")
 
 // confidence:A; rtti-name; map:44527
-DATA_CHT_1_COMPGEN(0x008e182c, "const t_object_factory<t_flotsam>::`vftable'")
+DATA_CHS_1_1_COMPGEN(0x008ee644, "const t_object_factory<t_flotsam>::`vftable'")
 
 // === .rdata$r (11 symbols) ===
 
 // name:A; map symbol; map:52566
-DATA_CHT_1_COMPGEN(UNACCOUNTED, "const t_flotsam::`RTTI Complete Object Locator'{for `t_adv_object_map_info'}")
+DATA_CHS_1_1_COMPGEN(UNACCOUNTED, "const t_flotsam::`RTTI Complete Object Locator'{for `t_adv_object_map_info'}")
 
-// confidence:A; rtti-col-pointer; type-name=.?AVt_flotsam@@;vft=4e1834;col=50c2c4;td=5a4eb0;chd=50c2b4;offset=92;cdOffset=0;validated-hierarchy; map:52567
-DATA_CHT_1_COMPGEN(0x0090c2c4, "const t_flotsam::`RTTI Complete Object Locator'")
+// confidence:A; rtti-col-pointer; type-name=.?AVt_flotsam@@;vft=4ee64c;col=51b2c0;td=5be370;chd=51b348;offset=92;cdOffset=0;validated-hierarchy; map:52567
+DATA_CHS_1_1_COMPGEN(0x0091b2c0, "const t_flotsam::`RTTI Complete Object Locator'")
 
 // name:A; map symbol; map:52568
-DATA_CHT_1_COMPGEN(UNACCOUNTED, "const t_flotsam::`RTTI Complete Object Locator'{for `t_adventure_object_memory_cache_refrence'}")
+DATA_CHS_1_1_COMPGEN(UNACCOUNTED, "const t_flotsam::`RTTI Complete Object Locator'{for `t_adventure_object_memory_cache_refrence'}")
 
-// confidence:A; rtti-base-descriptor; type-name=.?AVt_flotsam@@;bcd=50c274;pmd=0,-1,0;attributes=0;validated-hierarchy-link; map:52569
-DATA_CHT_1_COMPGEN(0x0090c274, "t_flotsam::`RTTI Base Class Descriptor at (0, -1, 0, 0)'")
+// confidence:A; rtti-base-descriptor; type-name=.?AVt_flotsam@@;bcd=51b308;pmd=0,-1,0;attributes=0;validated-hierarchy-link; map:52569
+DATA_CHS_1_1_COMPGEN(0x0091b308, "t_flotsam::`RTTI Base Class Descriptor at (0, -1, 0, 0)'")
 
-// confidence:A; rtti-base-array-pointer; type-name=.?AVt_flotsam@@;vft=4e1834;col=50c2c4;td=5a4eb0;chd=50c2b4;offset=92;cdOffset=0;validated-hierarchy; map:52570
-DATA_CHT_1_COMPGEN(0x0090c28c, "t_flotsam::`RTTI Base Class Array'")
+// confidence:A; rtti-base-array-pointer; type-name=.?AVt_flotsam@@;vft=4ee64c;col=51b2c0;td=5be370;chd=51b348;offset=92;cdOffset=0;validated-hierarchy; map:52570
+DATA_CHS_1_1_COMPGEN(0x0091b320, "t_flotsam::`RTTI Base Class Array'")
 
-// confidence:A; rtti-hierarchy-pointer; type-name=.?AVt_flotsam@@;vft=4e1834;col=50c2c4;td=5a4eb0;chd=50c2b4;offset=92;cdOffset=0;validated-hierarchy; map:52571
-DATA_CHT_1_COMPGEN(0x0090c2b4, "t_flotsam::`RTTI Class Hierarchy Descriptor'")
+// confidence:A; rtti-hierarchy-pointer; type-name=.?AVt_flotsam@@;vft=4ee64c;col=51b2c0;td=5be370;chd=51b348;offset=92;cdOffset=0;validated-hierarchy; map:52571
+DATA_CHS_1_1_COMPGEN(0x0091b348, "t_flotsam::`RTTI Class Hierarchy Descriptor'")
 
 // name:A; map symbol; map:52572
-DATA_CHT_1_COMPGEN(UNACCOUNTED, "const t_flotsam::`RTTI Complete Object Locator'{for `t_counted_object'}")
+DATA_CHS_1_1_COMPGEN(UNACCOUNTED, "const t_flotsam::`RTTI Complete Object Locator'{for `t_counted_object'}")
 
-// confidence:A; rtti-base-descriptor; type-name=.?AV?$t_object_factory@Vt_flotsam@@@@;bcd=50c1f0;pmd=0,-1,0;attributes=0;validated-hierarchy-link; map:52573
-DATA_CHT_1_COMPGEN(0x0090c1f0, "t_object_factory<t_flotsam>::`RTTI Base Class Descriptor at (0, -1, 0, 0)'")
+// confidence:A; rtti-base-descriptor; type-name=.?AV?$t_object_factory@Vt_flotsam@@@@;bcd=51b270;pmd=0,-1,0;attributes=0;validated-hierarchy-link; map:52573
+DATA_CHS_1_1_COMPGEN(0x0091b270, "t_object_factory<t_flotsam>::`RTTI Base Class Descriptor at (0, -1, 0, 0)'")
 
-// confidence:A; rtti-base-array-pointer; type-name=.?AV?$t_object_factory@Vt_flotsam@@@@;vft=4e182c;col=50c224;td=5a4e80;chd=50c214;offset=0;cdOffset=0;validated-hierarchy; map:52574
-DATA_CHT_1_COMPGEN(0x0090c208, "t_object_factory<t_flotsam>::`RTTI Base Class Array'")
+// confidence:A; rtti-base-array-pointer; type-name=.?AV?$t_object_factory@Vt_flotsam@@@@;vft=4ee644;col=51b2a8;td=5be340;chd=51b298;offset=0;cdOffset=0;validated-hierarchy; map:52574
+DATA_CHS_1_1_COMPGEN(0x0091b288, "t_object_factory<t_flotsam>::`RTTI Base Class Array'")
 
-// confidence:A; rtti-hierarchy-pointer; type-name=.?AV?$t_object_factory@Vt_flotsam@@@@;vft=4e182c;col=50c224;td=5a4e80;chd=50c214;offset=0;cdOffset=0;validated-hierarchy; map:52575
-DATA_CHT_1_COMPGEN(0x0090c214, "t_object_factory<t_flotsam>::`RTTI Class Hierarchy Descriptor'")
+// confidence:A; rtti-hierarchy-pointer; type-name=.?AV?$t_object_factory@Vt_flotsam@@@@;vft=4ee644;col=51b2a8;td=5be340;chd=51b298;offset=0;cdOffset=0;validated-hierarchy; map:52575
+DATA_CHS_1_1_COMPGEN(0x0091b298, "t_object_factory<t_flotsam>::`RTTI Class Hierarchy Descriptor'")
 
-// confidence:A; rtti-col-pointer; type-name=.?AV?$t_object_factory@Vt_flotsam@@@@;vft=4e182c;col=50c224;td=5a4e80;chd=50c214;offset=0;cdOffset=0;validated-hierarchy; map:52576
-DATA_CHT_1_COMPGEN(0x0090c224, "const t_object_factory<t_flotsam>::`RTTI Complete Object Locator'")
+// confidence:A; rtti-col-pointer; type-name=.?AV?$t_object_factory@Vt_flotsam@@@@;vft=4ee644;col=51b2a8;td=5be340;chd=51b298;offset=0;cdOffset=0;validated-hierarchy; map:52576
+DATA_CHS_1_1_COMPGEN(0x0091b2a8, "const t_object_factory<t_flotsam>::`RTTI Complete Object Locator'")
 
 // === .data (2 symbols) ===
 
-// confidence:A; rtti-type-name; type-name=.?AVt_flotsam@@;td=5a4eb0;validated-header; map:58629
-DATA_CHT_1_COMPGEN(0x009a4eb0, "t_flotsam `RTTI Type Descriptor'")
+// confidence:A; rtti-type-name; type-name=.?AVt_flotsam@@;td=5be370;validated-header; map:58629
+DATA_CHS_1_1_COMPGEN(0x009be370, "t_flotsam `RTTI Type Descriptor'")
 
-// confidence:A; rtti-type-name; type-name=.?AV?$t_object_factory@Vt_flotsam@@@@;td=5a4e80;validated-header; map:58630
-DATA_CHT_1_COMPGEN(0x009a4e80, "t_object_factory<t_flotsam> `RTTI Type Descriptor'")
+// confidence:A; rtti-type-name; type-name=.?AV?$t_object_factory@Vt_flotsam@@@@;td=5be340;validated-header; map:58630
+DATA_CHS_1_1_COMPGEN(0x009be340, "t_object_factory<t_flotsam> `RTTI Type Descriptor'")

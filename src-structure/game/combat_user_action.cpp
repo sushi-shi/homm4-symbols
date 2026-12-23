@@ -1,53 +1,53 @@
 // combat_user_action.cpp — generated source carcass, not a buildable reconstruction.
 // Source [A]: anonymous-namespace source tag: C:\work\game\combat_user_action.cpp
-// Target: cht-1.x; sha256=e8c0ad0fac9e62bde8764761ec48bce387d0a92f1747eca9c6b79479b1f8d53f
-// Accounted 79/127 (A:51 B:0 C:0); unaccounted 48; skipped std 1.
+// Target: chs-1.1; sha256=749411d9854988cbdf6e4a6d3d9b67fe9bb517cf95c32840e6eb6957bb7f3c18
+// Accounted 83/127 (A:54 B:11 C:18); unaccounted 44; skipped std 1.
 // Debug signatures; arg_N names are synthetic. Bodies and initial values are unavailable.
 // map:N identifies ../symbols.tsv map_id (full signatures, evidence, and address provenance).
-// VA_CHT_1/DATA_CHT_1: absolute VAs; confidence: A/B/C. Pointer-chain evidence uses RVAs.
+// VA_CHS_1_1/DATA_CHS_1_1: absolute VAs; confidence: A/B/C. Pointer-chain evidence uses RVAs.
 
 #include "../va.h"
 
 // === .text (85 symbols) ===
 
-// confidence:D; dyninit-init; owner-conf-C;review-status=unreviewed;classification=D:not-a-best-guess; map:67354; name:C (dyninit; see ledger)
-VA_CHT_1_COMPGEN(0x005f24d0, 0x15, STATIC_INIT_DISPATCH, "combat_user_action#1")
+// confidence:C; dyninit-init; owner-conf-C; map:67354; name:C (dyninit; see ledger)
+VA_CHS_1_1_COMPGEN(0x005f97d0, 0x15, STATIC_INIT_DISPATCH, "combat_user_action#1")
 
 // name:C; dyninit; see ledger; map:67355
-VA_CHT_1_COMPGEN(UNACCOUNTED, UNKNOWN_SIZE, STATIC_CTOR, "combat_user_action#1")
+VA_CHS_1_1_COMPGEN(UNACCOUNTED, UNKNOWN_SIZE, STATIC_CTOR, "combat_user_action#1")
 
-// confidence:D; dyninit-init; owner-conf-C;review-status=unreviewed;classification=D:not-a-best-guess; map:67356; name:C (dyninit; see ledger)
-VA_CHT_1_COMPGEN(0x005f24f0, 0x15, STATIC_INIT_DISPATCH, "combat_user_action#2")
+// confidence:C; dyninit-init; owner-conf-C; map:67356; name:C (dyninit; see ledger)
+VA_CHS_1_1_COMPGEN(0x005f97f0, 0x15, STATIC_INIT_DISPATCH, "combat_user_action#2")
 
 // name:C; dyninit; see ledger; map:67357
-VA_CHT_1_COMPGEN(UNACCOUNTED, UNKNOWN_SIZE, STATIC_CTOR, "combat_user_action#2")
+VA_CHS_1_1_COMPGEN(UNACCOUNTED, UNKNOWN_SIZE, STATIC_CTOR, "combat_user_action#2")
 
-// confidence:D; dyninit-init; owner-conf-C;review-status=unreviewed;classification=D:not-a-best-guess; map:67358; name:C (dyninit; see ledger)
-VA_CHT_1_COMPGEN(0x005f2510, 0x15, STATIC_INIT_DISPATCH, "combat_user_action#3")
+// confidence:C; dyninit-init; owner-conf-C; map:67358; name:C (dyninit; see ledger)
+VA_CHS_1_1_COMPGEN(0x005f9810, 0x15, STATIC_INIT_DISPATCH, "combat_user_action#3")
 
 // name:C; dyninit; see ledger; map:67359
-VA_CHT_1_COMPGEN(UNACCOUNTED, UNKNOWN_SIZE, STATIC_CTOR, "combat_user_action#3")
+VA_CHS_1_1_COMPGEN(UNACCOUNTED, UNKNOWN_SIZE, STATIC_CTOR, "combat_user_action#3")
 
-// confidence:D; dyninit-init; owner-conf-C;review-status=unreviewed;classification=D:not-a-best-guess; map:67360; name:C (dyninit; see ledger)
-VA_CHT_1_COMPGEN(0x005f2530, 0x15, STATIC_INIT_DISPATCH, "combat_user_action#4")
+// confidence:C; dyninit-init; owner-conf-C; map:67360; name:C (dyninit; see ledger)
+VA_CHS_1_1_COMPGEN(0x005f9830, 0x15, STATIC_INIT_DISPATCH, "combat_user_action#4")
 
 // name:C; dyninit; see ledger; map:67361
-VA_CHT_1_COMPGEN(UNACCOUNTED, UNKNOWN_SIZE, STATIC_CTOR, "combat_user_action#4")
+VA_CHS_1_1_COMPGEN(UNACCOUNTED, UNKNOWN_SIZE, STATIC_CTOR, "combat_user_action#4")
 
-// confidence:D; dyninit-init; owner-conf-C;review-status=unreviewed;classification=D:not-a-best-guess; map:67362; name:C (dyninit; see ledger)
-VA_CHT_1_COMPGEN(0x005f2550, 0x10, STATIC_INIT_DISPATCH, "combat_user_action#5")
+// confidence:C; dyninit-init; owner-conf-C; map:67362; name:C (dyninit; see ledger)
+VA_CHS_1_1_COMPGEN(0x005f9850, 0x10, STATIC_INIT_DISPATCH, "combat_user_action#5")
 
 // name:C; dyninit; see ledger; map:67363
-VA_CHT_1_COMPGEN(UNACCOUNTED, UNKNOWN_SIZE, STATIC_CTOR, "combat_user_action#5")
+VA_CHS_1_1_COMPGEN(UNACCOUNTED, UNKNOWN_SIZE, STATIC_CTOR, "combat_user_action#5")
 
-// confidence:D; dyninit-init; owner-conf-C;review-status=unreviewed;classification=D:not-a-best-guess; map:67364; name:C (dyninit; see ledger)
-VA_CHT_1_COMPGEN(0x005f2560, 0x15, STATIC_INIT_DISPATCH, "combat_user_action#6")
+// confidence:C; dyninit-init; owner-conf-C; map:67364; name:C (dyninit; see ledger)
+VA_CHS_1_1_COMPGEN(0x005f9860, 0x15, STATIC_INIT_DISPATCH, "combat_user_action#6")
 
 // name:C; dyninit; see ledger; map:67365
-VA_CHT_1_COMPGEN(UNACCOUNTED, UNKNOWN_SIZE, STATIC_CTOR, "combat_user_action#6")
+VA_CHS_1_1_COMPGEN(UNACCOUNTED, UNKNOWN_SIZE, STATIC_CTOR, "combat_user_action#6")
 
 // name:A; map symbol; map:22335
-VA_CHT_1(UNACCOUNTED, UNKNOWN_SIZE)
+VA_CHS_1_1(UNACCOUNTED, UNKNOWN_SIZE)
 t_combat_user_action::~t_combat_user_action()
 {
     // Body unavailable.
@@ -56,7 +56,7 @@ t_combat_user_action::~t_combat_user_action()
 namespace {
 
 // name:A; map symbol; map:22336
-VA_CHT_1(UNACCOUNTED, UNKNOWN_SIZE)
+VA_CHS_1_1(UNACCOUNTED, UNKNOWN_SIZE)
 t_combat_user_action_area::t_combat_user_action_area(
     t_screen_point const& arg_0,
     t_map_point_2d const& arg_1,
@@ -66,29 +66,29 @@ t_combat_user_action_area::t_combat_user_action_area(
     // Body unavailable.
 }
 
-// confidence:A; align-order; retn,stable,vslot;vftable-certificate=1f2580:22337;class=?%C:\work\game\combat_user_action.cpp2954624106::t_combat_user_action_area;proof=unique-hierarchy-method-and-slot-cleanup;cleanup=4;checked-rtti-and-raw-slots;vft=4ddeac,col=5070f4,offset=0,slot=1,entry=1f2580; map:22337
-VA_CHT_1(0x005f2580, 0x27)
+// confidence:B; anchor; virtual; map:22337
+VA_CHS_1_1(0x005f9880, 0x27)
 void t_combat_user_action_area::execute(t_battlefield& arg_0) const
 {
     // Body unavailable.
 }
 
 // name:A; map symbol; map:22338
-VA_CHT_1(UNACCOUNTED, UNKNOWN_SIZE)
+VA_CHS_1_1(UNACCOUNTED, UNKNOWN_SIZE)
 t_combat_cursor_mode t_combat_user_action_area::get_action() const
 {
     // Body unavailable.
 }
 
-// confidence:A; align-order; retn,stable,vslot;vftable-certificate=1f25b0:22339;class=?%C:\work\game\combat_user_action.cpp2954624106::t_combat_user_action_area;proof=unique-hierarchy-method-and-slot-cleanup;cleanup=8;checked-rtti-and-raw-slots;vft=4ddeac,col=5070f4,offset=0,slot=3,entry=1f25b0; map:22339
-VA_CHT_1(0x005f25b0, 0x50)
+// confidence:B; anchor; virtual; map:22339
+VA_CHS_1_1(0x005f98b0, 0x50)
 t_mouse_window* t_combat_user_action_area::get_cursor(t_battlefield& arg_0, std::string& arg_1)
 {
     // Body unavailable.
 }
 
 // name:A; map symbol; map:22340
-VA_CHT_1(UNACCOUNTED, UNKNOWN_SIZE)
+VA_CHS_1_1(UNACCOUNTED, UNKNOWN_SIZE)
 t_combat_user_action_melee::t_combat_user_action_melee(
     t_screen_point const& arg_0,
     t_attack_angle const& arg_1,
@@ -98,50 +98,50 @@ t_combat_user_action_melee::t_combat_user_action_melee(
     // Body unavailable.
 }
 
-// confidence:A; align-order; retn,stable,vslot;vftable-certificate=1f2600:22341;class=?%C:\work\game\combat_user_action.cpp2954624106::t_combat_user_action_melee;proof=unique-hierarchy-method-and-slot-cleanup;cleanup=4;checked-rtti-and-raw-slots;vft=4dded4,col=507140,offset=0,slot=1,entry=1f2600; map:22341
-VA_CHT_1(0x005f2600, 0x31)
+// confidence:B; anchor; virtual; map:22341
+VA_CHS_1_1(0x005f9900, 0x31)
 void t_combat_user_action_melee::execute(t_battlefield& arg_0) const
 {
     // Body unavailable.
 }
 
 // name:A; map symbol; map:22342
-VA_CHT_1(UNACCOUNTED, UNKNOWN_SIZE)
+VA_CHS_1_1(UNACCOUNTED, UNKNOWN_SIZE)
 t_combat_cursor_mode t_combat_user_action_melee::get_action() const
 {
     // Body unavailable.
 }
 
-// confidence:A; align-order; retn,stable,vslot;vftable-certificate=1f2640:22343;class=?%C:\work\game\combat_user_action.cpp2954624106::t_combat_user_action_melee;proof=unique-hierarchy-method-and-slot-cleanup;cleanup=8;checked-rtti-and-raw-slots;vft=4dded4,col=507140,offset=0,slot=3,entry=1f2640; map:22343
-VA_CHT_1(0x005f2640, 0xbf)
+// confidence:B; anchor; virtual; map:22343
+VA_CHS_1_1(0x005f9940, 0xbb)
 t_mouse_window* t_combat_user_action_melee::get_cursor(t_battlefield& arg_0, std::string& arg_1)
 {
     // Body unavailable.
 }
 
 // name:A; map symbol; map:22344
-VA_CHT_1(UNACCOUNTED, UNKNOWN_SIZE)
+VA_CHS_1_1(UNACCOUNTED, UNKNOWN_SIZE)
 t_combat_user_action_move::t_combat_user_action_move(t_screen_point const& arg_0, t_map_point_2d const& arg_1)
 {
     // Body unavailable.
 }
 
-// confidence:A; align-order; retn,stable,vslot;vftable-certificate=1f2700:22345;class=?%C:\work\game\combat_user_action.cpp2954624106::t_combat_user_action_move;proof=unique-hierarchy-method-and-slot-cleanup;cleanup=4;checked-rtti-and-raw-slots;vft=4ddee8,col=50718c,offset=0,slot=1,entry=1f2700; map:22345
-VA_CHT_1(0x005f2700, 0x27)
+// confidence:B; anchor; virtual; map:22345
+VA_CHS_1_1(0x005f9a00, 0x27)
 void t_combat_user_action_move::execute(t_battlefield& arg_0) const
 {
     // Body unavailable.
 }
 
-// name:A; map symbol; map:22346
-VA_CHT_1(UNACCOUNTED, UNKNOWN_SIZE)
+// confidence:A; read; slot 2 of the t_combat_user_action_move vftable, returns 4; get_combat_user_action uses mode 4 for create_move_action; map:22346
+VA_CHS_1_1(0x005f9a30, 0x6)
 t_combat_cursor_mode t_combat_user_action_move::get_action() const
 {
     // Body unavailable.
 }
 
-// confidence:A; align-order; retn,stable,vslot;vftable-certificate=1f2730:22347;class=?%C:\work\game\combat_user_action.cpp2954624106::t_combat_user_action_move;proof=unique-hierarchy-method-and-slot-cleanup;cleanup=8;checked-rtti-and-raw-slots;vft=4ddee8,col=50718c,offset=0,slot=3,entry=1f2730; map:22347
-VA_CHT_1(0x005f2730, 0x26)
+// confidence:B; anchor; virtual; map:22347
+VA_CHS_1_1(0x005f9a40, 0x26)
 t_mouse_window* t_combat_user_action_move::get_cursor(t_battlefield& arg_0, std::string& arg_1)
 {
     // Body unavailable.
@@ -149,58 +149,58 @@ t_mouse_window* t_combat_user_action_move::get_cursor(t_battlefield& arg_0, std:
 
 } // anonymous namespace
 
-// confidence:D; dyninit-init; owner-conf-C;review-status=unreviewed;classification=D:not-a-best-guess; map:67366; name:C (dyninit; see ledger)
-VA_CHT_1_COMPGEN(0x005f2760, 0x11, STATIC_INIT_DISPATCH, "combat_user_action#7")
+// confidence:C; dyninit-init; owner-conf-C; map:67366; name:C (dyninit; see ledger)
+VA_CHS_1_1_COMPGEN(0x005f9a70, 0x11, STATIC_INIT_DISPATCH, "combat_user_action#7")
 
-// confidence:D; dyninit-ctor; owner-conf-C;review-status=unreviewed;classification=D:not-a-best-guess; map:67367; name:C (dyninit; see ledger)
-VA_CHT_1_COMPGEN(0x005f2780, 0xd1, STATIC_CTOR, "combat_user_action#7")
+// confidence:C; dyninit-ctor; owner-conf-C; map:67367; name:C (dyninit; see ledger)
+VA_CHS_1_1_COMPGEN(0x005f9a90, 0xd2, STATIC_CTOR, "combat_user_action#7")
 
 // name:C; dyninit; see ledger; map:67368
-VA_CHT_1_COMPGEN(UNACCOUNTED, UNKNOWN_SIZE, STATIC_ATEXIT, "combat_user_action#7")
+VA_CHS_1_1_COMPGEN(UNACCOUNTED, UNKNOWN_SIZE, STATIC_ATEXIT, "combat_user_action#7")
 
-// confidence:D; dyninit-dtor; owner-conf-C;review-status=unreviewed;classification=D:not-a-best-guess; map:67369; name:C (dyninit; see ledger)
-VA_CHT_1_COMPGEN(0x005f2860, 0xa, STATIC_DTOR, "combat_user_action#7")
+// confidence:C; dyninit-dtor; owner-conf-C; map:67369; name:C (dyninit; see ledger)
+VA_CHS_1_1_COMPGEN(0x005f9b70, 0xa, STATIC_DTOR, "combat_user_action#7")
 
-// confidence:D; dyninit-init; owner-conf-C;review-status=unreviewed;classification=D:not-a-best-guess; map:67370; name:C (dyninit; see ledger)
-VA_CHT_1_COMPGEN(0x005f2870, 0x11, STATIC_INIT_DISPATCH, "combat_user_action#8")
+// confidence:C; dyninit-init; owner-conf-C; map:67370; name:C (dyninit; see ledger)
+VA_CHS_1_1_COMPGEN(0x005f9b80, 0x11, STATIC_INIT_DISPATCH, "combat_user_action#8")
 
-// confidence:D; dyninit-ctor; owner-conf-C;review-status=unreviewed;classification=D:not-a-best-guess; map:67371; name:C (dyninit; see ledger)
-VA_CHT_1_COMPGEN(0x005f2890, 0xd1, STATIC_CTOR, "combat_user_action#8")
+// confidence:C; dyninit-ctor; owner-conf-C; map:67371; name:C (dyninit; see ledger)
+VA_CHS_1_1_COMPGEN(0x005f9ba0, 0xd2, STATIC_CTOR, "combat_user_action#8")
 
 // name:C; dyninit; see ledger; map:67372
-VA_CHT_1_COMPGEN(UNACCOUNTED, UNKNOWN_SIZE, STATIC_ATEXIT, "combat_user_action#8")
+VA_CHS_1_1_COMPGEN(UNACCOUNTED, UNKNOWN_SIZE, STATIC_ATEXIT, "combat_user_action#8")
 
-// confidence:D; dyninit-dtor; owner-conf-C;review-status=unreviewed;classification=D:not-a-best-guess; map:67373; name:C (dyninit; see ledger)
-VA_CHT_1_COMPGEN(0x005f2970, 0xa, STATIC_DTOR, "combat_user_action#8")
+// confidence:C; dyninit-dtor; owner-conf-C; map:67373; name:C (dyninit; see ledger)
+VA_CHS_1_1_COMPGEN(0x005f9c80, 0xa, STATIC_DTOR, "combat_user_action#8")
 
-// confidence:D; dyninit-init; owner-conf-C;review-status=unreviewed;classification=D:not-a-best-guess; map:67374; name:C (dyninit; see ledger)
-VA_CHT_1_COMPGEN(0x005f2980, 0x11, STATIC_INIT_DISPATCH, "combat_user_action#9")
+// confidence:C; dyninit-init; owner-conf-C; map:67374; name:C (dyninit; see ledger)
+VA_CHS_1_1_COMPGEN(0x005f9c90, 0x11, STATIC_INIT_DISPATCH, "combat_user_action#9")
 
-// confidence:D; dyninit-ctor; owner-conf-C;review-status=unreviewed;classification=D:not-a-best-guess; map:67375; name:C (dyninit; see ledger)
-VA_CHT_1_COMPGEN(0x005f29a0, 0xd1, STATIC_CTOR, "combat_user_action#9")
+// confidence:C; dyninit-ctor; owner-conf-C; map:67375; name:C (dyninit; see ledger)
+VA_CHS_1_1_COMPGEN(0x005f9cb0, 0xd2, STATIC_CTOR, "combat_user_action#9")
 
 // name:C; dyninit; see ledger; map:67376
-VA_CHT_1_COMPGEN(UNACCOUNTED, UNKNOWN_SIZE, STATIC_ATEXIT, "combat_user_action#9")
+VA_CHS_1_1_COMPGEN(UNACCOUNTED, UNKNOWN_SIZE, STATIC_ATEXIT, "combat_user_action#9")
 
-// confidence:D; dyninit-dtor; owner-conf-C;review-status=unreviewed;classification=D:not-a-best-guess; map:67377; name:C (dyninit; see ledger)
-VA_CHT_1_COMPGEN(0x005f2a80, 0xa, STATIC_DTOR, "combat_user_action#9")
+// confidence:C; dyninit-dtor; owner-conf-C; map:67377; name:C (dyninit; see ledger)
+VA_CHS_1_1_COMPGEN(0x005f9d90, 0xa, STATIC_DTOR, "combat_user_action#9")
 
-// confidence:D; dyninit-init; owner-conf-C;review-status=unreviewed;classification=D:not-a-best-guess; map:67378; name:C (dyninit; see ledger)
-VA_CHT_1_COMPGEN(0x005f2a90, 0x11, STATIC_INIT_DISPATCH, "combat_user_action#10")
+// confidence:C; dyninit-init; owner-conf-C; map:67378; name:C (dyninit; see ledger)
+VA_CHS_1_1_COMPGEN(0x005f9da0, 0x11, STATIC_INIT_DISPATCH, "combat_user_action#10")
 
-// confidence:D; dyninit-ctor; owner-conf-C;review-status=unreviewed;classification=D:not-a-best-guess; map:67379; name:C (dyninit; see ledger)
-VA_CHT_1_COMPGEN(0x005f2ab0, 0xd1, STATIC_CTOR, "combat_user_action#10")
+// confidence:C; dyninit-ctor; owner-conf-C; map:67379; name:C (dyninit; see ledger)
+VA_CHS_1_1_COMPGEN(0x005f9dc0, 0xd2, STATIC_CTOR, "combat_user_action#10")
 
 // name:C; dyninit; see ledger; map:67380
-VA_CHT_1_COMPGEN(UNACCOUNTED, UNKNOWN_SIZE, STATIC_ATEXIT, "combat_user_action#10")
+VA_CHS_1_1_COMPGEN(UNACCOUNTED, UNKNOWN_SIZE, STATIC_ATEXIT, "combat_user_action#10")
 
-// confidence:D; dyninit-dtor; owner-conf-C;review-status=unreviewed;classification=D:not-a-best-guess; map:67381; name:C (dyninit; see ledger)
-VA_CHT_1_COMPGEN(0x005f2b90, 0xa, STATIC_DTOR, "combat_user_action#10")
+// confidence:C; dyninit-dtor; owner-conf-C; map:67381; name:C (dyninit; see ledger)
+VA_CHS_1_1_COMPGEN(0x005f9ea0, 0xa, STATIC_DTOR, "combat_user_action#10")
 
 namespace {
 
-// confidence:D; align-order; retn,stable,vptr;review-status=unreviewed;classification=D:not-a-best-guess; map:22348
-VA_CHT_1(0x005f2ba0, 0x434)
+// confidence:A; read; stores the t_combat_user_action_none vftable and builds the select_target text with the creature keyword, ret 0xc; map:22348
+VA_CHS_1_1(0x005f9eb0, 0x460)
 t_combat_user_action_none::t_combat_user_action_none(
     t_battlefield& arg_0,
     t_screen_point const& arg_1,
@@ -210,29 +210,29 @@ t_combat_user_action_none::t_combat_user_action_none(
     // Body unavailable.
 }
 
-// confidence:D; align-order; retn,vslot;review-status=unreviewed;classification=D:not-a-best-guess; map:22349
-VA_CHT_1(0x005f2fe0, 0x1e)
+// name:A; map symbol; map:22349
+VA_CHS_1_1(UNACCOUNTED, UNKNOWN_SIZE)
 void t_combat_user_action_none::execute(t_battlefield& arg_0) const
 {
     // Body unavailable.
 }
 
 // name:A; map symbol; map:22350
-VA_CHT_1(UNACCOUNTED, UNKNOWN_SIZE)
+VA_CHS_1_1(UNACCOUNTED, UNKNOWN_SIZE)
 t_combat_cursor_mode t_combat_user_action_none::get_action() const
 {
     // Body unavailable.
 }
 
-// confidence:A; align-order; retn,stable,vslot;vftable-certificate=1f3050:22351;class=?%C:\work\game\combat_user_action.cpp2954624106::t_combat_user_action_none;proof=unique-hierarchy-method-and-slot-cleanup;cleanup=8;checked-rtti-and-raw-slots;vft=4ddefc,col=5071d8,offset=0,slot=3,entry=1f3050; map:22351
-VA_CHT_1(0x005f3050, 0x14c)
+// confidence:B; anchor; virtual; map:22351
+VA_CHS_1_1(0x005fa380, 0x14e)
 t_mouse_window* t_combat_user_action_none::get_cursor(t_battlefield& arg_0, std::string& arg_1)
 {
     // Body unavailable.
 }
 
 // name:A; map symbol; map:22352
-VA_CHT_1(UNACCOUNTED, UNKNOWN_SIZE)
+VA_CHS_1_1(UNACCOUNTED, UNKNOWN_SIZE)
 t_combat_user_action_ranged::t_combat_user_action_ranged(
     t_screen_point const& arg_0,
     t_combat_creature* arg_1
@@ -241,50 +241,50 @@ t_combat_user_action_ranged::t_combat_user_action_ranged(
     // Body unavailable.
 }
 
-// confidence:A; align-order; retn,stable,vslot;vftable-certificate=1f31a0:22353;class=?%C:\work\game\combat_user_action.cpp2954624106::t_combat_user_action_ranged;proof=unique-hierarchy-method-and-slot-cleanup;cleanup=4;checked-rtti-and-raw-slots;vft=4ddf10,col=507224,offset=0,slot=1,entry=1f31a0; map:22353
-VA_CHT_1(0x005f31a0, 0x2a)
+// confidence:A; read; calls net_send_begin_ranged_attack and t_battlefield::begin_ranged_attack with the target +0x10; slot 1 of t_combat_user_action_ranged; map:22353
+VA_CHS_1_1(0x005fa4d0, 0x2a)
 void t_combat_user_action_ranged::execute(t_battlefield& arg_0) const
 {
     // Body unavailable.
 }
 
 // name:A; map symbol; map:22354
-VA_CHT_1(UNACCOUNTED, UNKNOWN_SIZE)
+VA_CHS_1_1(UNACCOUNTED, UNKNOWN_SIZE)
 t_combat_cursor_mode t_combat_user_action_ranged::get_action() const
 {
     // Body unavailable.
 }
 
-// confidence:A; align-order; retn,stable,vslot;vftable-certificate=1f31d0:22355;class=?%C:\work\game\combat_user_action.cpp2954624106::t_combat_user_action_ranged;proof=unique-hierarchy-method-and-slot-cleanup;cleanup=8;checked-rtti-and-raw-slots;vft=4ddf10,col=507224,offset=0,slot=3,entry=1f31d0; map:22355
-VA_CHT_1(0x005f31d0, 0x40)
+// confidence:B; anchor; virtual; map:22355
+VA_CHS_1_1(0x005fa500, 0x40)
 t_mouse_window* t_combat_user_action_ranged::get_cursor(t_battlefield& arg_0, std::string& arg_1)
 {
     // Body unavailable.
 }
 
 // name:A; map symbol; map:22356
-VA_CHT_1(UNACCOUNTED, UNKNOWN_SIZE)
+VA_CHS_1_1(UNACCOUNTED, UNKNOWN_SIZE)
 t_combat_user_action_spell::t_combat_user_action_spell(t_screen_point const& arg_0)
 {
     // Body unavailable.
 }
 
-// name:A; map symbol; map:22357
-VA_CHT_1(UNACCOUNTED, UNKNOWN_SIZE)
+// confidence:B; anchor; virtual; map:22357
+VA_CHS_1_1(0x005fa540, 0x10)
 void t_combat_user_action_spell::execute(t_battlefield& arg_0) const
 {
     // Body unavailable.
 }
 
-// name:A; map symbol; map:22358
-VA_CHT_1(UNACCOUNTED, UNKNOWN_SIZE)
+// confidence:A; read; slot 2 of the t_combat_user_action_spell vftable, returns 3; get_combat_user_action uses mode 3 for create_spell_action; map:22358
+VA_CHS_1_1(0x005fa550, 0x6)
 t_combat_cursor_mode t_combat_user_action_spell::get_action() const
 {
     // Body unavailable.
 }
 
-// confidence:D; align-order; retn,stable,vslot;review-status=unreviewed;classification=D:not-a-best-guess; map:22359
-VA_CHT_1(0x005f3220, 0x20)
+// confidence:A; read; asks the battlefield's get_default_spell for its cursor with the screen point +8 and the string; ret 8, slot 3 of t_combat_user_action_spell; map:22359
+VA_CHS_1_1(0x005fa560, 0x20)
 t_mouse_window* t_combat_user_action_spell::get_cursor(t_battlefield& arg_0, std::string& arg_1)
 {
     // Body unavailable.
@@ -292,8 +292,8 @@ t_mouse_window* t_combat_user_action_spell::get_cursor(t_battlefield& arg_0, std
 
 } // anonymous namespace
 
-// confidence:D; align-order; retn,stable;review-status=unreviewed;classification=D:not-a-best-guess; map:22360
-VA_CHT_1(0x005f3240, 0xe4)
+// confidence:A; read; compares get_action of two actions, checks for -1 and 4, then tests the squared distance of their screen points against 0x19 and returns the one to keep; map:22360
+VA_CHS_1_1(0x005fa580, 0xaf)
 t_counted_ptr<t_combat_user_action> compare_user_actions(
     t_combat_user_action* arg_0,
     t_combat_user_action* arg_1
@@ -302,8 +302,8 @@ t_counted_ptr<t_combat_user_action> compare_user_actions(
     // Body unavailable.
 }
 
-// confidence:D; align-order; retn,stable;review-status=unreviewed;classification=D:not-a-best-guess; map:22361
-VA_CHT_1(0x005f3330, 0x31a)
+// confidence:A; read; switch on the battlefield's preferred action at +0xe4, tries create_ranged/melee/spell/move_action and falls back to a new t_combat_user_action_none; map:22361
+VA_CHS_1_1(0x005fa630, 0x3c4)
 t_counted_ptr<t_combat_user_action> get_combat_user_action(
     t_battlefield& arg_0,
     t_screen_point const& arg_1,
@@ -313,8 +313,8 @@ t_counted_ptr<t_combat_user_action> get_combat_user_action(
     // Body unavailable.
 }
 
-// confidence:D; align-order; retn,stable;review-status=unreviewed;classification=D:not-a-best-guess; map:67382
-VA_CHT_1(0x005f3660, 0x249)
+// confidence:A; read; uses attackable_hit_test and get_attack_angle and allocates a t_combat_user_action_melee, ret 8; map:67382
+VA_CHS_1_1(0x005faa00, 0x24b)
 static t_counted_ptr<t_combat_user_action> create_melee_action(
     t_battlefield& arg_0,
     t_screen_point const& arg_1,
@@ -324,8 +324,8 @@ static t_counted_ptr<t_combat_user_action> create_melee_action(
     // Body unavailable.
 }
 
-// confidence:D; align-order; retn,stable;review-status=unreviewed;classification=D:not-a-best-guess; map:67383
-VA_CHT_1(0x005f38b0, 0x134)
+// confidence:A; read; uses cell_hit_test and the battlefield path finder and allocates a t_combat_user_action_move, ret 4; map:67383
+VA_CHS_1_1(0x005fac50, 0x136)
 static t_counted_ptr<t_combat_user_action> create_move_action(
     t_battlefield& arg_0,
     t_screen_point const& arg_1
@@ -334,8 +334,8 @@ static t_counted_ptr<t_combat_user_action> create_move_action(
     // Body unavailable.
 }
 
-// confidence:D; align-order; retn,stable;review-status=unreviewed;classification=D:not-a-best-guess; map:67384
-VA_CHT_1(0x005f39f0, 0x1b7)
+// confidence:A; read; checks can_shoot and allocates a t_combat_user_action_ranged or its area variant, ret 8; map:67384
+VA_CHS_1_1(0x005fad90, 0x19f)
 static t_counted_ptr<t_combat_user_action> create_ranged_action(
     t_battlefield& arg_0,
     t_screen_point const& arg_1,
@@ -345,8 +345,8 @@ static t_counted_ptr<t_combat_user_action> create_ranged_action(
     // Body unavailable.
 }
 
-// confidence:D; align-order; retn,stable;review-status=unreviewed;classification=D:not-a-best-guess; map:67385
-VA_CHT_1(0x005f3bb0, 0x81)
+// confidence:A; read; takes the creature's get_default_spell, tests it through slot 0x10 and allocates a t_combat_user_action_spell, ret 4; map:67385
+VA_CHS_1_1(0x005faf30, 0x81)
 static t_counted_ptr<t_combat_user_action> create_spell_action(
     t_battlefield& arg_0,
     t_screen_point const& arg_1
@@ -355,32 +355,32 @@ static t_counted_ptr<t_combat_user_action> create_spell_action(
     // Body unavailable.
 }
 
-// confidence:D; dyninit-tinit; owner-conf-B;review-status=unreviewed;classification=D:not-a-best-guess; map:67386; name:B (dyninit; see ledger)
-VA_CHT_1_COMPGEN(0x005f3c40, 0x20, STATIC_INIT_DISPATCH, combat_user_action)
+// confidence:B; dyninit-tinit; owner-conf-B; map:67386; name:B (dyninit; see ledger)
+VA_CHS_1_1_COMPGEN(0x005fafc0, 0x20, STATIC_INIT_DISPATCH, combat_user_action)
 
 // name:A; map symbol; map:22362
-VA_CHT_1_COMPGEN(UNACCOUNTED, UNKNOWN_SIZE, VECTOR_DELETING_DTOR, t_combat_user_action)
+VA_CHS_1_1_COMPGEN(UNACCOUNTED, UNKNOWN_SIZE, VECTOR_DELETING_DTOR, t_combat_user_action)
 
 // name:A; map symbol; map:22363
-VA_CHT_1_COMPGEN(UNACCOUNTED, UNKNOWN_SIZE, SCALAR_DELETING_DTOR, t_combat_user_action)
+VA_CHS_1_1_COMPGEN(UNACCOUNTED, UNKNOWN_SIZE, SCALAR_DELETING_DTOR, t_combat_user_action)
 
 // name:A; map symbol; map:22364
-VA_CHT_1(UNACCOUNTED, UNKNOWN_SIZE)
+VA_CHS_1_1(UNACCOUNTED, UNKNOWN_SIZE)
 t_combat_user_action::t_combat_user_action(t_screen_point const& arg_0)
 {
     // Body unavailable.
 }
 
 // name:A; map symbol; map:22365
-VA_CHT_1_COMPGEN(UNACCOUNTED, UNKNOWN_SIZE, VECTOR_DELETING_DTOR, t_combat_user_action_area)
+VA_CHS_1_1_COMPGEN(UNACCOUNTED, UNKNOWN_SIZE, VECTOR_DELETING_DTOR, t_combat_user_action_area)
 
 // name:A; map symbol; map:22366
-VA_CHT_1_COMPGEN(UNACCOUNTED, UNKNOWN_SIZE, SCALAR_DELETING_DTOR, t_combat_user_action_area)
+VA_CHS_1_1_COMPGEN(UNACCOUNTED, UNKNOWN_SIZE, SCALAR_DELETING_DTOR, t_combat_user_action_area)
 
 namespace {
 
 // name:A; map symbol; map:22367
-VA_CHT_1(UNACCOUNTED, UNKNOWN_SIZE)
+VA_CHS_1_1(UNACCOUNTED, UNKNOWN_SIZE)
 t_combat_user_action_area::~t_combat_user_action_area()
 {
     // Body unavailable.
@@ -389,15 +389,15 @@ t_combat_user_action_area::~t_combat_user_action_area()
 } // anonymous namespace
 
 // name:A; map symbol; map:22368
-VA_CHT_1_COMPGEN(UNACCOUNTED, UNKNOWN_SIZE, VECTOR_DELETING_DTOR, t_combat_user_action_melee)
+VA_CHS_1_1_COMPGEN(UNACCOUNTED, UNKNOWN_SIZE, VECTOR_DELETING_DTOR, t_combat_user_action_melee)
 
 // name:A; map symbol; map:22369
-VA_CHT_1_COMPGEN(UNACCOUNTED, UNKNOWN_SIZE, SCALAR_DELETING_DTOR, t_combat_user_action_melee)
+VA_CHS_1_1_COMPGEN(UNACCOUNTED, UNKNOWN_SIZE, SCALAR_DELETING_DTOR, t_combat_user_action_melee)
 
 namespace {
 
 // name:A; map symbol; map:22370
-VA_CHT_1(UNACCOUNTED, UNKNOWN_SIZE)
+VA_CHS_1_1(UNACCOUNTED, UNKNOWN_SIZE)
 t_combat_user_action_melee::~t_combat_user_action_melee()
 {
     // Body unavailable.
@@ -406,15 +406,15 @@ t_combat_user_action_melee::~t_combat_user_action_melee()
 } // anonymous namespace
 
 // name:A; map symbol; map:22371
-VA_CHT_1_COMPGEN(UNACCOUNTED, UNKNOWN_SIZE, VECTOR_DELETING_DTOR, t_combat_user_action_move)
+VA_CHS_1_1_COMPGEN(UNACCOUNTED, UNKNOWN_SIZE, VECTOR_DELETING_DTOR, t_combat_user_action_move)
 
 // name:A; map symbol; map:22372
-VA_CHT_1_COMPGEN(UNACCOUNTED, UNKNOWN_SIZE, SCALAR_DELETING_DTOR, t_combat_user_action_move)
+VA_CHS_1_1_COMPGEN(UNACCOUNTED, UNKNOWN_SIZE, SCALAR_DELETING_DTOR, t_combat_user_action_move)
 
 namespace {
 
 // name:A; map symbol; map:22373
-VA_CHT_1(UNACCOUNTED, UNKNOWN_SIZE)
+VA_CHS_1_1(UNACCOUNTED, UNKNOWN_SIZE)
 t_combat_user_action_move::~t_combat_user_action_move()
 {
     // Body unavailable.
@@ -423,15 +423,15 @@ t_combat_user_action_move::~t_combat_user_action_move()
 } // anonymous namespace
 
 // name:A; map symbol; map:22374
-VA_CHT_1_COMPGEN(UNACCOUNTED, UNKNOWN_SIZE, VECTOR_DELETING_DTOR, t_combat_user_action_none)
+VA_CHS_1_1_COMPGEN(UNACCOUNTED, UNKNOWN_SIZE, VECTOR_DELETING_DTOR, t_combat_user_action_none)
 
-// name:A; map symbol; map:22375
-VA_CHT_1_COMPGEN(UNACCOUNTED, UNKNOWN_SIZE, SCALAR_DELETING_DTOR, t_combat_user_action_none)
+// confidence:B; anchor; virtual; map:22375
+VA_CHS_1_1_COMPGEN(0x005fa310, 0x1e, SCALAR_DELETING_DTOR, t_combat_user_action_none)
 
 namespace {
 
-// name:A; map symbol; map:22376
-VA_CHT_1(UNACCOUNTED, UNKNOWN_SIZE)
+// confidence:A; read; called by 1fa310, slot 0 of t_combat_user_action_none: frees the string at +0x10 and stores the t_counted_object vftable; map:22376
+VA_CHS_1_1(0x005fa330, 0x44)
 t_combat_user_action_none::~t_combat_user_action_none()
 {
     // Body unavailable.
@@ -440,15 +440,15 @@ t_combat_user_action_none::~t_combat_user_action_none()
 } // anonymous namespace
 
 // name:A; map symbol; map:22377
-VA_CHT_1_COMPGEN(UNACCOUNTED, UNKNOWN_SIZE, VECTOR_DELETING_DTOR, t_combat_user_action_ranged)
+VA_CHS_1_1_COMPGEN(UNACCOUNTED, UNKNOWN_SIZE, VECTOR_DELETING_DTOR, t_combat_user_action_ranged)
 
 // name:A; map symbol; map:22378
-VA_CHT_1_COMPGEN(UNACCOUNTED, UNKNOWN_SIZE, SCALAR_DELETING_DTOR, t_combat_user_action_ranged)
+VA_CHS_1_1_COMPGEN(UNACCOUNTED, UNKNOWN_SIZE, SCALAR_DELETING_DTOR, t_combat_user_action_ranged)
 
 namespace {
 
 // name:A; map symbol; map:22379
-VA_CHT_1(UNACCOUNTED, UNKNOWN_SIZE)
+VA_CHS_1_1(UNACCOUNTED, UNKNOWN_SIZE)
 t_combat_user_action_ranged::~t_combat_user_action_ranged()
 {
     // Body unavailable.
@@ -457,15 +457,15 @@ t_combat_user_action_ranged::~t_combat_user_action_ranged()
 } // anonymous namespace
 
 // name:A; map symbol; map:22380
-VA_CHT_1_COMPGEN(UNACCOUNTED, UNKNOWN_SIZE, SCALAR_DELETING_DTOR, t_combat_user_action_spell)
+VA_CHS_1_1_COMPGEN(UNACCOUNTED, UNKNOWN_SIZE, SCALAR_DELETING_DTOR, t_combat_user_action_spell)
 
 // name:A; map symbol; map:22381
-VA_CHT_1_COMPGEN(UNACCOUNTED, UNKNOWN_SIZE, VECTOR_DELETING_DTOR, t_combat_user_action_spell)
+VA_CHS_1_1_COMPGEN(UNACCOUNTED, UNKNOWN_SIZE, VECTOR_DELETING_DTOR, t_combat_user_action_spell)
 
 namespace {
 
 // name:A; map symbol; map:22382
-VA_CHT_1(UNACCOUNTED, UNKNOWN_SIZE)
+VA_CHS_1_1(UNACCOUNTED, UNKNOWN_SIZE)
 t_combat_user_action_spell::~t_combat_user_action_spell()
 {
     // Body unavailable.
@@ -474,21 +474,21 @@ t_combat_user_action_spell::~t_combat_user_action_spell()
 } // anonymous namespace
 
 // name:A; map symbol; map:22383
-VA_CHT_1(UNACCOUNTED, UNKNOWN_SIZE)
+VA_CHS_1_1(UNACCOUNTED, UNKNOWN_SIZE)
 t_screen_point const& t_combat_user_action::get_screen_point() const
 {
     // Body unavailable.
 }
 
 // name:A; map symbol; map:22384
-VA_CHT_1(UNACCOUNTED, UNKNOWN_SIZE)
+VA_CHS_1_1(UNACCOUNTED, UNKNOWN_SIZE)
 t_combat_cursor_mode t_battlefield::get_preferred_action() const
 {
     // Body unavailable.
 }
 
 // name:A; map symbol; map:22385
-VA_CHT_1(UNACCOUNTED, UNKNOWN_SIZE)
+VA_CHS_1_1(UNACCOUNTED, UNKNOWN_SIZE)
 t_counted_ptr<t_combat_user_action>::t_counted_ptr<t_combat_user_action>(
     t_counted_ptr<t_combat_user_action> const& arg_0
 )
@@ -497,7 +497,7 @@ t_counted_ptr<t_combat_user_action>::t_counted_ptr<t_combat_user_action>(
 }
 
 // name:A; map symbol; map:22386
-VA_CHT_1(UNACCOUNTED, UNKNOWN_SIZE)
+VA_CHS_1_1(UNACCOUNTED, UNKNOWN_SIZE)
 t_counted_ptr<t_combat_user_action>::t_counted_ptr<t_combat_user_action>(t_combat_user_action* arg_0)
 {
     // Body unavailable.
@@ -506,131 +506,131 @@ t_counted_ptr<t_combat_user_action>::t_counted_ptr<t_combat_user_action>(t_comba
 // === .rdata (7 symbols) ===
 
 // confidence:A; rtti-name; map:44133
-DATA_CHT_1_COMPGEN(0x008ddec0, "const t_combat_user_action::`vftable'")
+DATA_CHS_1_1_COMPGEN(0x008ead28, "const t_combat_user_action::`vftable'")
 
 // confidence:A; rtti-name; map:44134
-DATA_CHT_1_COMPGEN(0x008ddeac, "const t_combat_user_action_area::`vftable'")
+DATA_CHS_1_1_COMPGEN(0x008ead14, "const t_combat_user_action_area::`vftable'")
 
 // confidence:A; rtti-name; map:44135
-DATA_CHT_1_COMPGEN(0x008dded4, "const t_combat_user_action_melee::`vftable'")
+DATA_CHS_1_1_COMPGEN(0x008ead3c, "const t_combat_user_action_melee::`vftable'")
 
 // confidence:A; rtti-name; map:44136
-DATA_CHT_1_COMPGEN(0x008ddee8, "const t_combat_user_action_move::`vftable'")
+DATA_CHS_1_1_COMPGEN(0x008ead50, "const t_combat_user_action_move::`vftable'")
 
 // confidence:A; rtti-name; map:44137
-DATA_CHT_1_COMPGEN(0x008ddefc, "const t_combat_user_action_none::`vftable'")
+DATA_CHS_1_1_COMPGEN(0x008ead64, "const t_combat_user_action_none::`vftable'")
 
 // confidence:A; rtti-name; map:44138
-DATA_CHT_1_COMPGEN(0x008ddf10, "const t_combat_user_action_ranged::`vftable'")
+DATA_CHS_1_1_COMPGEN(0x008ead78, "const t_combat_user_action_ranged::`vftable'")
 
 // confidence:A; rtti-name; map:44139
-DATA_CHT_1_COMPGEN(0x008ddf24, "const t_combat_user_action_spell::`vftable'")
+DATA_CHS_1_1_COMPGEN(0x008ead8c, "const t_combat_user_action_spell::`vftable'")
 
 // === .rdata$r (28 symbols) ===
 
-// confidence:A; rtti-base-descriptor; type-name=.?AVt_combat_user_action@@;bcd=5070a4;pmd=0,-1,0;attributes=0;validated-hierarchy-link; map:51445
-DATA_CHT_1_COMPGEN(0x009070a4, "t_combat_user_action::`RTTI Base Class Descriptor at (0, -1, 0, 0)'")
+// confidence:A; rtti-base-descriptor; type-name=.?AVt_combat_user_action@@;bcd=515938;pmd=0,-1,0;attributes=0;validated-hierarchy-link; map:51445
+DATA_CHS_1_1_COMPGEN(0x00915938, "t_combat_user_action::`RTTI Base Class Descriptor at (0, -1, 0, 0)'")
 
-// confidence:A; rtti-base-array-pointer; type-name=.?AVt_combat_user_action@@;vft=4ddec0;col=507090;td=59ccdc;chd=507080;offset=0;cdOffset=0;validated-hierarchy; map:51446
-DATA_CHT_1_COMPGEN(0x00907074, "t_combat_user_action::`RTTI Base Class Array'")
+// confidence:A; rtti-base-array-pointer; type-name=.?AVt_combat_user_action@@;vft=4ead28;col=515920;td=5b60d0;chd=515910;offset=0;cdOffset=0;validated-hierarchy; map:51446
+DATA_CHS_1_1_COMPGEN(0x00915900, "t_combat_user_action::`RTTI Base Class Array'")
 
-// confidence:A; rtti-hierarchy-pointer; type-name=.?AVt_combat_user_action@@;vft=4ddec0;col=507090;td=59ccdc;chd=507080;offset=0;cdOffset=0;validated-hierarchy; map:51447
-DATA_CHT_1_COMPGEN(0x00907080, "t_combat_user_action::`RTTI Class Hierarchy Descriptor'")
+// confidence:A; rtti-hierarchy-pointer; type-name=.?AVt_combat_user_action@@;vft=4ead28;col=515920;td=5b60d0;chd=515910;offset=0;cdOffset=0;validated-hierarchy; map:51447
+DATA_CHS_1_1_COMPGEN(0x00915910, "t_combat_user_action::`RTTI Class Hierarchy Descriptor'")
 
-// confidence:A; rtti-col-pointer; type-name=.?AVt_combat_user_action@@;vft=4ddec0;col=507090;td=59ccdc;chd=507080;offset=0;cdOffset=0;validated-hierarchy; map:51448
-DATA_CHT_1_COMPGEN(0x00907090, "const t_combat_user_action::`RTTI Complete Object Locator'")
+// confidence:A; rtti-col-pointer; type-name=.?AVt_combat_user_action@@;vft=4ead28;col=515920;td=5b60d0;chd=515910;offset=0;cdOffset=0;validated-hierarchy; map:51448
+DATA_CHS_1_1_COMPGEN(0x00915920, "const t_combat_user_action::`RTTI Complete Object Locator'")
 
-// confidence:A; rtti-base-descriptor; type-name=.?AVt_combat_user_action_area@?%C:\Work\game\combat_user_action.cpp51541572@@;bcd=5070bc;pmd=0,-1,0;attributes=0;validated-hierarchy-link; map:51449
-DATA_CHT_1_COMPGEN(0x009070bc, "t_combat_user_action_area::`RTTI Base Class Descriptor at (0, -1, 0, 0)'")
+// confidence:A; rtti-base-descriptor; type-name=.?AVt_combat_user_action_area@?%C:\work\game\combat_user_action.cpp1056011189@@;bcd=515950;pmd=0,-1,0;attributes=0;validated-hierarchy-link; map:51449
+DATA_CHS_1_1_COMPGEN(0x00915950, "t_combat_user_action_area::`RTTI Base Class Descriptor at (0, -1, 0, 0)'")
 
-// confidence:A; rtti-base-array-pointer; type-name=.?AVt_combat_user_action_area@?%C:\Work\game\combat_user_action.cpp51541572@@;vft=4ddeac;col=5070f4;td=59cd00;chd=5070e4;offset=0;cdOffset=0;validated-hierarchy; map:51450
-DATA_CHT_1_COMPGEN(0x009070d4, "t_combat_user_action_area::`RTTI Base Class Array'")
+// confidence:A; rtti-base-array-pointer; type-name=.?AVt_combat_user_action_area@?%C:\work\game\combat_user_action.cpp1056011189@@;vft=4ead14;col=515988;td=5b60f8;chd=515978;offset=0;cdOffset=0;validated-hierarchy; map:51450
+DATA_CHS_1_1_COMPGEN(0x00915968, "t_combat_user_action_area::`RTTI Base Class Array'")
 
-// confidence:A; rtti-hierarchy-pointer; type-name=.?AVt_combat_user_action_area@?%C:\Work\game\combat_user_action.cpp51541572@@;vft=4ddeac;col=5070f4;td=59cd00;chd=5070e4;offset=0;cdOffset=0;validated-hierarchy; map:51451
-DATA_CHT_1_COMPGEN(0x009070e4, "t_combat_user_action_area::`RTTI Class Hierarchy Descriptor'")
+// confidence:A; rtti-hierarchy-pointer; type-name=.?AVt_combat_user_action_area@?%C:\work\game\combat_user_action.cpp1056011189@@;vft=4ead14;col=515988;td=5b60f8;chd=515978;offset=0;cdOffset=0;validated-hierarchy; map:51451
+DATA_CHS_1_1_COMPGEN(0x00915978, "t_combat_user_action_area::`RTTI Class Hierarchy Descriptor'")
 
-// confidence:A; rtti-col-pointer; type-name=.?AVt_combat_user_action_area@?%C:\Work\game\combat_user_action.cpp51541572@@;vft=4ddeac;col=5070f4;td=59cd00;chd=5070e4;offset=0;cdOffset=0;validated-hierarchy; map:51452
-DATA_CHT_1_COMPGEN(0x009070f4, "const t_combat_user_action_area::`RTTI Complete Object Locator'")
+// confidence:A; rtti-col-pointer; type-name=.?AVt_combat_user_action_area@?%C:\work\game\combat_user_action.cpp1056011189@@;vft=4ead14;col=515988;td=5b60f8;chd=515978;offset=0;cdOffset=0;validated-hierarchy; map:51452
+DATA_CHS_1_1_COMPGEN(0x00915988, "const t_combat_user_action_area::`RTTI Complete Object Locator'")
 
-// confidence:A; rtti-base-descriptor; type-name=.?AVt_combat_user_action_melee@?%C:\Work\game\combat_user_action.cpp51541572@@;bcd=507108;pmd=0,-1,0;attributes=0;validated-hierarchy-link; map:51453
-DATA_CHT_1_COMPGEN(0x00907108, "t_combat_user_action_melee::`RTTI Base Class Descriptor at (0, -1, 0, 0)'")
+// confidence:A; rtti-base-descriptor; type-name=.?AVt_combat_user_action_melee@?%C:\work\game\combat_user_action.cpp1056011189@@;bcd=5159a0;pmd=0,-1,0;attributes=0;validated-hierarchy-link; map:51453
+DATA_CHS_1_1_COMPGEN(0x009159a0, "t_combat_user_action_melee::`RTTI Base Class Descriptor at (0, -1, 0, 0)'")
 
-// confidence:A; rtti-base-array-pointer; type-name=.?AVt_combat_user_action_melee@?%C:\Work\game\combat_user_action.cpp51541572@@;vft=4dded4;col=507140;td=59cd58;chd=507130;offset=0;cdOffset=0;validated-hierarchy; map:51454
-DATA_CHT_1_COMPGEN(0x00907120, "t_combat_user_action_melee::`RTTI Base Class Array'")
+// confidence:A; rtti-base-array-pointer; type-name=.?AVt_combat_user_action_melee@?%C:\work\game\combat_user_action.cpp1056011189@@;vft=4ead3c;col=5159d8;td=5b6150;chd=5159c8;offset=0;cdOffset=0;validated-hierarchy; map:51454
+DATA_CHS_1_1_COMPGEN(0x009159b8, "t_combat_user_action_melee::`RTTI Base Class Array'")
 
-// confidence:A; rtti-hierarchy-pointer; type-name=.?AVt_combat_user_action_melee@?%C:\Work\game\combat_user_action.cpp51541572@@;vft=4dded4;col=507140;td=59cd58;chd=507130;offset=0;cdOffset=0;validated-hierarchy; map:51455
-DATA_CHT_1_COMPGEN(0x00907130, "t_combat_user_action_melee::`RTTI Class Hierarchy Descriptor'")
+// confidence:A; rtti-hierarchy-pointer; type-name=.?AVt_combat_user_action_melee@?%C:\work\game\combat_user_action.cpp1056011189@@;vft=4ead3c;col=5159d8;td=5b6150;chd=5159c8;offset=0;cdOffset=0;validated-hierarchy; map:51455
+DATA_CHS_1_1_COMPGEN(0x009159c8, "t_combat_user_action_melee::`RTTI Class Hierarchy Descriptor'")
 
-// confidence:A; rtti-col-pointer; type-name=.?AVt_combat_user_action_melee@?%C:\Work\game\combat_user_action.cpp51541572@@;vft=4dded4;col=507140;td=59cd58;chd=507130;offset=0;cdOffset=0;validated-hierarchy; map:51456
-DATA_CHT_1_COMPGEN(0x00907140, "const t_combat_user_action_melee::`RTTI Complete Object Locator'")
+// confidence:A; rtti-col-pointer; type-name=.?AVt_combat_user_action_melee@?%C:\work\game\combat_user_action.cpp1056011189@@;vft=4ead3c;col=5159d8;td=5b6150;chd=5159c8;offset=0;cdOffset=0;validated-hierarchy; map:51456
+DATA_CHS_1_1_COMPGEN(0x009159d8, "const t_combat_user_action_melee::`RTTI Complete Object Locator'")
 
-// confidence:A; rtti-base-descriptor; type-name=.?AVt_combat_user_action_move@?%C:\Work\game\combat_user_action.cpp51541572@@;bcd=507154;pmd=0,-1,0;attributes=0;validated-hierarchy-link; map:51457
-DATA_CHT_1_COMPGEN(0x00907154, "t_combat_user_action_move::`RTTI Base Class Descriptor at (0, -1, 0, 0)'")
+// confidence:A; rtti-base-descriptor; type-name=.?AVt_combat_user_action_move@?%C:\work\game\combat_user_action.cpp1056011189@@;bcd=5159f0;pmd=0,-1,0;attributes=0;validated-hierarchy-link; map:51457
+DATA_CHS_1_1_COMPGEN(0x009159f0, "t_combat_user_action_move::`RTTI Base Class Descriptor at (0, -1, 0, 0)'")
 
-// confidence:A; rtti-base-array-pointer; type-name=.?AVt_combat_user_action_move@?%C:\Work\game\combat_user_action.cpp51541572@@;vft=4ddee8;col=50718c;td=59cdb0;chd=50717c;offset=0;cdOffset=0;validated-hierarchy; map:51458
-DATA_CHT_1_COMPGEN(0x0090716c, "t_combat_user_action_move::`RTTI Base Class Array'")
+// confidence:A; rtti-base-array-pointer; type-name=.?AVt_combat_user_action_move@?%C:\work\game\combat_user_action.cpp1056011189@@;vft=4ead50;col=515a28;td=5b61b0;chd=515a18;offset=0;cdOffset=0;validated-hierarchy; map:51458
+DATA_CHS_1_1_COMPGEN(0x00915a08, "t_combat_user_action_move::`RTTI Base Class Array'")
 
-// confidence:A; rtti-hierarchy-pointer; type-name=.?AVt_combat_user_action_move@?%C:\Work\game\combat_user_action.cpp51541572@@;vft=4ddee8;col=50718c;td=59cdb0;chd=50717c;offset=0;cdOffset=0;validated-hierarchy; map:51459
-DATA_CHT_1_COMPGEN(0x0090717c, "t_combat_user_action_move::`RTTI Class Hierarchy Descriptor'")
+// confidence:A; rtti-hierarchy-pointer; type-name=.?AVt_combat_user_action_move@?%C:\work\game\combat_user_action.cpp1056011189@@;vft=4ead50;col=515a28;td=5b61b0;chd=515a18;offset=0;cdOffset=0;validated-hierarchy; map:51459
+DATA_CHS_1_1_COMPGEN(0x00915a18, "t_combat_user_action_move::`RTTI Class Hierarchy Descriptor'")
 
-// confidence:A; rtti-col-pointer; type-name=.?AVt_combat_user_action_move@?%C:\Work\game\combat_user_action.cpp51541572@@;vft=4ddee8;col=50718c;td=59cdb0;chd=50717c;offset=0;cdOffset=0;validated-hierarchy; map:51460
-DATA_CHT_1_COMPGEN(0x0090718c, "const t_combat_user_action_move::`RTTI Complete Object Locator'")
+// confidence:A; rtti-col-pointer; type-name=.?AVt_combat_user_action_move@?%C:\work\game\combat_user_action.cpp1056011189@@;vft=4ead50;col=515a28;td=5b61b0;chd=515a18;offset=0;cdOffset=0;validated-hierarchy; map:51460
+DATA_CHS_1_1_COMPGEN(0x00915a28, "const t_combat_user_action_move::`RTTI Complete Object Locator'")
 
-// confidence:A; rtti-base-descriptor; type-name=.?AVt_combat_user_action_none@?%C:\Work\game\combat_user_action.cpp51541572@@;bcd=5071a0;pmd=0,-1,0;attributes=0;validated-hierarchy-link; map:51461
-DATA_CHT_1_COMPGEN(0x009071a0, "t_combat_user_action_none::`RTTI Base Class Descriptor at (0, -1, 0, 0)'")
+// confidence:A; rtti-base-descriptor; type-name=.?AVt_combat_user_action_none@?%C:\work\game\combat_user_action.cpp1056011189@@;bcd=515a40;pmd=0,-1,0;attributes=0;validated-hierarchy-link; map:51461
+DATA_CHS_1_1_COMPGEN(0x00915a40, "t_combat_user_action_none::`RTTI Base Class Descriptor at (0, -1, 0, 0)'")
 
-// confidence:A; rtti-base-array-pointer; type-name=.?AVt_combat_user_action_none@?%C:\Work\game\combat_user_action.cpp51541572@@;vft=4ddefc;col=5071d8;td=59ce58;chd=5071c8;offset=0;cdOffset=0;validated-hierarchy; map:51462
-DATA_CHT_1_COMPGEN(0x009071b8, "t_combat_user_action_none::`RTTI Base Class Array'")
+// confidence:A; rtti-base-array-pointer; type-name=.?AVt_combat_user_action_none@?%C:\work\game\combat_user_action.cpp1056011189@@;vft=4ead64;col=515a78;td=5b6258;chd=515a68;offset=0;cdOffset=0;validated-hierarchy; map:51462
+DATA_CHS_1_1_COMPGEN(0x00915a58, "t_combat_user_action_none::`RTTI Base Class Array'")
 
-// confidence:A; rtti-hierarchy-pointer; type-name=.?AVt_combat_user_action_none@?%C:\Work\game\combat_user_action.cpp51541572@@;vft=4ddefc;col=5071d8;td=59ce58;chd=5071c8;offset=0;cdOffset=0;validated-hierarchy; map:51463
-DATA_CHT_1_COMPGEN(0x009071c8, "t_combat_user_action_none::`RTTI Class Hierarchy Descriptor'")
+// confidence:A; rtti-hierarchy-pointer; type-name=.?AVt_combat_user_action_none@?%C:\work\game\combat_user_action.cpp1056011189@@;vft=4ead64;col=515a78;td=5b6258;chd=515a68;offset=0;cdOffset=0;validated-hierarchy; map:51463
+DATA_CHS_1_1_COMPGEN(0x00915a68, "t_combat_user_action_none::`RTTI Class Hierarchy Descriptor'")
 
-// confidence:A; rtti-col-pointer; type-name=.?AVt_combat_user_action_none@?%C:\Work\game\combat_user_action.cpp51541572@@;vft=4ddefc;col=5071d8;td=59ce58;chd=5071c8;offset=0;cdOffset=0;validated-hierarchy; map:51464
-DATA_CHT_1_COMPGEN(0x009071d8, "const t_combat_user_action_none::`RTTI Complete Object Locator'")
+// confidence:A; rtti-col-pointer; type-name=.?AVt_combat_user_action_none@?%C:\work\game\combat_user_action.cpp1056011189@@;vft=4ead64;col=515a78;td=5b6258;chd=515a68;offset=0;cdOffset=0;validated-hierarchy; map:51464
+DATA_CHS_1_1_COMPGEN(0x00915a78, "const t_combat_user_action_none::`RTTI Complete Object Locator'")
 
-// confidence:A; rtti-base-descriptor; type-name=.?AVt_combat_user_action_ranged@?%C:\Work\game\combat_user_action.cpp51541572@@;bcd=5071ec;pmd=0,-1,0;attributes=0;validated-hierarchy-link; map:51465
-DATA_CHT_1_COMPGEN(0x009071ec, "t_combat_user_action_ranged::`RTTI Base Class Descriptor at (0, -1, 0, 0)'")
+// confidence:A; rtti-base-descriptor; type-name=.?AVt_combat_user_action_ranged@?%C:\work\game\combat_user_action.cpp1056011189@@;bcd=515a90;pmd=0,-1,0;attributes=0;validated-hierarchy-link; map:51465
+DATA_CHS_1_1_COMPGEN(0x00915a90, "t_combat_user_action_ranged::`RTTI Base Class Descriptor at (0, -1, 0, 0)'")
 
-// confidence:A; rtti-base-array-pointer; type-name=.?AVt_combat_user_action_ranged@?%C:\Work\game\combat_user_action.cpp51541572@@;vft=4ddf10;col=507224;td=59cec0;chd=507214;offset=0;cdOffset=0;validated-hierarchy; map:51466
-DATA_CHT_1_COMPGEN(0x00907204, "t_combat_user_action_ranged::`RTTI Base Class Array'")
+// confidence:A; rtti-base-array-pointer; type-name=.?AVt_combat_user_action_ranged@?%C:\work\game\combat_user_action.cpp1056011189@@;vft=4ead78;col=515ac8;td=5b62c0;chd=515ab8;offset=0;cdOffset=0;validated-hierarchy; map:51466
+DATA_CHS_1_1_COMPGEN(0x00915aa8, "t_combat_user_action_ranged::`RTTI Base Class Array'")
 
-// confidence:A; rtti-hierarchy-pointer; type-name=.?AVt_combat_user_action_ranged@?%C:\Work\game\combat_user_action.cpp51541572@@;vft=4ddf10;col=507224;td=59cec0;chd=507214;offset=0;cdOffset=0;validated-hierarchy; map:51467
-DATA_CHT_1_COMPGEN(0x00907214, "t_combat_user_action_ranged::`RTTI Class Hierarchy Descriptor'")
+// confidence:A; rtti-hierarchy-pointer; type-name=.?AVt_combat_user_action_ranged@?%C:\work\game\combat_user_action.cpp1056011189@@;vft=4ead78;col=515ac8;td=5b62c0;chd=515ab8;offset=0;cdOffset=0;validated-hierarchy; map:51467
+DATA_CHS_1_1_COMPGEN(0x00915ab8, "t_combat_user_action_ranged::`RTTI Class Hierarchy Descriptor'")
 
-// confidence:A; rtti-col-pointer; type-name=.?AVt_combat_user_action_ranged@?%C:\Work\game\combat_user_action.cpp51541572@@;vft=4ddf10;col=507224;td=59cec0;chd=507214;offset=0;cdOffset=0;validated-hierarchy; map:51468
-DATA_CHT_1_COMPGEN(0x00907224, "const t_combat_user_action_ranged::`RTTI Complete Object Locator'")
+// confidence:A; rtti-col-pointer; type-name=.?AVt_combat_user_action_ranged@?%C:\work\game\combat_user_action.cpp1056011189@@;vft=4ead78;col=515ac8;td=5b62c0;chd=515ab8;offset=0;cdOffset=0;validated-hierarchy; map:51468
+DATA_CHS_1_1_COMPGEN(0x00915ac8, "const t_combat_user_action_ranged::`RTTI Complete Object Locator'")
 
-// confidence:A; rtti-base-descriptor; type-name=.?AVt_combat_user_action_spell@?%C:\Work\game\combat_user_action.cpp51541572@@;bcd=507238;pmd=0,-1,0;attributes=0;validated-hierarchy-link; map:51469
-DATA_CHT_1_COMPGEN(0x00907238, "t_combat_user_action_spell::`RTTI Base Class Descriptor at (0, -1, 0, 0)'")
+// confidence:A; rtti-base-descriptor; type-name=.?AVt_combat_user_action_spell@?%C:\work\game\combat_user_action.cpp1056011189@@;bcd=515ae0;pmd=0,-1,0;attributes=0;validated-hierarchy-link; map:51469
+DATA_CHS_1_1_COMPGEN(0x00915ae0, "t_combat_user_action_spell::`RTTI Base Class Descriptor at (0, -1, 0, 0)'")
 
-// confidence:A; rtti-base-array-pointer; type-name=.?AVt_combat_user_action_spell@?%C:\Work\game\combat_user_action.cpp51541572@@;vft=4ddf24;col=507270;td=59cf18;chd=507260;offset=0;cdOffset=0;validated-hierarchy; map:51470
-DATA_CHT_1_COMPGEN(0x00907250, "t_combat_user_action_spell::`RTTI Base Class Array'")
+// confidence:A; rtti-base-array-pointer; type-name=.?AVt_combat_user_action_spell@?%C:\work\game\combat_user_action.cpp1056011189@@;vft=4ead8c;col=515b18;td=5b6320;chd=515b08;offset=0;cdOffset=0;validated-hierarchy; map:51470
+DATA_CHS_1_1_COMPGEN(0x00915af8, "t_combat_user_action_spell::`RTTI Base Class Array'")
 
-// confidence:A; rtti-hierarchy-pointer; type-name=.?AVt_combat_user_action_spell@?%C:\Work\game\combat_user_action.cpp51541572@@;vft=4ddf24;col=507270;td=59cf18;chd=507260;offset=0;cdOffset=0;validated-hierarchy; map:51471
-DATA_CHT_1_COMPGEN(0x00907260, "t_combat_user_action_spell::`RTTI Class Hierarchy Descriptor'")
+// confidence:A; rtti-hierarchy-pointer; type-name=.?AVt_combat_user_action_spell@?%C:\work\game\combat_user_action.cpp1056011189@@;vft=4ead8c;col=515b18;td=5b6320;chd=515b08;offset=0;cdOffset=0;validated-hierarchy; map:51471
+DATA_CHS_1_1_COMPGEN(0x00915b08, "t_combat_user_action_spell::`RTTI Class Hierarchy Descriptor'")
 
-// confidence:A; rtti-col-pointer; type-name=.?AVt_combat_user_action_spell@?%C:\Work\game\combat_user_action.cpp51541572@@;vft=4ddf24;col=507270;td=59cf18;chd=507260;offset=0;cdOffset=0;validated-hierarchy; map:51472
-DATA_CHT_1_COMPGEN(0x00907270, "const t_combat_user_action_spell::`RTTI Complete Object Locator'")
+// confidence:A; rtti-col-pointer; type-name=.?AVt_combat_user_action_spell@?%C:\work\game\combat_user_action.cpp1056011189@@;vft=4ead8c;col=515b18;td=5b6320;chd=515b08;offset=0;cdOffset=0;validated-hierarchy; map:51472
+DATA_CHS_1_1_COMPGEN(0x00915b18, "const t_combat_user_action_spell::`RTTI Complete Object Locator'")
 
 // === .data (7 symbols) ===
 
-// confidence:A; rtti-type-name; type-name=.?AVt_combat_user_action@@;td=59ccdc;validated-header; map:58376
-DATA_CHT_1_COMPGEN(0x0099ccdc, "t_combat_user_action `RTTI Type Descriptor'")
+// confidence:A; rtti-type-name; type-name=.?AVt_combat_user_action@@;td=5b60d0;validated-header; map:58376
+DATA_CHS_1_1_COMPGEN(0x009b60d0, "t_combat_user_action `RTTI Type Descriptor'")
 
-// confidence:A; rtti-type-name; type-name=.?AVt_combat_user_action_area@?%C:\Work\game\combat_user_action.cpp51541572@@;td=59cd00;validated-header; map:58377
-DATA_CHT_1_COMPGEN(0x0099cd00, "t_combat_user_action_area `RTTI Type Descriptor'")
+// confidence:A; rtti-type-name; type-name=.?AVt_combat_user_action_area@?%C:\work\game\combat_user_action.cpp1056011189@@;td=5b60f8;validated-header; map:58377
+DATA_CHS_1_1_COMPGEN(0x009b60f8, "t_combat_user_action_area `RTTI Type Descriptor'")
 
-// confidence:A; rtti-type-name; type-name=.?AVt_combat_user_action_melee@?%C:\Work\game\combat_user_action.cpp51541572@@;td=59cd58;validated-header; map:58378
-DATA_CHT_1_COMPGEN(0x0099cd58, "t_combat_user_action_melee `RTTI Type Descriptor'")
+// confidence:A; rtti-type-name; type-name=.?AVt_combat_user_action_melee@?%C:\work\game\combat_user_action.cpp1056011189@@;td=5b6150;validated-header; map:58378
+DATA_CHS_1_1_COMPGEN(0x009b6150, "t_combat_user_action_melee `RTTI Type Descriptor'")
 
-// confidence:A; rtti-type-name; type-name=.?AVt_combat_user_action_move@?%C:\Work\game\combat_user_action.cpp51541572@@;td=59cdb0;validated-header; map:58379
-DATA_CHT_1_COMPGEN(0x0099cdb0, "t_combat_user_action_move `RTTI Type Descriptor'")
+// confidence:A; rtti-type-name; type-name=.?AVt_combat_user_action_move@?%C:\work\game\combat_user_action.cpp1056011189@@;td=5b61b0;validated-header; map:58379
+DATA_CHS_1_1_COMPGEN(0x009b61b0, "t_combat_user_action_move `RTTI Type Descriptor'")
 
-// confidence:A; rtti-type-name; type-name=.?AVt_combat_user_action_none@?%C:\Work\game\combat_user_action.cpp51541572@@;td=59ce58;validated-header; map:58380
-DATA_CHT_1_COMPGEN(0x0099ce58, "t_combat_user_action_none `RTTI Type Descriptor'")
+// confidence:A; rtti-type-name; type-name=.?AVt_combat_user_action_none@?%C:\work\game\combat_user_action.cpp1056011189@@;td=5b6258;validated-header; map:58380
+DATA_CHS_1_1_COMPGEN(0x009b6258, "t_combat_user_action_none `RTTI Type Descriptor'")
 
-// confidence:A; rtti-type-name; type-name=.?AVt_combat_user_action_ranged@?%C:\Work\game\combat_user_action.cpp51541572@@;td=59cec0;validated-header; map:58381
-DATA_CHT_1_COMPGEN(0x0099cec0, "t_combat_user_action_ranged `RTTI Type Descriptor'")
+// confidence:A; rtti-type-name; type-name=.?AVt_combat_user_action_ranged@?%C:\work\game\combat_user_action.cpp1056011189@@;td=5b62c0;validated-header; map:58381
+DATA_CHS_1_1_COMPGEN(0x009b62c0, "t_combat_user_action_ranged `RTTI Type Descriptor'")
 
-// confidence:A; rtti-type-name; type-name=.?AVt_combat_user_action_spell@?%C:\Work\game\combat_user_action.cpp51541572@@;td=59cf18;validated-header; map:58382
-DATA_CHT_1_COMPGEN(0x0099cf18, "t_combat_user_action_spell `RTTI Type Descriptor'")
+// confidence:A; rtti-type-name; type-name=.?AVt_combat_user_action_spell@?%C:\work\game\combat_user_action.cpp1056011189@@;td=5b6320;validated-header; map:58382
+DATA_CHS_1_1_COMPGEN(0x009b6320, "t_combat_user_action_spell `RTTI Type Descriptor'")

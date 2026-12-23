@@ -1,208 +1,208 @@
 // resurrection_spell.cpp — generated source carcass, not a buildable reconstruction.
 // Source [A]: anonymous-namespace source tag: C:\work\game\resurrection_spell.cpp
-// Target: cht-1.x; sha256=e8c0ad0fac9e62bde8764761ec48bce387d0a92f1747eca9c6b79479b1f8d53f
-// Accounted 228/331 (A:112 B:4 C:0); unaccounted 103; skipped std 2.
+// Target: chs-1.1; sha256=749411d9854988cbdf6e4a6d3d9b67fe9bb517cf95c32840e6eb6957bb7f3c18
+// Accounted 234/331 (A:164 B:25 C:45); unaccounted 97; skipped std 2.
 // Debug signatures; arg_N names are synthetic. Bodies and initial values are unavailable.
 // map:N identifies ../symbols.tsv map_id (full signatures, evidence, and address provenance).
-// VA_CHT_1/DATA_CHT_1: absolute VAs; confidence: A/B/C. Pointer-chain evidence uses RVAs.
+// VA_CHS_1_1/DATA_CHS_1_1: absolute VAs; confidence: A/B/C. Pointer-chain evidence uses RVAs.
 
 #include "../va.h"
 
 // === .text (212 symbols) ===
 
-// confidence:D; dyninit-init; owner-conf-C;review-status=unreviewed;classification=D:not-a-best-guess; map:63372; name:C (dyninit; see ledger)
-VA_CHT_1_COMPGEN(0x0077b7d0, 0x15, STATIC_INIT_DISPATCH, "resurrection_spell#1")
+// confidence:C; dyninit-init; owner-conf-C; map:63372; name:C (dyninit; see ledger)
+VA_CHS_1_1_COMPGEN(0x00785d60, 0x15, STATIC_INIT_DISPATCH, "resurrection_spell#1")
 
 // name:C; dyninit; see ledger; map:63373
-VA_CHT_1_COMPGEN(UNACCOUNTED, UNKNOWN_SIZE, STATIC_CTOR, "resurrection_spell#1")
+VA_CHS_1_1_COMPGEN(UNACCOUNTED, UNKNOWN_SIZE, STATIC_CTOR, "resurrection_spell#1")
 
-// confidence:D; dyninit-init; owner-conf-C;review-status=unreviewed;classification=D:not-a-best-guess; map:63374; name:C (dyninit; see ledger)
-VA_CHT_1_COMPGEN(0x0077b7f0, 0x15, STATIC_INIT_DISPATCH, "resurrection_spell#2")
+// confidence:C; dyninit-init; owner-conf-C; map:63374; name:C (dyninit; see ledger)
+VA_CHS_1_1_COMPGEN(0x00785d80, 0x15, STATIC_INIT_DISPATCH, "resurrection_spell#2")
 
 // name:C; dyninit; see ledger; map:63375
-VA_CHT_1_COMPGEN(UNACCOUNTED, UNKNOWN_SIZE, STATIC_CTOR, "resurrection_spell#2")
+VA_CHS_1_1_COMPGEN(UNACCOUNTED, UNKNOWN_SIZE, STATIC_CTOR, "resurrection_spell#2")
 
-// confidence:D; dyninit-init; owner-conf-C;review-status=unreviewed;classification=D:not-a-best-guess; map:63376; name:C (dyninit; see ledger)
-VA_CHT_1_COMPGEN(0x0077b810, 0x15, STATIC_INIT_DISPATCH, "resurrection_spell#3")
+// confidence:C; dyninit-init; owner-conf-C; map:63376; name:C (dyninit; see ledger)
+VA_CHS_1_1_COMPGEN(0x00785da0, 0x15, STATIC_INIT_DISPATCH, "resurrection_spell#3")
 
 // name:C; dyninit; see ledger; map:63377
-VA_CHT_1_COMPGEN(UNACCOUNTED, UNKNOWN_SIZE, STATIC_CTOR, "resurrection_spell#3")
+VA_CHS_1_1_COMPGEN(UNACCOUNTED, UNKNOWN_SIZE, STATIC_CTOR, "resurrection_spell#3")
 
-// confidence:D; dyninit-init; owner-conf-C;review-status=unreviewed;classification=D:not-a-best-guess; map:63378; name:C (dyninit; see ledger)
-VA_CHT_1_COMPGEN(0x0077b830, 0x15, STATIC_INIT_DISPATCH, "resurrection_spell#4")
+// confidence:C; dyninit-init; owner-conf-C; map:63378; name:C (dyninit; see ledger)
+VA_CHS_1_1_COMPGEN(0x00785dc0, 0x15, STATIC_INIT_DISPATCH, "resurrection_spell#4")
 
 // name:C; dyninit; see ledger; map:63379
-VA_CHT_1_COMPGEN(UNACCOUNTED, UNKNOWN_SIZE, STATIC_CTOR, "resurrection_spell#4")
+VA_CHS_1_1_COMPGEN(UNACCOUNTED, UNKNOWN_SIZE, STATIC_CTOR, "resurrection_spell#4")
 
-// confidence:D; dyninit-init; owner-conf-C;review-status=unreviewed;classification=D:not-a-best-guess; map:63380; name:C (dyninit; see ledger)
-VA_CHT_1_COMPGEN(0x0077b850, 0x10, STATIC_INIT_DISPATCH, "resurrection_spell#5")
+// confidence:C; dyninit-init; owner-conf-C; map:63380; name:C (dyninit; see ledger)
+VA_CHS_1_1_COMPGEN(0x00785de0, 0x10, STATIC_INIT_DISPATCH, "resurrection_spell#5")
 
 // name:C; dyninit; see ledger; map:63381
-VA_CHT_1_COMPGEN(UNACCOUNTED, UNKNOWN_SIZE, STATIC_CTOR, "resurrection_spell#5")
+VA_CHS_1_1_COMPGEN(UNACCOUNTED, UNKNOWN_SIZE, STATIC_CTOR, "resurrection_spell#5")
 
-// confidence:D; dyninit-init; owner-conf-C;review-status=unreviewed;classification=D:not-a-best-guess; map:63382; name:C (dyninit; see ledger)
-VA_CHT_1_COMPGEN(0x0077b860, 0x15, STATIC_INIT_DISPATCH, "resurrection_spell#6")
+// confidence:C; dyninit-init; owner-conf-C; map:63382; name:C (dyninit; see ledger)
+VA_CHS_1_1_COMPGEN(0x00785df0, 0x15, STATIC_INIT_DISPATCH, "resurrection_spell#6")
 
 // name:C; dyninit; see ledger; map:63383
-VA_CHT_1_COMPGEN(UNACCOUNTED, UNKNOWN_SIZE, STATIC_CTOR, "resurrection_spell#6")
+VA_CHS_1_1_COMPGEN(UNACCOUNTED, UNKNOWN_SIZE, STATIC_CTOR, "resurrection_spell#6")
 
-// confidence:D; dyninit-init; owner-conf-C;review-status=unreviewed;classification=D:not-a-best-guess; map:63384; name:C (dyninit; see ledger)
-VA_CHT_1_COMPGEN(0x0077b880, 0x1f, STATIC_INIT_DISPATCH, "resurrection_spell#7")
+// confidence:C; dyninit-init; owner-conf-C; map:63384; name:C (dyninit; see ledger)
+VA_CHS_1_1_COMPGEN(0x00785e10, 0x1f, STATIC_INIT_DISPATCH, "resurrection_spell#7")
 
 // name:C; dyninit; see ledger; map:63385
-VA_CHT_1_COMPGEN(UNACCOUNTED, UNKNOWN_SIZE, STATIC_CTOR, "resurrection_spell#7")
+VA_CHS_1_1_COMPGEN(UNACCOUNTED, UNKNOWN_SIZE, STATIC_CTOR, "resurrection_spell#7")
 
 // name:A; map symbol; map:33259
-VA_CHT_1(UNACCOUNTED, UNKNOWN_SIZE)
+VA_CHS_1_1(UNACCOUNTED, UNKNOWN_SIZE)
 t_resurrection_spell::t_resurrection_spell(t_battlefield& arg_0, t_spell arg_1)
 {
     // Body unavailable.
 }
 
-// confidence:D; align-order; retn,stable,vptr;review-status=unreviewed;classification=D:not-a-best-guess; map:33260
-VA_CHT_1(0x0077b8c0, 0xd5)
+// confidence:A; read; stores vftable t_resurrection_spell, closes the menu window at +0x3c, releases +0x3c, +0x38 and +0x2c; called by its deleting destructor; map:33260
+VA_CHS_1_1(0x00785e50, 0xd6)
 t_resurrection_spell::~t_resurrection_spell()
 {
     // Body unavailable.
 }
 
-// confidence:D; align-order; retn,stable,vslot;review-status=unreviewed;classification=D:not-a-best-guess; map:33261
-VA_CHT_1(0x0077b9a0, 0x15)
+// confidence:B; anchor; virtual; map:33261
+VA_CHS_1_1(0x00785f30, 0x15)
 int t_resurrection_spell::get_basic_health_power() const
 {
     // Body unavailable.
 }
 
-// confidence:D; align-order; retn,stable,vslot;review-status=unreviewed;classification=D:not-a-best-guess; map:33262
-VA_CHT_1(0x0077b9c0, 0x60)
+// confidence:A; read; min of virtual get_basic_health_power (+0x44) and the hit points missing from the original number; map:33262
+VA_CHS_1_1(0x00785f50, 0x60)
 int t_resurrection_spell::get_health_power(t_combat_creature const& arg_0) const
 {
     // Body unavailable.
 }
 
-// confidence:D; align-order; retn,stable,vslot;review-status=unreviewed;classification=D:not-a-best-guess; map:33263
-VA_CHT_1(0x0077ba20, 0x1f9)
+// confidence:A; read; get_resurrection_targets for the caster's side, else the creature under the point if can_cast; returns the list; map:33263
+VA_CHS_1_1(0x00785fb0, 0x203)
 t_combat_creature_list t_resurrection_spell::get_targets(t_screen_point const& arg_0) const
 {
     // Body unavailable.
 }
 
 // name:A; map symbol; map:33264
-VA_CHT_1(UNACCOUNTED, UNKNOWN_SIZE)
+VA_CHS_1_1(UNACCOUNTED, UNKNOWN_SIZE)
 double t_resurrection_spell::get_cancel_weight(t_combat_creature const& arg_0) const
 {
     // Body unavailable.
 }
 
-// confidence:D; align-order; retn,stable,vslot;review-status=unreviewed;classification=D:not-a-best-guess; map:33265
-VA_CHT_1(0x0077bc20, 0x13a)
+// confidence:A; read; get_health_power (+0x48) times get_ai_value_per_hit, scaled by the total combat value ratio; returns double; map:33265
+VA_CHS_1_1(0x007861c0, 0x138)
 double t_resurrection_spell::ai_weight(t_combat_creature const& arg_0) const
 {
     // Body unavailable.
 }
 
-// confidence:D; align-order; retn,stable,vslot;review-status=unreviewed;classification=D:not-a-best-guess; map:33266
-VA_CHT_1(0x0077bd60, 0x10a)
+// confidence:A; read; cell_hit_test, can_see_cell for the caster, then get_targets (+0x40) not empty; map:33266
+VA_CHS_1_1(0x00786300, 0x10a)
 bool t_resurrection_spell::can_cast(t_screen_point const& arg_0) const
 {
     // Body unavailable.
 }
 
-// confidence:D; align-order; stable,vslot;review-status=unreviewed;classification=D:not-a-best-guess; map:33267
-VA_CHT_1(0x0077be70, 0x11a)
+// confidence:B; anchor; virtual; map:33267
+VA_CHS_1_1(0x00786410, 0x11f)
 void t_resurrection_spell::cast_and_mirror(t_counted_ptr<t_combat_creature> arg_0, int arg_1)
 {
     // Body unavailable.
 }
 
-// confidence:D; dyninit-init; owner-conf-C;review-status=unreviewed;classification=D:not-a-best-guess; map:63386; name:C (dyninit; see ledger)
-VA_CHT_1_COMPGEN(0x0077bf90, 0x11, STATIC_INIT_DISPATCH, "resurrection_spell#8")
+// confidence:C; dyninit-init; owner-conf-C; map:63386; name:C (dyninit; see ledger)
+VA_CHS_1_1_COMPGEN(0x00786530, 0x11, STATIC_INIT_DISPATCH, "resurrection_spell#8")
 
-// confidence:D; dyninit-ctor; owner-conf-C;review-status=unreviewed;classification=D:not-a-best-guess; map:63387; name:C (dyninit; see ledger)
-VA_CHT_1_COMPGEN(0x0077bfb0, 0xd1, STATIC_CTOR, "resurrection_spell#8")
+// confidence:C; dyninit-ctor; owner-conf-C; map:63387; name:C (dyninit; see ledger)
+VA_CHS_1_1_COMPGEN(0x00786550, 0xd2, STATIC_CTOR, "resurrection_spell#8")
 
 // name:C; dyninit; see ledger; map:63388
-VA_CHT_1_COMPGEN(UNACCOUNTED, UNKNOWN_SIZE, STATIC_ATEXIT, "resurrection_spell#8")
+VA_CHS_1_1_COMPGEN(UNACCOUNTED, UNKNOWN_SIZE, STATIC_ATEXIT, "resurrection_spell#8")
 
-// confidence:D; dyninit-dtor; owner-conf-C;review-status=unreviewed;classification=D:not-a-best-guess; map:63389; name:C (dyninit; see ledger)
-VA_CHT_1_COMPGEN(0x0077c090, 0xa, STATIC_DTOR, "resurrection_spell#8")
+// confidence:C; dyninit-dtor; owner-conf-C; map:63389; name:C (dyninit; see ledger)
+VA_CHS_1_1_COMPGEN(0x00786630, 0xa, STATIC_DTOR, "resurrection_spell#8")
 
-// confidence:D; dyninit-init; owner-conf-C;review-status=unreviewed;classification=D:not-a-best-guess; map:63390; name:C (dyninit; see ledger)
-VA_CHT_1_COMPGEN(0x0077c0a0, 0x11, STATIC_INIT_DISPATCH, "resurrection_spell#9")
+// confidence:C; dyninit-init; owner-conf-C; map:63390; name:C (dyninit; see ledger)
+VA_CHS_1_1_COMPGEN(0x00786640, 0x11, STATIC_INIT_DISPATCH, "resurrection_spell#9")
 
-// confidence:D; dyninit-ctor; owner-conf-C;review-status=unreviewed;classification=D:not-a-best-guess; map:63391; name:C (dyninit; see ledger)
-VA_CHT_1_COMPGEN(0x0077c0c0, 0xd1, STATIC_CTOR, "resurrection_spell#9")
+// confidence:C; dyninit-ctor; owner-conf-C; map:63391; name:C (dyninit; see ledger)
+VA_CHS_1_1_COMPGEN(0x00786660, 0xd2, STATIC_CTOR, "resurrection_spell#9")
 
 // name:C; dyninit; see ledger; map:63392
-VA_CHT_1_COMPGEN(UNACCOUNTED, UNKNOWN_SIZE, STATIC_ATEXIT, "resurrection_spell#9")
+VA_CHS_1_1_COMPGEN(UNACCOUNTED, UNKNOWN_SIZE, STATIC_ATEXIT, "resurrection_spell#9")
 
-// confidence:D; dyninit-dtor; owner-conf-C;review-status=unreviewed;classification=D:not-a-best-guess; map:63393; name:C (dyninit; see ledger)
-VA_CHT_1_COMPGEN(0x0077c1a0, 0xa, STATIC_DTOR, "resurrection_spell#9")
+// confidence:C; dyninit-dtor; owner-conf-C; map:63393; name:C (dyninit; see ledger)
+VA_CHS_1_1_COMPGEN(0x00786740, 0xa, STATIC_DTOR, "resurrection_spell#9")
 
-// confidence:D; align-order; retn,stable,vslot;review-status=unreviewed;classification=D:not-a-best-guess; map:33268
-VA_CHT_1(0x0077c1b0, 0x27c)
+// confidence:B; anchor; virtual; map:33268
+VA_CHS_1_1(0x00786750, 0x284)
 std::string t_resurrection_spell::get_text(t_combat_creature* arg_0)
 {
     // Body unavailable.
 }
 
-// confidence:D; align-order; retn,stable;review-status=unreviewed;classification=D:not-a-best-guess; map:63394
-VA_CHT_1(0x0077c430, 0xe9)
+// confidence:A; read; get_name of the creature (+0x38), with the number argument put in front by format_string when it is not a hero; map:63394
+VA_CHS_1_1(0x007869e0, 0xef)
 static std::string get_name_text(t_combat_creature* arg_0, int arg_1)
 {
     // Body unavailable.
 }
 
-// confidence:D; align-order; retn,stable,vslot;review-status=unreviewed;classification=D:not-a-best-guess; map:33269
-VA_CHT_1(0x0077c520, 0x273)
+// confidence:A; read; picks the target under the mouse, fills the string argument with get_text (+0x4c), returns the cursor window; map:33269
+VA_CHS_1_1(0x00786ad0, 0x278)
 t_mouse_window* t_resurrection_spell::mouse_move(t_screen_point const& arg_0, std::string& arg_1)
 {
     // Body unavailable.
 }
 
-// confidence:D; align-order; retn,stable,vslot;review-status=unreviewed;classification=D:not-a-best-guess; map:33270
-VA_CHT_1(0x0077c7a0, 0x429)
+// confidence:A; read; drops duplicate targets of one cell, casts through a bound handler on a single target, else opens a t_scroll_menu at +0x3c; map:33270
+VA_CHS_1_1(0x00786d50, 0x45c)
 bool t_resurrection_spell::left_click(t_screen_point const& arg_0)
 {
     // Body unavailable.
 }
 
 // name:A; map symbol; map:63395
-VA_CHT_1(UNACCOUNTED, UNKNOWN_SIZE)
+VA_CHS_1_1(UNACCOUNTED, UNKNOWN_SIZE)
 static void eliminate_duplicates(t_combat_creature_list& arg_0)
 {
     // Body unavailable.
 }
 
-// confidence:D; align-order; stable,vslot;review-status=unreviewed;classification=D:not-a-best-guess; map:33271
-VA_CHT_1(0x0077cbd0, 0xc4)
+// confidence:A; read; keeps the counted target at +0x38, sets the caster's spell and action 3, then t_battlefield::begin_spell; slot 20; map:33271
+VA_CHS_1_1(0x007871b0, 0xc4)
 void t_resurrection_spell::resurrect(t_counted_ptr<t_combat_creature> arg_0)
 {
     // Body unavailable.
 }
 
-// confidence:D; dyninit-init; owner-conf-C;review-status=unreviewed;classification=D:not-a-best-guess; map:63396; name:C (dyninit; see ledger)
-VA_CHT_1_COMPGEN(0x0077cca0, 0x1f, STATIC_INIT_DISPATCH, "resurrection_spell#10")
+// confidence:C; dyninit-init; owner-conf-C; map:63396; name:C (dyninit; see ledger)
+VA_CHS_1_1_COMPGEN(0x00787280, 0x1f, STATIC_INIT_DISPATCH, "resurrection_spell#10")
 
 // name:C; dyninit; see ledger; map:63397
-VA_CHT_1_COMPGEN(UNACCOUNTED, UNKNOWN_SIZE, STATIC_CTOR, "resurrection_spell#10")
+VA_CHS_1_1_COMPGEN(UNACCOUNTED, UNKNOWN_SIZE, STATIC_CTOR, "resurrection_spell#10")
 
 // name:A; map symbol; map:33272
-VA_CHT_1(UNACCOUNTED, UNKNOWN_SIZE)
+VA_CHS_1_1(UNACCOUNTED, UNKNOWN_SIZE)
 t_rebirth_spell::t_rebirth_spell(t_battlefield& arg_0, t_spell arg_1)
 {
     // Body unavailable.
 }
 
-// confidence:D; align-order; retn,vslot;review-status=unreviewed;classification=D:not-a-best-guess; map:33273
-VA_CHT_1(0x0077cdc0, 0x20b)
+// confidence:A; read; makes the caster its own target at +0x38, can_cast or ok_dialog with the reason, begin_action, casts; slot 3; map:33273
+VA_CHS_1_1(0x007873a0, 0x20b)
 bool t_rebirth_spell::begin_casting()
 {
     // Body unavailable.
 }
 
-// confidence:D; align-order; retn,stable,vslot;review-status=unreviewed;classification=D:not-a-best-guess; map:33274
-VA_CHT_1(0x0077cfd0, 0x1e3)
+// confidence:A; read; one t_combat_ai_spell_single_action with the caster as target if can_cast; slot 10 of t_rebirth_spell; map:33274
+VA_CHS_1_1(0x007875b0, 0x1ae)
 std::list<t_counted_ptr<t_abstract_combat_ai_action>, std::allocator<t_counted_ptr<t_abstract_combat_ai_action>>> t_rebirth_spell::generate_combat_ai_action_list(
     t_combat_ai& arg_0
 )
@@ -210,71 +210,71 @@ std::list<t_counted_ptr<t_abstract_combat_ai_action>, std::allocator<t_counted_p
     // Body unavailable.
 }
 
-// confidence:D; dyninit-init; owner-conf-C;review-status=unreviewed;classification=D:not-a-best-guess; map:63398; name:C (dyninit; see ledger)
-VA_CHT_1_COMPGEN(0x0077d1c0, 0x1c, STATIC_INIT_DISPATCH, "resurrection_spell#11")
+// confidence:C; dyninit-init; owner-conf-C; map:63398; name:C (dyninit; see ledger)
+VA_CHS_1_1_COMPGEN(0x00787760, 0x1c, STATIC_INIT_DISPATCH, "resurrection_spell#11")
 
 // name:C; dyninit; see ledger; map:63399
-VA_CHT_1_COMPGEN(UNACCOUNTED, UNKNOWN_SIZE, STATIC_CTOR, "resurrection_spell#11")
+VA_CHS_1_1_COMPGEN(UNACCOUNTED, UNKNOWN_SIZE, STATIC_CTOR, "resurrection_spell#11")
 
-// confidence:D; dyninit-init; owner-conf-C;review-status=unreviewed;classification=D:not-a-best-guess; map:63400; name:C (dyninit; see ledger)
-VA_CHT_1_COMPGEN(0x0077d1e0, 0x1c, STATIC_INIT_DISPATCH, "resurrection_spell#12")
+// confidence:C; dyninit-init; owner-conf-C; map:63400; name:C (dyninit; see ledger)
+VA_CHS_1_1_COMPGEN(0x00787780, 0x1c, STATIC_INIT_DISPATCH, "resurrection_spell#12")
 
 // name:C; dyninit; see ledger; map:63401
-VA_CHT_1_COMPGEN(UNACCOUNTED, UNKNOWN_SIZE, STATIC_CTOR, "resurrection_spell#12")
+VA_CHS_1_1_COMPGEN(UNACCOUNTED, UNKNOWN_SIZE, STATIC_CTOR, "resurrection_spell#12")
 
 namespace {
 
 // name:A; map symbol; map:33275
-VA_CHT_1(UNACCOUNTED, UNKNOWN_SIZE)
+VA_CHS_1_1(UNACCOUNTED, UNKNOWN_SIZE)
 t_animate_dead::t_animate_dead(t_battlefield& arg_0, t_spell arg_1)
 {
     // Body unavailable.
 }
 
-// confidence:D; align-order; retn,stable,vslot;review-status=unreviewed;classification=D:not-a-best-guess; map:33276
-VA_CHT_1(0x0077d300, 0x19f)
+// confidence:A; read; slot 2 of t_animate_dead and t_acid: 0 when the spell is not worthwhile or the battle lasts under 2 turns, then the inlined t_resurrection_spell::ai_weight; returns double; map:33276
+VA_CHS_1_1(0x007878a0, 0x19d)
 double t_animate_dead::ai_weight(t_combat_creature const& arg_0) const
 {
     // Body unavailable.
 }
 
-// confidence:D; align-order; retn,stable,vslot;review-status=unreviewed;classification=D:not-a-best-guess; map:33277
-VA_CHT_1(0x0077d4a0, 0x16)
+// confidence:A; read; returns get_creature_type (+0x1c) of the argument's abstract creature at +0x9c; slot 21, which t_raise_undead overrides with get_summoned_creature; map:33277
+VA_CHS_1_1(0x00787a40, 0x16)
 t_creature_type t_animate_dead::get_creature_type(t_combat_creature const& arg_0) const
 {
     // Body unavailable.
 }
 
-// confidence:D; align-order; retn,stable,vslot;review-status=unreviewed;classification=D:not-a-best-guess; map:33278
-VA_CHT_1(0x0077d4c0, 0x4c)
+// confidence:A; read; min of get_basic_health_power (+0x44) and lost creatures times hit points, without the wound damage the base adds; slot 18; map:33278
+VA_CHS_1_1(0x00787a60, 0x4c)
 int t_animate_dead::get_health_power(t_combat_creature const& arg_0) const
 {
     // Body unavailable.
 }
 
-// confidence:D; align-order; stable,vslot;review-status=unreviewed;classification=D:not-a-best-guess; map:33279
-VA_CHT_1(0x0077d510, 0x568)
+// confidence:B; anchor; virtual; map:33279
+VA_CHS_1_1(0x00787ab0, 0x504)
 void t_animate_dead::cast_and_mirror(t_counted_ptr<t_combat_creature> arg_0, int arg_1)
 {
     // Body unavailable.
 }
 
 // name:A; map symbol; map:33280
-VA_CHT_1(UNACCOUNTED, UNKNOWN_SIZE)
+VA_CHS_1_1(UNACCOUNTED, UNKNOWN_SIZE)
 double t_animate_dead::get_cancel_weight(t_combat_creature const& arg_0) const
 {
     // Body unavailable.
 }
 
-// confidence:D; align-order; retn,stable,vslot;review-status=unreviewed;classification=D:not-a-best-guess; map:33281
-VA_CHT_1(0x0077da80, 0x19b)
+// confidence:A; read; get_creatures_with_casualties at the point, drops those can_cast refuses, returns the list; slot 16 of t_animate_dead and t_raise_undead; map:33281
+VA_CHS_1_1(0x00787fc0, 0x191)
 t_combat_creature_list t_animate_dead::get_targets(t_screen_point const& arg_0) const
 {
     // Body unavailable.
 }
 
 // name:A; map symbol; map:33282
-VA_CHT_1(UNACCOUNTED, UNKNOWN_SIZE)
+VA_CHS_1_1(UNACCOUNTED, UNKNOWN_SIZE)
 int t_animate_dead::get_bodies_affected(t_combat_creature* arg_0) const
 {
     // Body unavailable.
@@ -282,29 +282,29 @@ int t_animate_dead::get_bodies_affected(t_combat_creature* arg_0) const
 
 } // anonymous namespace
 
-// confidence:D; dyninit-init; owner-conf-C;review-status=unreviewed;classification=D:not-a-best-guess; map:63402; name:C (dyninit; see ledger)
-VA_CHT_1_COMPGEN(0x0077dc20, 0x11, STATIC_INIT_DISPATCH, "resurrection_spell#13")
+// confidence:C; dyninit-init; owner-conf-C; map:63402; name:C (dyninit; see ledger)
+VA_CHS_1_1_COMPGEN(0x00788160, 0x11, STATIC_INIT_DISPATCH, "resurrection_spell#13")
 
-// confidence:D; dyninit-ctor; owner-conf-C;review-status=unreviewed;classification=D:not-a-best-guess; map:63403; name:C (dyninit; see ledger)
-VA_CHT_1_COMPGEN(0x0077dc40, 0xd1, STATIC_CTOR, "resurrection_spell#13")
+// confidence:C; dyninit-ctor; owner-conf-C; map:63403; name:C (dyninit; see ledger)
+VA_CHS_1_1_COMPGEN(0x00788180, 0xd2, STATIC_CTOR, "resurrection_spell#13")
 
 // name:C; dyninit; see ledger; map:63404
-VA_CHT_1_COMPGEN(UNACCOUNTED, UNKNOWN_SIZE, STATIC_ATEXIT, "resurrection_spell#13")
+VA_CHS_1_1_COMPGEN(UNACCOUNTED, UNKNOWN_SIZE, STATIC_ATEXIT, "resurrection_spell#13")
 
-// confidence:D; dyninit-dtor; owner-conf-C;review-status=unreviewed;classification=D:not-a-best-guess; map:63405; name:C (dyninit; see ledger)
-VA_CHT_1_COMPGEN(0x0077dd20, 0xa, STATIC_DTOR, "resurrection_spell#13")
+// confidence:C; dyninit-dtor; owner-conf-C; map:63405; name:C (dyninit; see ledger)
+VA_CHS_1_1_COMPGEN(0x00788260, 0xa, STATIC_DTOR, "resurrection_spell#13")
 
 namespace {
 
-// confidence:D; align-order; retn,stable,vslot;review-status=unreviewed;classification=D:not-a-best-guess; map:33283
-VA_CHT_1(0x0077dd30, 0x1b9)
+// confidence:B; anchor; virtual; map:33283
+VA_CHS_1_1(0x00788270, 0x1bf)
 std::string t_animate_dead::get_text(t_combat_creature* arg_0)
 {
     // Body unavailable.
 }
 
-// confidence:D; align-order; stable,vslot;review-status=unreviewed;classification=D:not-a-best-guess; map:33284
-VA_CHT_1(0x0077def0, 0x1b7)
+// confidence:A; read; builds a t_creature of the dead stack's own type with min(health power, lost number), wraps it in a new t_combat_creature; pointer, double and bool give ret 20; map:33284
+VA_CHS_1_1(0x00788430, 0x1b6)
 t_counted_ptr<t_combat_creature> t_animate_dead::create_creature(
     t_counted_ptr<t_combat_creature> arg_0,
     double arg_1,
@@ -314,8 +314,8 @@ t_counted_ptr<t_combat_creature> t_animate_dead::create_creature(
     // Body unavailable.
 }
 
-// confidence:D; align-order; stable,vslot;review-status=unreviewed;classification=D:not-a-best-guess; map:33285
-VA_CHT_1(0x0077e0b0, 0x1d4)
+// confidence:A; read; calls create_creature (+0x58) with the model scale, place_summoned_creature, then begin_spell; slot 20 of t_animate_dead and t_raise_undead; map:33285
+VA_CHS_1_1(0x007885f0, 0x1dc)
 void t_animate_dead::resurrect(t_counted_ptr<t_combat_creature> arg_0)
 {
     // Body unavailable.
@@ -323,35 +323,35 @@ void t_animate_dead::resurrect(t_counted_ptr<t_combat_creature> arg_0)
 
 } // anonymous namespace
 
-// confidence:D; dyninit-init; owner-conf-C;review-status=unreviewed;classification=D:not-a-best-guess; map:63406; name:C (dyninit; see ledger)
-VA_CHT_1_COMPGEN(0x0077e290, 0x1c, STATIC_INIT_DISPATCH, "resurrection_spell#14")
+// confidence:C; dyninit-init; owner-conf-C; map:63406; name:C (dyninit; see ledger)
+VA_CHS_1_1_COMPGEN(0x007887d0, 0x1c, STATIC_INIT_DISPATCH, "resurrection_spell#14")
 
 // name:C; dyninit; see ledger; map:63407
-VA_CHT_1_COMPGEN(UNACCOUNTED, UNKNOWN_SIZE, STATIC_CTOR, "resurrection_spell#14")
+VA_CHS_1_1_COMPGEN(UNACCOUNTED, UNKNOWN_SIZE, STATIC_CTOR, "resurrection_spell#14")
 
-// confidence:D; dyninit-init; owner-conf-C;review-status=unreviewed;classification=D:not-a-best-guess; map:63408; name:C (dyninit; see ledger)
-VA_CHT_1_COMPGEN(0x0077e2b0, 0x1c, STATIC_INIT_DISPATCH, "resurrection_spell#15")
+// confidence:C; dyninit-init; owner-conf-C; map:63408; name:C (dyninit; see ledger)
+VA_CHS_1_1_COMPGEN(0x007887f0, 0x1c, STATIC_INIT_DISPATCH, "resurrection_spell#15")
 
 // name:C; dyninit; see ledger; map:63409
-VA_CHT_1_COMPGEN(UNACCOUNTED, UNKNOWN_SIZE, STATIC_CTOR, "resurrection_spell#15")
+VA_CHS_1_1_COMPGEN(UNACCOUNTED, UNKNOWN_SIZE, STATIC_CTOR, "resurrection_spell#15")
 
-// confidence:D; dyninit-init; owner-conf-C;review-status=unreviewed;classification=D:not-a-best-guess; map:63410; name:C (dyninit; see ledger)
-VA_CHT_1_COMPGEN(0x0077e2d0, 0x1c, STATIC_INIT_DISPATCH, "resurrection_spell#16")
+// confidence:C; dyninit-init; owner-conf-C; map:63410; name:C (dyninit; see ledger)
+VA_CHS_1_1_COMPGEN(0x00788810, 0x1c, STATIC_INIT_DISPATCH, "resurrection_spell#16")
 
 // name:C; dyninit; see ledger; map:63411
-VA_CHT_1_COMPGEN(UNACCOUNTED, UNKNOWN_SIZE, STATIC_CTOR, "resurrection_spell#16")
+VA_CHS_1_1_COMPGEN(UNACCOUNTED, UNKNOWN_SIZE, STATIC_CTOR, "resurrection_spell#16")
 
 namespace {
 
-// confidence:D; align-order; retn,stable,vslot;review-status=unreviewed;classification=D:not-a-best-guess; map:33286
-VA_CHT_1(0x0077e2f0, 0xb)
+// confidence:A; read; returns get_summoned_creature(this+0x34); slot 21 of t_raise_undead; map:33286
+VA_CHS_1_1(0x00788830, 0xb)
 t_creature_type t_raise_undead::get_creature_type(t_combat_creature const& arg_0) const
 {
     // Body unavailable.
 }
 
-// confidence:D; align-order; stable,vslot;review-status=unreviewed;classification=D:not-a-best-guess; map:33287
-VA_CHT_1(0x0077e300, 0x1c4)
+// confidence:A; read; as t_animate_dead::create_creature but the type is get_summoned_creature and the number is limited by get_spell_power; slot 22 of t_raise_undead; map:33287
+VA_CHS_1_1(0x00788840, 0x1c4)
 t_counted_ptr<t_combat_creature> t_raise_undead::create_creature(
     t_counted_ptr<t_combat_creature> arg_0,
     double arg_1,
@@ -361,29 +361,29 @@ t_counted_ptr<t_combat_creature> t_raise_undead::create_creature(
     // Body unavailable.
 }
 
-// confidence:D; align-order; retn,stable,vslot;review-status=unreviewed;classification=D:not-a-best-guess; map:33288
-VA_CHT_1(0x0077e4d0, 0x10d)
+// confidence:A; read; get_summoning_value of the summoned creature and the raised number, 0 when not worthwhile; slot 2 of t_raise_undead; map:33288
+VA_CHS_1_1(0x00788a10, 0x10d)
 double t_raise_undead::ai_weight(t_combat_creature const& arg_0) const
 {
     // Body unavailable.
 }
 
-// confidence:D; align-order; retn,stable,vslot;review-status=unreviewed;classification=D:not-a-best-guess; map:33289
-VA_CHT_1(0x0077e5e0, 0x30)
+// confidence:A; read; get_spell_power times hit points (+0x48) of the summoned creature's traits; slot 17 of t_raise_undead; map:33289
+VA_CHS_1_1(0x00788b20, 0x30)
 int t_raise_undead::get_basic_health_power() const
 {
     // Body unavailable.
 }
 
-// name:A; map symbol; map:33290
-VA_CHT_1(UNACCOUNTED, UNKNOWN_SIZE)
+// confidence:A; read; raised number (limited by spell power, casualties and their hit points) times the summoned creature's hit points; slot 18 of t_raise_undead; map:33290
+VA_CHS_1_1(0x00788b50, 0x9d)
 int t_raise_undead::get_health_power(t_combat_creature const& arg_0) const
 {
     // Body unavailable.
 }
 
 // name:A; map symbol; map:33291
-VA_CHT_1(UNACCOUNTED, UNKNOWN_SIZE)
+VA_CHS_1_1(UNACCOUNTED, UNKNOWN_SIZE)
 int t_raise_undead::get_undead_number(t_combat_creature const* arg_0) const
 {
     // Body unavailable.
@@ -391,22 +391,22 @@ int t_raise_undead::get_undead_number(t_combat_creature const* arg_0) const
 
 } // anonymous namespace
 
-// confidence:D; dyninit-init; owner-conf-C;review-status=unreviewed;classification=D:not-a-best-guess; map:63412; name:C (dyninit; see ledger)
-VA_CHT_1_COMPGEN(0x0077e6b0, 0x11, STATIC_INIT_DISPATCH, "resurrection_spell#17")
+// confidence:C; dyninit-init; owner-conf-C; map:63412; name:C (dyninit; see ledger)
+VA_CHS_1_1_COMPGEN(0x00788bf0, 0x11, STATIC_INIT_DISPATCH, "resurrection_spell#17")
 
-// confidence:D; dyninit-ctor; owner-conf-C;review-status=unreviewed;classification=D:not-a-best-guess; map:63413; name:C (dyninit; see ledger)
-VA_CHT_1_COMPGEN(0x0077e6d0, 0xd1, STATIC_CTOR, "resurrection_spell#17")
+// confidence:C; dyninit-ctor; owner-conf-C; map:63413; name:C (dyninit; see ledger)
+VA_CHS_1_1_COMPGEN(0x00788c10, 0xd2, STATIC_CTOR, "resurrection_spell#17")
 
 // name:C; dyninit; see ledger; map:63414
-VA_CHT_1_COMPGEN(UNACCOUNTED, UNKNOWN_SIZE, STATIC_ATEXIT, "resurrection_spell#17")
+VA_CHS_1_1_COMPGEN(UNACCOUNTED, UNKNOWN_SIZE, STATIC_ATEXIT, "resurrection_spell#17")
 
-// confidence:D; dyninit-dtor; owner-conf-C;review-status=unreviewed;classification=D:not-a-best-guess; map:63415; name:C (dyninit; see ledger)
-VA_CHT_1_COMPGEN(0x0077e7b0, 0xa, STATIC_DTOR, "resurrection_spell#17")
+// confidence:C; dyninit-dtor; owner-conf-C; map:63415; name:C (dyninit; see ledger)
+VA_CHS_1_1_COMPGEN(0x00788cf0, 0xa, STATIC_DTOR, "resurrection_spell#17")
 
 namespace {
 
-// confidence:D; align-order; retn,stable,vslot;review-status=unreviewed;classification=D:not-a-best-guess; map:33292
-VA_CHT_1(0x0077e7c0, 0x2dd)
+// confidence:B; anchor; virtual; map:33292
+VA_CHS_1_1(0x00788d00, 0x2e3)
 std::string t_raise_undead::get_text(t_combat_creature* arg_0)
 {
     // Body unavailable.
@@ -414,37 +414,37 @@ std::string t_raise_undead::get_text(t_combat_creature* arg_0)
 
 } // anonymous namespace
 
-// confidence:D; dyninit-init; owner-conf-C;review-status=unreviewed;classification=D:not-a-best-guess; map:63416; name:C (dyninit; see ledger)
-VA_CHT_1_COMPGEN(0x0077eaa0, 0x1c, STATIC_INIT_DISPATCH, "resurrection_spell#18")
+// confidence:C; dyninit-init; owner-conf-C; map:63416; name:C (dyninit; see ledger)
+VA_CHS_1_1_COMPGEN(0x00788ff0, 0x1c, STATIC_INIT_DISPATCH, "resurrection_spell#18")
 
 // name:C; dyninit; see ledger; map:63417
-VA_CHT_1_COMPGEN(UNACCOUNTED, UNKNOWN_SIZE, STATIC_CTOR, "resurrection_spell#18")
+VA_CHS_1_1_COMPGEN(UNACCOUNTED, UNKNOWN_SIZE, STATIC_CTOR, "resurrection_spell#18")
 
 namespace {
 
-// confidence:D; align-order; stable,vslot;review-status=unreviewed;classification=D:not-a-best-guess; map:33293
-VA_CHT_1(0x0077eac0, 0x1fb)
+// confidence:B; anchor; virtual; map:33293
+VA_CHS_1_1(0x00789010, 0x1ea)
 void t_acid::cast_and_mirror(t_counted_ptr<t_combat_creature> arg_0, int arg_1)
 {
     // Body unavailable.
 }
 
-// confidence:D; align-order; retn,stable,vslot;review-status=unreviewed;classification=D:not-a-best-guess; map:33294
-VA_CHT_1(0x0077ecc0, 0x24b)
+// confidence:A; read; walks the battlefield's creatures, takes live ones the spell can_affect and dead ones with casualties under the point; slot 16 of t_acid; map:33294
+VA_CHS_1_1(0x00789200, 0x228)
 t_combat_creature_list t_acid::get_targets(t_screen_point const& arg_0) const
 {
     // Body unavailable.
 }
 
-// confidence:D; align-order; stable;review-status=unreviewed;classification=D:not-a-best-guess; map:33295
-VA_CHT_1(0x0077ef10, 0x1ee)
+// confidence:A; read; potion hit: get_action_text message, start_animation, then marks all casualties as removed (+0xbc) and fades out, or casts on a living stack; pointer, 2d point and bool give ret 16; map:33295
+VA_CHS_1_1(0x00789430, 0x1ef)
 void t_acid::potion_impact(t_counted_ptr<t_combat_creature> arg_0, t_map_point_2d arg_1, bool arg_2)
 {
     // Body unavailable.
 }
 
 // name:A; map symbol; map:33296
-VA_CHT_1(UNACCOUNTED, UNKNOWN_SIZE)
+VA_CHS_1_1(UNACCOUNTED, UNKNOWN_SIZE)
 double t_acid::get_cancel_weight(t_combat_creature const& arg_0) const
 {
     // Body unavailable.
@@ -452,29 +452,29 @@ double t_acid::get_cancel_weight(t_combat_creature const& arg_0) const
 
 } // anonymous namespace
 
-// confidence:D; dyninit-init; owner-conf-C;review-status=unreviewed;classification=D:not-a-best-guess; map:63418; name:C (dyninit; see ledger)
-VA_CHT_1_COMPGEN(0x0077f100, 0x11, STATIC_INIT_DISPATCH, "resurrection_spell#19")
+// confidence:C; dyninit-init; owner-conf-C; map:63418; name:C (dyninit; see ledger)
+VA_CHS_1_1_COMPGEN(0x00789620, 0x11, STATIC_INIT_DISPATCH, "resurrection_spell#19")
 
-// confidence:D; dyninit-ctor; owner-conf-C;review-status=unreviewed;classification=D:not-a-best-guess; map:63419; name:C (dyninit; see ledger)
-VA_CHT_1_COMPGEN(0x0077f120, 0xd1, STATIC_CTOR, "resurrection_spell#19")
+// confidence:C; dyninit-ctor; owner-conf-C; map:63419; name:C (dyninit; see ledger)
+VA_CHS_1_1_COMPGEN(0x00789640, 0xd2, STATIC_CTOR, "resurrection_spell#19")
 
 // name:C; dyninit; see ledger; map:63420
-VA_CHT_1_COMPGEN(UNACCOUNTED, UNKNOWN_SIZE, STATIC_ATEXIT, "resurrection_spell#19")
+VA_CHS_1_1_COMPGEN(UNACCOUNTED, UNKNOWN_SIZE, STATIC_ATEXIT, "resurrection_spell#19")
 
-// confidence:D; dyninit-dtor; owner-conf-C;review-status=unreviewed;classification=D:not-a-best-guess; map:63421; name:C (dyninit; see ledger)
-VA_CHT_1_COMPGEN(0x0077f200, 0xa, STATIC_DTOR, "resurrection_spell#19")
+// confidence:C; dyninit-dtor; owner-conf-C; map:63421; name:C (dyninit; see ledger)
+VA_CHS_1_1_COMPGEN(0x00789720, 0xa, STATIC_DTOR, "resurrection_spell#19")
 
 namespace {
 
-// confidence:D; align-order; retn,stable,vslot;review-status=unreviewed;classification=D:not-a-best-guess; map:33297
-VA_CHT_1(0x0077f210, 0x1bd)
+// confidence:A; read; can_cast text for a living target, else get_name_text and " creatures" through replace_keywords; slot 19 of t_acid; map:33297
+VA_CHS_1_1(0x00789730, 0x1c7)
 std::string t_acid::get_text(t_combat_creature* arg_0)
 {
     // Body unavailable.
 }
 
-// confidence:D; align-order; stable,vslot;review-status=unreviewed;classification=D:not-a-best-guess; map:33298
-VA_CHT_1(0x0077f3d0, 0x7e)
+// confidence:A; read; keeps the counted target at +0x38 and calls begin_spell without the caster bookkeeping of the base; slot 20 of t_acid; map:33298
+VA_CHS_1_1(0x00789900, 0x7e)
 void t_acid::resurrect(t_counted_ptr<t_combat_creature> arg_0)
 {
     // Body unavailable.
@@ -482,54 +482,54 @@ void t_acid::resurrect(t_counted_ptr<t_combat_creature> arg_0)
 
 } // anonymous namespace
 
-// confidence:D; dyninit-init; owner-conf-C;review-status=unreviewed;classification=D:not-a-best-guess; map:63422; name:C (dyninit; see ledger)
-VA_CHT_1_COMPGEN(0x0077f450, 0x1f, STATIC_INIT_DISPATCH, "resurrection_spell#20")
+// confidence:C; dyninit-init; owner-conf-C; map:63422; name:C (dyninit; see ledger)
+VA_CHS_1_1_COMPGEN(0x00789980, 0x1f, STATIC_INIT_DISPATCH, "resurrection_spell#20")
 
 // name:C; dyninit; see ledger; map:63423
-VA_CHT_1_COMPGEN(UNACCOUNTED, UNKNOWN_SIZE, STATIC_CTOR, "resurrection_spell#20")
+VA_CHS_1_1_COMPGEN(UNACCOUNTED, UNKNOWN_SIZE, STATIC_CTOR, "resurrection_spell#20")
 
-// confidence:D; dyninit-init; owner-conf-C;review-status=unreviewed;classification=D:not-a-best-guess; map:63424; name:C (dyninit; see ledger)
-VA_CHT_1_COMPGEN(0x0077f470, 0x11, STATIC_INIT_DISPATCH, "resurrection_spell#21")
+// confidence:C; dyninit-init; owner-conf-C; map:63424; name:C (dyninit; see ledger)
+VA_CHS_1_1_COMPGEN(0x007899a0, 0x11, STATIC_INIT_DISPATCH, "resurrection_spell#21")
 
-// confidence:D; dyninit-ctor; owner-conf-C;review-status=unreviewed;classification=D:not-a-best-guess; map:63425; name:C (dyninit; see ledger)
-VA_CHT_1_COMPGEN(0x0077f490, 0xd7, STATIC_CTOR, "resurrection_spell#21")
+// confidence:C; dyninit-ctor; owner-conf-C; map:63425; name:C (dyninit; see ledger)
+VA_CHS_1_1_COMPGEN(0x007899c0, 0xd8, STATIC_CTOR, "resurrection_spell#21")
 
 // name:C; dyninit; see ledger; map:63426
-VA_CHT_1_COMPGEN(UNACCOUNTED, UNKNOWN_SIZE, STATIC_ATEXIT, "resurrection_spell#21")
+VA_CHS_1_1_COMPGEN(UNACCOUNTED, UNKNOWN_SIZE, STATIC_ATEXIT, "resurrection_spell#21")
 
-// confidence:D; dyninit-dtor; owner-conf-C;review-status=unreviewed;classification=D:not-a-best-guess; map:63427; name:C (dyninit; see ledger)
-VA_CHT_1_COMPGEN(0x0077f570, 0xa, STATIC_DTOR, "resurrection_spell#21")
+// confidence:C; dyninit-dtor; owner-conf-C; map:63427; name:C (dyninit; see ledger)
+VA_CHS_1_1_COMPGEN(0x00789aa0, 0xa, STATIC_DTOR, "resurrection_spell#21")
 
-// confidence:D; dyninit-init; owner-conf-C;review-status=unreviewed;classification=D:not-a-best-guess; map:63428; name:C (dyninit; see ledger)
-VA_CHT_1_COMPGEN(0x0077f580, 0x11, STATIC_INIT_DISPATCH, "resurrection_spell#22")
+// confidence:C; dyninit-init; owner-conf-C; map:63428; name:C (dyninit; see ledger)
+VA_CHS_1_1_COMPGEN(0x00789ab0, 0x11, STATIC_INIT_DISPATCH, "resurrection_spell#22")
 
-// confidence:D; dyninit-ctor; owner-conf-C;review-status=unreviewed;classification=D:not-a-best-guess; map:63429; name:C (dyninit; see ledger)
-VA_CHT_1_COMPGEN(0x0077f5a0, 0xd7, STATIC_CTOR, "resurrection_spell#22")
+// confidence:C; dyninit-ctor; owner-conf-C; map:63429; name:C (dyninit; see ledger)
+VA_CHS_1_1_COMPGEN(0x00789ad0, 0xd8, STATIC_CTOR, "resurrection_spell#22")
 
 // name:C; dyninit; see ledger; map:63430
-VA_CHT_1_COMPGEN(UNACCOUNTED, UNKNOWN_SIZE, STATIC_ATEXIT, "resurrection_spell#22")
+VA_CHS_1_1_COMPGEN(UNACCOUNTED, UNKNOWN_SIZE, STATIC_ATEXIT, "resurrection_spell#22")
 
-// confidence:D; dyninit-dtor; owner-conf-C;review-status=unreviewed;classification=D:not-a-best-guess; map:63431; name:C (dyninit; see ledger)
-VA_CHT_1_COMPGEN(0x0077f680, 0xa, STATIC_DTOR, "resurrection_spell#22")
+// confidence:C; dyninit-dtor; owner-conf-C; map:63431; name:C (dyninit; see ledger)
+VA_CHS_1_1_COMPGEN(0x00789bb0, 0xa, STATIC_DTOR, "resurrection_spell#22")
 
 namespace {
 
-// confidence:D; align-order; retn,stable,vptr;review-status=unreviewed;classification=D:not-a-best-guess; map:33299
-VA_CHT_1(0x0077f690, 0x129)
+// confidence:A; read; stores the t_sacrifice vftable, zeroes +0x40..+0x54, sets +0x58 and creates two t_bitmap_cursors; map:33299
+VA_CHS_1_1(0x00789bc0, 0x129)
 t_sacrifice::t_sacrifice(t_battlefield& arg_0, t_spell arg_1)
 {
     // Body unavailable.
 }
 
-// confidence:D; align-order; retn,stable,vslot;review-status=unreviewed;classification=D:not-a-best-guess; map:33300
-VA_CHT_1(0x0077f960, 0x22)
+// confidence:A; read; while +0x58 (choosing the victim) is set uses t_combat_spell_single_target::can_cast, else t_resurrection_spell::can_cast; slot 4 of t_sacrifice; map:33300
+VA_CHS_1_1(0x00789e90, 0x22)
 bool t_sacrifice::can_cast(t_screen_point const& arg_0) const
 {
     // Body unavailable.
 }
 
-// confidence:D; align-order; retn,stable,vslot;review-status=unreviewed;classification=D:not-a-best-guess; map:33301
-VA_CHT_1(0x0077f990, 0x4)
+// confidence:B; anchor; virtual; map:33301
+VA_CHS_1_1(0x00789ec0, 0x4)
 int t_sacrifice::get_basic_health_power() const
 {
     // Body unavailable.
@@ -537,69 +537,69 @@ int t_sacrifice::get_basic_health_power() const
 
 } // anonymous namespace
 
-// confidence:D; dyninit-init; owner-conf-C;review-status=unreviewed;classification=D:not-a-best-guess; map:63432; name:C (dyninit; see ledger)
-VA_CHT_1_COMPGEN(0x0077f9a0, 0x11, STATIC_INIT_DISPATCH, "resurrection_spell#23")
+// confidence:C; dyninit-init; owner-conf-C; map:63432; name:C (dyninit; see ledger)
+VA_CHS_1_1_COMPGEN(0x00789ed0, 0x11, STATIC_INIT_DISPATCH, "resurrection_spell#23")
 
-// confidence:D; dyninit-ctor; owner-conf-C;review-status=unreviewed;classification=D:not-a-best-guess; map:63433; name:C (dyninit; see ledger)
-VA_CHT_1_COMPGEN(0x0077f9c0, 0xd1, STATIC_CTOR, "resurrection_spell#23")
+// confidence:C; dyninit-ctor; owner-conf-C; map:63433; name:C (dyninit; see ledger)
+VA_CHS_1_1_COMPGEN(0x00789ef0, 0xd2, STATIC_CTOR, "resurrection_spell#23")
 
 // name:C; dyninit; see ledger; map:63434
-VA_CHT_1_COMPGEN(UNACCOUNTED, UNKNOWN_SIZE, STATIC_ATEXIT, "resurrection_spell#23")
+VA_CHS_1_1_COMPGEN(UNACCOUNTED, UNKNOWN_SIZE, STATIC_ATEXIT, "resurrection_spell#23")
 
-// confidence:D; dyninit-dtor; owner-conf-C;review-status=unreviewed;classification=D:not-a-best-guess; map:63435; name:C (dyninit; see ledger)
-VA_CHT_1_COMPGEN(0x0077faa0, 0xa, STATIC_DTOR, "resurrection_spell#23")
+// confidence:C; dyninit-dtor; owner-conf-C; map:63435; name:C (dyninit; see ledger)
+VA_CHS_1_1_COMPGEN(0x00789fd0, 0xa, STATIC_DTOR, "resurrection_spell#23")
 
-// confidence:D; dyninit-init; owner-conf-C;review-status=unreviewed;classification=D:not-a-best-guess; map:63436; name:C (dyninit; see ledger)
-VA_CHT_1_COMPGEN(0x0077fab0, 0x11, STATIC_INIT_DISPATCH, "resurrection_spell#24")
+// confidence:C; dyninit-init; owner-conf-C; map:63436; name:C (dyninit; see ledger)
+VA_CHS_1_1_COMPGEN(0x00789fe0, 0x11, STATIC_INIT_DISPATCH, "resurrection_spell#24")
 
-// confidence:D; dyninit-ctor; owner-conf-C;review-status=unreviewed;classification=D:not-a-best-guess; map:63437; name:C (dyninit; see ledger)
-VA_CHT_1_COMPGEN(0x0077fad0, 0xd1, STATIC_CTOR, "resurrection_spell#24")
+// confidence:C; dyninit-ctor; owner-conf-C; map:63437; name:C (dyninit; see ledger)
+VA_CHS_1_1_COMPGEN(0x0078a000, 0xd2, STATIC_CTOR, "resurrection_spell#24")
 
 // name:C; dyninit; see ledger; map:63438
-VA_CHT_1_COMPGEN(UNACCOUNTED, UNKNOWN_SIZE, STATIC_ATEXIT, "resurrection_spell#24")
+VA_CHS_1_1_COMPGEN(UNACCOUNTED, UNKNOWN_SIZE, STATIC_ATEXIT, "resurrection_spell#24")
 
-// confidence:D; dyninit-dtor; owner-conf-C;review-status=unreviewed;classification=D:not-a-best-guess; map:63439; name:C (dyninit; see ledger)
-VA_CHT_1_COMPGEN(0x0077fbb0, 0xa, STATIC_DTOR, "resurrection_spell#24")
+// confidence:C; dyninit-dtor; owner-conf-C; map:63439; name:C (dyninit; see ledger)
+VA_CHS_1_1_COMPGEN(0x0078a0e0, 0xa, STATIC_DTOR, "resurrection_spell#24")
 
 namespace {
 
-// confidence:D; align-order; retn,stable,vslot;review-status=unreviewed;classification=D:not-a-best-guess; map:33302
-VA_CHT_1(0x0077fbc0, 0x338)
+// confidence:A; read; can_cast of its own spell or spell 0xc2, refuses the victim at +0x40 with a text built from "the creature"/"the creatures"; slot 5 of t_sacrifice; map:33302
+VA_CHS_1_1(0x0078a0f0, 0x344)
 bool t_sacrifice::can_cast_on(t_combat_creature* arg_0, std::string* arg_1) const
 {
     // Body unavailable.
 }
 
-// confidence:D; align-order; stable;review-status=unreviewed;classification=D:not-a-best-guess; map:33303
-VA_CHT_1(0x0077ff00, 0xd0)
+// confidence:A; read; start_animation 0x85 on +0x40, show_resurrection if it was dead, t_combat_creature::resurrect with the health at +0x44; window and by-value message give ret 28; map:33303
+VA_CHS_1_1(0x0078a440, 0xd1)
 void t_sacrifice::do_resurrection(t_window* arg_0, t_combat_action_message arg_1)
 {
     // Body unavailable.
 }
 
-// name:A; map symbol; map:33304
-VA_CHT_1(UNACCOUNTED, UNKNOWN_SIZE)
+// confidence:B; anchor; virtual; map:33304
+VA_CHS_1_1(0x0078a520, 0x218)
 void t_sacrifice::cast_and_mirror(t_counted_ptr<t_combat_creature> arg_0, int arg_1)
 {
     // Body unavailable.
 }
 
-// confidence:D; align-order; retn,stable,vslot;review-status=unreviewed;classification=D:not-a-best-guess; map:33305
-VA_CHT_1(0x0077ffd0, 0x230)
+// confidence:A; read; calls t_resurrection_spell::get_targets and erases the victim at +0x38 from the result; slot 16 of t_sacrifice; map:33305
+VA_CHS_1_1(0x0078a740, 0x14f)
 t_combat_creature_list t_sacrifice::get_targets(t_screen_point const& arg_0) const
 {
     // Body unavailable.
 }
 
 // name:A; map symbol; map:33306
-VA_CHT_1(UNACCOUNTED, UNKNOWN_SIZE)
+VA_CHS_1_1(UNACCOUNTED, UNKNOWN_SIZE)
 int t_sacrifice::get_value(t_combat_creature* arg_0) const
 {
     // Body unavailable.
 }
 
-// confidence:D; align-order; retn,stable,vslot;review-status=unreviewed;classification=D:not-a-best-guess; map:33307
-VA_CHT_1(0x00780200, 0x157)
+// confidence:A; read; returns an empty list; slot 10 (generate_combat_ai_action_list) of t_sacrifice and of eight other spells that define this method; shares its body with map 26056,29410,32860,37916,38112,38574,38579,38662; map:33307
+VA_CHS_1_1(0x0078a890, 0x34)
 std::list<t_counted_ptr<t_abstract_combat_ai_action>, std::allocator<t_counted_ptr<t_abstract_combat_ai_action>>> t_sacrifice::generate_combat_ai_action_list(
     t_combat_ai& arg_0
 )
@@ -607,15 +607,15 @@ std::list<t_counted_ptr<t_abstract_combat_ai_action>, std::allocator<t_counted_p
     // Body unavailable.
 }
 
-// confidence:D; align-order; retn,stable,vslot;review-status=unreviewed;classification=D:not-a-best-guess; map:33308
-VA_CHT_1(0x00780360, 0xf)
+// confidence:A; read; returns the cursor at +0x50 or +0x48 by the flag +0x58; slot 15 of t_sacrifice; map:33308
+VA_CHS_1_1(0x0078a8d0, 0xf)
 t_mouse_window* t_sacrifice::get_spell_cursor() const
 {
     // Body unavailable.
 }
 
-// confidence:D; align-order; stable,vslot;review-status=unreviewed;classification=D:not-a-best-guess; map:33309
-VA_CHT_1(0x00780370, 0x11)
+// confidence:A; read; forwards both arguments to t_combat_spell_single_target::mouse_move or t_resurrection_spell::mouse_move by the flag +0x58; slot 12; map:33309
+VA_CHS_1_1(0x0078a8e0, 0x21)
 t_mouse_window* t_sacrifice::mouse_move(t_screen_point const& arg_0, std::string& arg_1)
 {
     // Body unavailable.
@@ -623,29 +623,29 @@ t_mouse_window* t_sacrifice::mouse_move(t_screen_point const& arg_0, std::string
 
 } // anonymous namespace
 
-// confidence:D; dyninit-init; owner-conf-C;review-status=unreviewed;classification=D:not-a-best-guess; map:63440; name:C (dyninit; see ledger)
-VA_CHT_1_COMPGEN(0x00780390, 0x11, STATIC_INIT_DISPATCH, "resurrection_spell#25")
+// confidence:C; dyninit-init; owner-conf-C; map:63440; name:C (dyninit; see ledger)
+VA_CHS_1_1_COMPGEN(0x0078a910, 0x11, STATIC_INIT_DISPATCH, "resurrection_spell#25")
 
-// confidence:D; dyninit-ctor; owner-conf-C;review-status=unreviewed;classification=D:not-a-best-guess; map:63441; name:C (dyninit; see ledger)
-VA_CHT_1_COMPGEN(0x007803b0, 0xd1, STATIC_CTOR, "resurrection_spell#25")
+// confidence:C; dyninit-ctor; owner-conf-C; map:63441; name:C (dyninit; see ledger)
+VA_CHS_1_1_COMPGEN(0x0078a930, 0xd2, STATIC_CTOR, "resurrection_spell#25")
 
 // name:C; dyninit; see ledger; map:63442
-VA_CHT_1_COMPGEN(UNACCOUNTED, UNKNOWN_SIZE, STATIC_ATEXIT, "resurrection_spell#25")
+VA_CHS_1_1_COMPGEN(UNACCOUNTED, UNKNOWN_SIZE, STATIC_ATEXIT, "resurrection_spell#25")
 
-// confidence:D; dyninit-dtor; owner-conf-C;review-status=unreviewed;classification=D:not-a-best-guess; map:63443; name:C (dyninit; see ledger)
-VA_CHT_1_COMPGEN(0x00780490, 0xa, STATIC_DTOR, "resurrection_spell#25")
+// confidence:C; dyninit-dtor; owner-conf-C; map:63443; name:C (dyninit; see ledger)
+VA_CHS_1_1_COMPGEN(0x0078aa10, 0xa, STATIC_DTOR, "resurrection_spell#25")
 
 namespace {
 
-// confidence:D; align-order; retn,stable,vslot;review-status=unreviewed;classification=D:not-a-best-guess; map:33310
-VA_CHT_1(0x007804a0, 0xb2)
+// confidence:A; read; first click stores the victim at +0x38, add_prompt, switches to spell 0xc2 and clears +0x58; second goes to t_resurrection_spell::left_click; slot 14; map:33310
+VA_CHS_1_1(0x0078aa20, 0xb2)
 bool t_sacrifice::left_click(t_screen_point const& arg_0)
 {
     // Body unavailable.
 }
 
-// confidence:D; align-order; vslot;review-status=unreviewed;classification=D:not-a-best-guess; map:33311
-VA_CHT_1(0x00780560, 0x81)
+// confidence:A; read; stores the target at +0x40 and calls begin_spell on the victim at +0x38; slot 20 of t_sacrifice; map:33311
+VA_CHS_1_1(0x0078aae0, 0x81)
 void t_sacrifice::resurrect(t_counted_ptr<t_combat_creature> arg_0)
 {
     // Body unavailable.
@@ -653,38 +653,38 @@ void t_sacrifice::resurrect(t_counted_ptr<t_combat_creature> arg_0)
 
 } // anonymous namespace
 
-// confidence:D; dyninit-tinit; owner-conf-B;review-status=unreviewed;classification=D:not-a-best-guess; map:63444; name:B (dyninit; see ledger)
-VA_CHT_1_COMPGEN(0x007812b0, 0x20, STATIC_INIT_DISPATCH, resurrection_spell)
+// confidence:B; dyninit-tinit; owner-conf-B; map:63444; name:B (dyninit; see ledger)
+VA_CHS_1_1_COMPGEN(0x0078bab0, 0x20, STATIC_INIT_DISPATCH, resurrection_spell)
 
-// confidence:D; align-band; retn,stable,vslot;review-status=unreviewed;classification=D:not-a-best-guess; map:33312
-VA_CHT_1_COMPGEN(0x0077b8a0, 0x1e, SCALAR_DELETING_DTOR, t_resurrection_spell)
+// name:A; map symbol; map:33312
+VA_CHS_1_1_COMPGEN(UNACCOUNTED, UNKNOWN_SIZE, SCALAR_DELETING_DTOR, t_resurrection_spell)
 
-// name:A; map symbol; map:33313
-VA_CHT_1_COMPGEN(UNACCOUNTED, UNKNOWN_SIZE, VECTOR_DELETING_DTOR, t_resurrection_spell)
+// confidence:B; anchor; virtual; map:33313
+VA_CHS_1_1_COMPGEN(0x00785e30, 0x1e, VECTOR_DELETING_DTOR, t_resurrection_spell)
 
-// confidence:D; align-band; retn,stable,vslot;review-status=unreviewed;classification=D:not-a-best-guess; map:33314
-VA_CHT_1_COMPGEN(0x0077ccc0, 0x1e, VECTOR_DELETING_DTOR, t_rebirth_spell)
+// name:A; map symbol; map:33314
+VA_CHS_1_1_COMPGEN(UNACCOUNTED, UNKNOWN_SIZE, VECTOR_DELETING_DTOR, t_rebirth_spell)
 
-// name:A; map symbol; map:33315
-VA_CHT_1_COMPGEN(UNACCOUNTED, UNKNOWN_SIZE, SCALAR_DELETING_DTOR, t_rebirth_spell)
+// confidence:B; anchor; virtual; map:33315
+VA_CHS_1_1_COMPGEN(0x007872a0, 0x1e, SCALAR_DELETING_DTOR, t_rebirth_spell)
 
-// name:A; map symbol; map:33316
-VA_CHT_1(UNACCOUNTED, UNKNOWN_SIZE)
+// confidence:A; read; inlined ~t_resurrection_spell body called by the deleting destructor of t_rebirth_spell; map:33316
+VA_CHS_1_1(0x007872c0, 0xd6)
 t_rebirth_spell::~t_rebirth_spell()
 {
     // Body unavailable.
 }
 
-// confidence:D; align-band; retn,stable,vslot;review-status=unreviewed;classification=D:not-a-best-guess; map:33317
-VA_CHT_1_COMPGEN(0x0077d200, 0x1e, SCALAR_DELETING_DTOR, t_animate_dead)
+// name:A; map symbol; map:33317
+VA_CHS_1_1_COMPGEN(UNACCOUNTED, UNKNOWN_SIZE, SCALAR_DELETING_DTOR, t_animate_dead)
 
-// name:A; map symbol; map:33318
-VA_CHT_1_COMPGEN(UNACCOUNTED, UNKNOWN_SIZE, VECTOR_DELETING_DTOR, t_animate_dead)
+// confidence:B; anchor; virtual; map:33318
+VA_CHS_1_1_COMPGEN(0x007877a0, 0x1e, VECTOR_DELETING_DTOR, t_animate_dead)
 
 namespace {
 
-// name:A; map symbol; map:33319
-VA_CHT_1(UNACCOUNTED, UNKNOWN_SIZE)
+// confidence:A; read; inlined ~t_resurrection_spell body called by the deleting destructor of t_animate_dead; map:33319
+VA_CHS_1_1(0x007877c0, 0xd6)
 t_animate_dead::~t_animate_dead()
 {
     // Body unavailable.
@@ -693,29 +693,29 @@ t_animate_dead::~t_animate_dead()
 } // anonymous namespace
 
 // name:A; map symbol; map:33320
-VA_CHT_1(UNACCOUNTED, UNKNOWN_SIZE)
+VA_CHS_1_1(UNACCOUNTED, UNKNOWN_SIZE)
 void t_combat_creature::remove_bodies(int arg_0)
 {
     // Body unavailable.
 }
 
 // name:A; map symbol; map:33321
-VA_CHT_1(UNACCOUNTED, UNKNOWN_SIZE)
+VA_CHS_1_1(UNACCOUNTED, UNKNOWN_SIZE)
 void t_combat_creature::set_normal_alpha(int arg_0)
 {
     // Body unavailable.
 }
 
-// confidence:D; align-band; retn,stable,vslot;review-status=unreviewed;classification=D:not-a-best-guess; map:33322
-VA_CHT_1_COMPGEN(0x0077f7e0, 0x1e, SCALAR_DELETING_DTOR, t_sacrifice)
+// name:A; map symbol; map:33322
+VA_CHS_1_1_COMPGEN(UNACCOUNTED, UNKNOWN_SIZE, SCALAR_DELETING_DTOR, t_sacrifice)
 
-// name:A; map symbol; map:33323
-VA_CHT_1_COMPGEN(UNACCOUNTED, UNKNOWN_SIZE, VECTOR_DELETING_DTOR, t_sacrifice)
+// confidence:B; anchor; virtual; map:33323
+VA_CHS_1_1_COMPGEN(0x00789d10, 0x1e, VECTOR_DELETING_DTOR, t_sacrifice)
 
 namespace {
 
-// name:A; map symbol; map:33324
-VA_CHT_1(UNACCOUNTED, UNKNOWN_SIZE)
+// confidence:A; read; releases the two cursors at +0x48/+0x50 and +0x40, then the inlined ~t_resurrection_spell; called by the t_sacrifice deleting destructor; map:33324
+VA_CHS_1_1(0x00789d30, 0x154)
 t_sacrifice::~t_sacrifice()
 {
     // Body unavailable.
@@ -724,21 +724,21 @@ t_sacrifice::~t_sacrifice()
 } // anonymous namespace
 
 // name:A; map symbol; map:33325
-VA_CHT_1(UNACCOUNTED, UNKNOWN_SIZE)
+VA_CHS_1_1(UNACCOUNTED, UNKNOWN_SIZE)
 t_counted_ptr<t_scroll_menu>::t_counted_ptr<t_scroll_menu>()
 {
     // Body unavailable.
 }
 
 // name:A; map symbol; map:33326
-VA_CHT_1(UNACCOUNTED, UNKNOWN_SIZE)
+VA_CHS_1_1(UNACCOUNTED, UNKNOWN_SIZE)
 t_counted_ptr<t_scroll_menu>& t_counted_ptr<t_scroll_menu>::operator=(t_scroll_menu* arg_0)
 {
     // Body unavailable.
 }
 
 // name:A; map symbol; map:33327
-VA_CHT_1(UNACCOUNTED, UNKNOWN_SIZE)
+VA_CHS_1_1(UNACCOUNTED, UNKNOWN_SIZE)
 t_combat_spell_registration<t_resurrection_spell>::t_combat_spell_registration<t_resurrection_spell>(
     t_spell arg_0
 )
@@ -746,8 +746,8 @@ t_combat_spell_registration<t_resurrection_spell>::t_combat_spell_registration<t
     // Body unavailable.
 }
 
-// confidence:D; align-band; retn,stable;review-status=unreviewed;classification=D:not-a-best-guess; map:33329
-VA_CHT_1(0x00780730, 0x57)
+// confidence:A; read; allocates a handler, stores the t_bound_handler_1<t_resurrection_spell, creature> vftables, object and method, returns it through ECX; map:33329
+VA_CHS_1_1(0x0078acb0, 0x57)
 t_handler_1<t_counted_ptr<t_combat_creature>> bound_handler(
     t_resurrection_spell& arg_0,
     void (t_resurrection_spell::*)(t_counted_ptr<t_combat_creature>)
@@ -757,35 +757,35 @@ t_handler_1<t_counted_ptr<t_combat_creature>> bound_handler(
 }
 
 // name:A; map symbol; map:33330
-VA_CHT_1(UNACCOUNTED, UNKNOWN_SIZE)
+VA_CHS_1_1(UNACCOUNTED, UNKNOWN_SIZE)
 t_combat_spell_registration<t_rebirth_spell>::t_combat_spell_registration<t_rebirth_spell>(t_spell arg_0)
 {
     // Body unavailable.
 }
 
 // name:A; map symbol; map:33331
-VA_CHT_1(UNACCOUNTED, UNKNOWN_SIZE)
+VA_CHS_1_1(UNACCOUNTED, UNKNOWN_SIZE)
 t_combat_spell_registration<t_animate_dead>::t_combat_spell_registration<t_animate_dead>(t_spell arg_0)
 {
     // Body unavailable.
 }
 
 // name:A; map symbol; map:33332
-VA_CHT_1(UNACCOUNTED, UNKNOWN_SIZE)
+VA_CHS_1_1(UNACCOUNTED, UNKNOWN_SIZE)
 t_combat_spell_registration<t_raise_undead>::t_combat_spell_registration<t_raise_undead>(t_spell arg_0)
 {
     // Body unavailable.
 }
 
 // name:A; map symbol; map:33333
-VA_CHT_1(UNACCOUNTED, UNKNOWN_SIZE)
+VA_CHS_1_1(UNACCOUNTED, UNKNOWN_SIZE)
 t_combat_spell_registration<t_acid>::t_combat_spell_registration<t_acid>(t_spell arg_0)
 {
     // Body unavailable.
 }
 
-// confidence:D; align-band; retn,stable;review-status=unreviewed;classification=D:not-a-best-guess; map:33334
-VA_CHT_1(0x00780b90, 0x57)
+// confidence:A; read; allocates a handler with the t_bound_handler_3<t_acid, creature, point, bool> vftables and returns it through ECX; t_acid::cast_and_mirror uses it for potion_impact; map:33334
+VA_CHS_1_1(0x0078b110, 0x57)
 t_handler_3<t_counted_ptr<t_combat_creature>, t_map_point_2d, bool> bound_handler(
     t_acid& arg_0,
     void (t_acid::*)(t_counted_ptr<t_combat_creature>, t_map_point_2d, bool)
@@ -795,14 +795,14 @@ t_handler_3<t_counted_ptr<t_combat_creature>, t_map_point_2d, bool> bound_handle
 }
 
 // name:A; map symbol; map:33335
-VA_CHT_1(UNACCOUNTED, UNKNOWN_SIZE)
+VA_CHS_1_1(UNACCOUNTED, UNKNOWN_SIZE)
 t_combat_spell_registration<t_sacrifice>::t_combat_spell_registration<t_sacrifice>(t_spell arg_0)
 {
     // Body unavailable.
 }
 
-// confidence:D; align-band; retn;review-status=unreviewed;classification=D:not-a-best-guess; map:33336
-VA_CHT_1(0x00780c60, 0x57)
+// confidence:A; read; allocates a handler with the t_bound_handler_2<t_sacrifice, t_window *, message> vftables and returns it through ECX: the factory, not a t_handler_2 constructor; map:33336
+VA_CHS_1_1(0x0078b1e0, 0x57)
 t_handler_2<t_window*, t_combat_action_message> bound_handler(
     t_sacrifice& arg_0,
     void (t_sacrifice::*)(t_window*, t_combat_action_message)
@@ -811,8 +811,8 @@ t_handler_2<t_window*, t_combat_action_message> bound_handler(
     // Body unavailable.
 }
 
-// name:A; map symbol; map:33337
-VA_CHT_1(UNACCOUNTED, UNKNOWN_SIZE)
+// confidence:A; read; allocates 0x28 bytes, constructs t_add_2nd_handler_1<t_window *, message> (38b580) from the by-value handler and message, returns it through ECX; map:33337
+VA_CHS_1_1(0x0078b240, 0x151)
 t_handler_1<t_window*> add_2nd_argument(
     t_handler_2<t_window*, t_combat_action_message> arg_0,
     t_combat_action_message arg_1
@@ -822,14 +822,14 @@ t_handler_1<t_window*> add_2nd_argument(
 }
 
 // name:A; map symbol; map:33338
-VA_CHT_1(UNACCOUNTED, UNKNOWN_SIZE)
+VA_CHS_1_1(UNACCOUNTED, UNKNOWN_SIZE)
 t_handler_2<t_window*, t_combat_action_message>::~t_handler_2<t_window*, t_combat_action_message>()
 {
     // Body unavailable.
 }
 
 // name:A; map symbol; map:33339
-VA_CHT_1(UNACCOUNTED, UNKNOWN_SIZE)
+VA_CHS_1_1(UNACCOUNTED, UNKNOWN_SIZE)
 t_counted_ptr<t_handler_base_2<t_window*, t_combat_action_message>>::~t_counted_ptr<t_handler_base_2<t_window*, t_combat_action_message>>(
 
 )
@@ -838,56 +838,56 @@ t_counted_ptr<t_handler_base_2<t_window*, t_combat_action_message>>::~t_counted_
 }
 
 // name:A; map symbol; map:33340
-VA_CHT_1(UNACCOUNTED, UNKNOWN_SIZE)
+VA_CHS_1_1(UNACCOUNTED, UNKNOWN_SIZE)
 t_spell_factory<t_resurrection_spell>::t_spell_factory<t_resurrection_spell>()
 {
     // Body unavailable.
 }
 
-// confidence:A; align-band; retn,stable,vslot;vftable-certificate=380600:33341;class=t_spell_factory<class t_resurrection_spell>;proof=unique-hierarchy-method-and-slot-cleanup;cleanup=8;checked-rtti-and-raw-slots;vft=4e9374,col=514050,offset=0,slot=0,entry=380600; map:33341
-VA_CHT_1(0x00780600, 0x80)
+// confidence:A; read; allocates 0x40 bytes, calls the t_combat_spell ctor with both arguments and stores vftable t_resurrection_spell; slot 0 of t_spell_factory<t_resurrection_spell>; map:33341
+VA_CHS_1_1(0x0078ab80, 0x80)
 t_combat_spell* t_spell_factory<t_resurrection_spell>::create(t_battlefield& arg_0, t_spell arg_1) const
 {
     // Body unavailable.
 }
 
 // name:A; map symbol; map:33342
-VA_CHT_1(UNACCOUNTED, UNKNOWN_SIZE)
+VA_CHS_1_1(UNACCOUNTED, UNKNOWN_SIZE)
 t_spell_factory<t_rebirth_spell>::t_spell_factory<t_rebirth_spell>()
 {
     // Body unavailable.
 }
 
-// confidence:A; align-band; retn,stable,vslot;vftable-certificate=380790:33343;class=t_spell_factory<class t_rebirth_spell>;proof=unique-hierarchy-method-and-slot-cleanup;cleanup=8;checked-rtti-and-raw-slots;vft=4e93d4,col=5140e8,offset=0,slot=0,entry=380790; map:33343
-VA_CHT_1(0x00780790, 0x80)
+// confidence:B; anchor; virtual; map:33343
+VA_CHS_1_1(0x0078ad10, 0x80)
 t_combat_spell* t_spell_factory<t_rebirth_spell>::create(t_battlefield& arg_0, t_spell arg_1) const
 {
     // Body unavailable.
 }
 
 // name:A; map symbol; map:33344
-VA_CHT_1(UNACCOUNTED, UNKNOWN_SIZE)
+VA_CHS_1_1(UNACCOUNTED, UNKNOWN_SIZE)
 t_spell_factory<t_animate_dead>::t_spell_factory<t_animate_dead>()
 {
     // Body unavailable.
 }
 
-// confidence:A; align-band; retn,stable,vslot;vftable-certificate=380810:33345;class=t_spell_factory<class ?%C:\work\game\resurrection_spell.cpp84171935::t_animate_dead>;proof=unique-hierarchy-method-and-slot-cleanup;cleanup=8;checked-rtti-and-raw-slots;vft=4e9434,col=514184,offset=0,slot=0,entry=380810; map:33345
-VA_CHT_1(0x00780810, 0x80)
+// confidence:B; anchor; virtual; map:33345
+VA_CHS_1_1(0x0078ad90, 0x80)
 t_combat_spell* t_spell_factory<t_animate_dead>::create(t_battlefield& arg_0, t_spell arg_1) const
 {
     // Body unavailable.
 }
 
 // name:A; map symbol; map:33346
-VA_CHT_1(UNACCOUNTED, UNKNOWN_SIZE)
+VA_CHS_1_1(UNACCOUNTED, UNKNOWN_SIZE)
 t_spell_factory<t_raise_undead>::t_spell_factory<t_raise_undead>()
 {
     // Body unavailable.
 }
 
-// confidence:A; align-band; retn,stable,vslot;vftable-certificate=380890:33347;class=t_spell_factory<class ?%C:\work\game\resurrection_spell.cpp84171935::t_raise_undead>;proof=unique-hierarchy-method-and-slot-cleanup;cleanup=8;checked-rtti-and-raw-slots;vft=4e949c,col=514220,offset=0,slot=0,entry=380890; map:33347
-VA_CHT_1(0x00780890, 0x80)
+// confidence:B; anchor; virtual; map:33347
+VA_CHS_1_1(0x0078ae10, 0x80)
 t_combat_spell* t_spell_factory<t_raise_undead>::create(t_battlefield& arg_0, t_spell arg_1) const
 {
     // Body unavailable.
@@ -896,7 +896,7 @@ t_combat_spell* t_spell_factory<t_raise_undead>::create(t_battlefield& arg_0, t_
 namespace {
 
 // name:A; map symbol; map:33348
-VA_CHT_1(UNACCOUNTED, UNKNOWN_SIZE)
+VA_CHS_1_1(UNACCOUNTED, UNKNOWN_SIZE)
 t_raise_undead::t_raise_undead(t_battlefield& arg_0, t_spell arg_1)
 {
     // Body unavailable.
@@ -904,16 +904,16 @@ t_raise_undead::t_raise_undead(t_battlefield& arg_0, t_spell arg_1)
 
 } // anonymous namespace
 
-// confidence:D; align-band; retn,stable,vslot;review-status=unreviewed;classification=D:not-a-best-guess; map:33349
-VA_CHT_1_COMPGEN(0x00780910, 0x1e, SCALAR_DELETING_DTOR, t_raise_undead)
+// name:A; map symbol; map:33349
+VA_CHS_1_1_COMPGEN(UNACCOUNTED, UNKNOWN_SIZE, SCALAR_DELETING_DTOR, t_raise_undead)
 
-// name:A; map symbol; map:33350
-VA_CHT_1_COMPGEN(UNACCOUNTED, UNKNOWN_SIZE, VECTOR_DELETING_DTOR, t_raise_undead)
+// confidence:B; anchor; virtual; map:33350
+VA_CHS_1_1_COMPGEN(0x0078ae90, 0x1e, VECTOR_DELETING_DTOR, t_raise_undead)
 
 namespace {
 
-// name:A; map symbol; map:33351
-VA_CHT_1(UNACCOUNTED, UNKNOWN_SIZE)
+// confidence:A; read; inlined ~t_resurrection_spell body called by the deleting destructor of t_raise_undead; map:33351
+VA_CHS_1_1(0x0078aeb0, 0xd6)
 t_raise_undead::~t_raise_undead()
 {
     // Body unavailable.
@@ -922,14 +922,14 @@ t_raise_undead::~t_raise_undead()
 } // anonymous namespace
 
 // name:A; map symbol; map:33352
-VA_CHT_1(UNACCOUNTED, UNKNOWN_SIZE)
+VA_CHS_1_1(UNACCOUNTED, UNKNOWN_SIZE)
 t_spell_factory<t_acid>::t_spell_factory<t_acid>()
 {
     // Body unavailable.
 }
 
-// confidence:A; align-band; retn,stable,vslot;vftable-certificate=380a10:33353;class=t_spell_factory<class ?%C:\work\game\resurrection_spell.cpp84171935::t_acid>;proof=unique-hierarchy-method-and-slot-cleanup;cleanup=8;checked-rtti-and-raw-slots;vft=4e94a4,col=514268,offset=0,slot=0,entry=380a10; map:33353
-VA_CHT_1(0x00780a10, 0x80)
+// confidence:B; anchor; virtual; map:33353
+VA_CHS_1_1(0x0078af90, 0x80)
 t_combat_spell* t_spell_factory<t_acid>::create(t_battlefield& arg_0, t_spell arg_1) const
 {
     // Body unavailable.
@@ -938,7 +938,7 @@ t_combat_spell* t_spell_factory<t_acid>::create(t_battlefield& arg_0, t_spell ar
 namespace {
 
 // name:A; map symbol; map:33354
-VA_CHT_1(UNACCOUNTED, UNKNOWN_SIZE)
+VA_CHS_1_1(UNACCOUNTED, UNKNOWN_SIZE)
 t_acid::t_acid(t_battlefield& arg_0, t_spell arg_1)
 {
     // Body unavailable.
@@ -946,16 +946,16 @@ t_acid::t_acid(t_battlefield& arg_0, t_spell arg_1)
 
 } // anonymous namespace
 
-// confidence:D; align-band; retn,stable,vslot;review-status=unreviewed;classification=D:not-a-best-guess; map:33355
-VA_CHT_1_COMPGEN(0x00780a90, 0x1e, SCALAR_DELETING_DTOR, t_acid)
+// name:A; map symbol; map:33355
+VA_CHS_1_1_COMPGEN(UNACCOUNTED, UNKNOWN_SIZE, SCALAR_DELETING_DTOR, t_acid)
 
-// name:A; map symbol; map:33356
-VA_CHT_1_COMPGEN(UNACCOUNTED, UNKNOWN_SIZE, VECTOR_DELETING_DTOR, t_acid)
+// confidence:B; anchor; virtual; map:33356
+VA_CHS_1_1_COMPGEN(0x0078b010, 0x1e, VECTOR_DELETING_DTOR, t_acid)
 
 namespace {
 
-// name:A; map symbol; map:33357
-VA_CHT_1(UNACCOUNTED, UNKNOWN_SIZE)
+// confidence:A; read; inlined ~t_resurrection_spell body called by the deleting destructor of t_acid; map:33357
+VA_CHS_1_1(0x0078b030, 0xd6)
 t_acid::~t_acid()
 {
     // Body unavailable.
@@ -964,21 +964,21 @@ t_acid::~t_acid()
 } // anonymous namespace
 
 // name:A; map symbol; map:33358
-VA_CHT_1(UNACCOUNTED, UNKNOWN_SIZE)
+VA_CHS_1_1(UNACCOUNTED, UNKNOWN_SIZE)
 t_spell_factory<t_sacrifice>::t_spell_factory<t_sacrifice>()
 {
     // Body unavailable.
 }
 
-// confidence:A; align-band; retn,stable,vslot;vftable-certificate=380bf0:33359;class=t_spell_factory<class ?%C:\work\game\resurrection_spell.cpp84171935::t_sacrifice>;proof=unique-hierarchy-method-and-slot-cleanup;cleanup=8;checked-rtti-and-raw-slots;vft=4e94ac,col=5142b0,offset=0,slot=0,entry=380bf0; map:33359
-VA_CHT_1(0x00780bf0, 0x65)
+// confidence:B; anchor; virtual; map:33359
+VA_CHS_1_1(0x0078b170, 0x65)
 t_combat_spell* t_spell_factory<t_sacrifice>::create(t_battlefield& arg_0, t_spell arg_1) const
 {
     // Body unavailable.
 }
 
 // name:A; map symbol; map:33360
-VA_CHT_1(UNACCOUNTED, UNKNOWN_SIZE)
+VA_CHS_1_1(UNACCOUNTED, UNKNOWN_SIZE)
 t_handler_2<t_window*, t_combat_action_message>::t_handler_2<t_window*, t_combat_action_message>(
     t_handler_base_2<t_window*, t_combat_action_message>* arg_0
 )
@@ -987,7 +987,7 @@ t_handler_2<t_window*, t_combat_action_message>::t_handler_2<t_window*, t_combat
 }
 
 // name:A; map symbol; map:33361
-VA_CHT_1(UNACCOUNTED, UNKNOWN_SIZE)
+VA_CHS_1_1(UNACCOUNTED, UNKNOWN_SIZE)
 t_handler_base_2<t_window*, t_combat_action_message>* t_handler_2<t_window*, t_combat_action_message>::operator t_handler_base_2<t_window*, t_combat_action_message>*(
 
 ) const
@@ -996,7 +996,7 @@ t_handler_base_2<t_window*, t_combat_action_message>* t_handler_2<t_window*, t_c
 }
 
 // name:A; map symbol; map:33362
-VA_CHT_1(UNACCOUNTED, UNKNOWN_SIZE)
+VA_CHS_1_1(UNACCOUNTED, UNKNOWN_SIZE)
 t_bound_handler_1<t_resurrection_spell, t_counted_ptr<t_combat_creature>>::t_bound_handler_1<t_resurrection_spell, t_counted_ptr<t_combat_creature>>(
     t_resurrection_spell& arg_0,
     void (t_resurrection_spell::*)(t_counted_ptr<t_combat_creature>)
@@ -1005,8 +1005,8 @@ t_bound_handler_1<t_resurrection_spell, t_counted_ptr<t_combat_creature>>::t_bou
     // Body unavailable.
 }
 
-// confidence:D; align-band; stable,vslot;review-status=unreviewed;classification=D:not-a-best-guess; map:33363
-VA_CHT_1(0x00780e40, 0x6a)
+// confidence:A; read; slot 1 of the t_bound_handler_1<t_resurrection_spell, creature> vftable: copies the counted pointer and calls the stored method; map:33363
+VA_CHS_1_1(0x0078b3a0, 0x6a)
 void t_bound_handler_1<t_resurrection_spell, t_counted_ptr<t_combat_creature>>::operator()(
     t_counted_ptr<t_combat_creature> arg_0
 )
@@ -1015,7 +1015,7 @@ void t_bound_handler_1<t_resurrection_spell, t_counted_ptr<t_combat_creature>>::
 }
 
 // name:A; map symbol; map:33364
-VA_CHT_1(UNACCOUNTED, UNKNOWN_SIZE)
+VA_CHS_1_1(UNACCOUNTED, UNKNOWN_SIZE)
 t_bound_handler_3<t_acid, t_counted_ptr<t_combat_creature>, t_map_point_2d, bool>::t_bound_handler_3<t_acid, t_counted_ptr<t_combat_creature>, t_map_point_2d, bool>(
     t_acid& arg_0,
     void (t_acid::*)(t_counted_ptr<t_combat_creature>, t_map_point_2d, bool)
@@ -1024,8 +1024,8 @@ t_bound_handler_3<t_acid, t_counted_ptr<t_combat_creature>, t_map_point_2d, bool
     // Body unavailable.
 }
 
-// confidence:D; align-band; stable,vslot;review-status=unreviewed;classification=D:not-a-best-guess; map:33365
-VA_CHT_1(0x00780eb0, 0x77)
+// confidence:A; read; slot 1 of the t_bound_handler_3<t_acid, creature, point, bool> vftable: calls the stored method with all three arguments; map:33365
+VA_CHS_1_1(0x0078b410, 0x7f)
 void t_bound_handler_3<t_acid, t_counted_ptr<t_combat_creature>, t_map_point_2d, bool>::operator()(
     t_counted_ptr<t_combat_creature> arg_0,
     t_map_point_2d arg_1,
@@ -1036,7 +1036,7 @@ void t_bound_handler_3<t_acid, t_counted_ptr<t_combat_creature>, t_map_point_2d,
 }
 
 // name:A; map symbol; map:33366
-VA_CHT_1(UNACCOUNTED, UNKNOWN_SIZE)
+VA_CHS_1_1(UNACCOUNTED, UNKNOWN_SIZE)
 t_bound_handler_2<t_sacrifice, t_window*, t_combat_action_message>::t_bound_handler_2<t_sacrifice, t_window*, t_combat_action_message>(
     t_sacrifice& arg_0,
     void (t_sacrifice::*)(t_window*, t_combat_action_message)
@@ -1045,8 +1045,8 @@ t_bound_handler_2<t_sacrifice, t_window*, t_combat_action_message>::t_bound_hand
     // Body unavailable.
 }
 
-// confidence:D; align-band; stable,vslot;review-status=unreviewed;classification=D:not-a-best-guess; map:33367
-VA_CHT_1(0x00780f30, 0xcd)
+// confidence:A; read; slot 1 of the t_bound_handler_2<t_sacrifice, t_window *, message> vftable: copies the message and calls the stored method; map:33367
+VA_CHS_1_1(0x0078b490, 0xe9)
 void t_bound_handler_2<t_sacrifice, t_window*, t_combat_action_message>::operator()(
     t_window* arg_0,
     t_combat_action_message arg_1
@@ -1055,8 +1055,8 @@ void t_bound_handler_2<t_sacrifice, t_window*, t_combat_action_message>::operato
     // Body unavailable.
 }
 
-// confidence:D; align-band; stable,vptr;review-status=unreviewed;classification=D:not-a-best-guess; map:33368
-VA_CHT_1(0x00780cc0, 0x173)
+// confidence:A; read; stores the t_add_2nd_handler_1<t_window *, message> vftables, the message at +0xc and the counted inner handler at +0x24; map:33368
+VA_CHS_1_1(0x0078b580, 0x10f)
 t_add_2nd_handler_1<t_window*, t_combat_action_message>::t_add_2nd_handler_1<t_window*, t_combat_action_message>(
     t_handler_base_2<t_window*, t_combat_action_message>* arg_0,
     t_combat_action_message arg_1
@@ -1065,46 +1065,46 @@ t_add_2nd_handler_1<t_window*, t_combat_action_message>::t_add_2nd_handler_1<t_w
     // Body unavailable.
 }
 
-// confidence:A; align-band; retn,stable,vslot;vftable-certificate=381000:33369;class=t_add_2nd_handler_1<class t_window *, class t_combat_action_message>;proof=unique-hierarchy-method-and-slot-cleanup;cleanup=4;checked-rtti-and-raw-slots;vft=4e9660,col=5145ec,offset=8,slot=1,entry=381000; map:33369
-VA_CHT_1(0x00781000, 0x121)
+// confidence:A; read; slot 1 of the t_add_2nd_handler_1<t_window *, message> vftable: copies the stored message and calls t_handler_2::operator() with the window; map:33369
+VA_CHS_1_1(0x0078b690, 0x181)
 void t_add_2nd_handler_1<t_window*, t_combat_action_message>::operator()(t_window* arg_0)
 {
     // Body unavailable.
 }
 
 // name:A; map symbol; map:33370
-VA_CHT_1_COMPGEN(UNACCOUNTED, UNKNOWN_SIZE, VECTOR_DELETING_DTOR, "t_bound_handler_1<t_resurrection_spell, t_counted_ptr<t_combat_creature>>")
+VA_CHS_1_1_COMPGEN(UNACCOUNTED, UNKNOWN_SIZE, VECTOR_DELETING_DTOR, "t_bound_handler_1<t_resurrection_spell, t_counted_ptr<t_combat_creature>>")
 
 // name:A; map symbol; map:33371
-VA_CHT_1_COMPGEN(UNACCOUNTED, UNKNOWN_SIZE, SCALAR_DELETING_DTOR, "t_bound_handler_1<t_resurrection_spell, t_counted_ptr<t_combat_creature>>")
+VA_CHS_1_1_COMPGEN(UNACCOUNTED, UNKNOWN_SIZE, SCALAR_DELETING_DTOR, "t_bound_handler_1<t_resurrection_spell, t_counted_ptr<t_combat_creature>>")
 
 // name:A; map symbol; map:33372
-VA_CHT_1_COMPGEN(UNACCOUNTED, UNKNOWN_SIZE, SCALAR_DELETING_DTOR, "t_bound_handler_3<t_acid, t_counted_ptr<t_combat_creature>, t_map_point_2d, bool>")
+VA_CHS_1_1_COMPGEN(UNACCOUNTED, UNKNOWN_SIZE, SCALAR_DELETING_DTOR, "t_bound_handler_3<t_acid, t_counted_ptr<t_combat_creature>, t_map_point_2d, bool>")
 
 // name:A; map symbol; map:33373
-VA_CHT_1_COMPGEN(UNACCOUNTED, UNKNOWN_SIZE, VECTOR_DELETING_DTOR, "t_bound_handler_3<t_acid, t_counted_ptr<t_combat_creature>, t_map_point_2d, bool>")
+VA_CHS_1_1_COMPGEN(UNACCOUNTED, UNKNOWN_SIZE, VECTOR_DELETING_DTOR, "t_bound_handler_3<t_acid, t_counted_ptr<t_combat_creature>, t_map_point_2d, bool>")
 
-// confidence:D; align-band; retn,stable,vslot;review-status=unreviewed;classification=D:not-a-best-guess; map:33374
-VA_CHT_1_COMPGEN(0x00781170, 0x1e, VECTOR_DELETING_DTOR, "t_bound_handler_2<t_sacrifice, t_window*, t_combat_action_message>")
+// name:A; map symbol; map:33374
+VA_CHS_1_1_COMPGEN(UNACCOUNTED, UNKNOWN_SIZE, VECTOR_DELETING_DTOR, "t_bound_handler_2<t_sacrifice, t_window*, t_combat_action_message>")
 
-// name:A; map symbol; map:33375
-VA_CHT_1_COMPGEN(UNACCOUNTED, UNKNOWN_SIZE, SCALAR_DELETING_DTOR, "t_bound_handler_2<t_sacrifice, t_window*, t_combat_action_message>")
+// confidence:A; read; slot 0 of the t_bound_handler_2<t_sacrifice, t_window *, message> vftables: calls 38b8b0, frees on bit 0; shares its body with map 33374; map:33375
+VA_CHS_1_1_COMPGEN(0x0078b820, 0x1e, SCALAR_DELETING_DTOR, "t_bound_handler_2<t_sacrifice, t_window*, t_combat_action_message>")
 
-// confidence:D; align-band; retn,stable;review-status=unreviewed;classification=D:not-a-best-guess; map:33376
-VA_CHT_1(0x00781200, 0xb0)
+// name:A; map symbol; map:33376
+VA_CHS_1_1(UNACCOUNTED, UNKNOWN_SIZE)
 t_handler_base_2<t_window*, t_combat_action_message>::t_handler_base_2<t_window*, t_combat_action_message>()
 {
     // Body unavailable.
 }
 
-// confidence:D; align-band; retn,stable,vslot;review-status=unreviewed;classification=D:not-a-best-guess; map:33377
-VA_CHT_1_COMPGEN(0x007811b0, 0x1e, SCALAR_DELETING_DTOR, "t_add_2nd_handler_1<t_window*, t_combat_action_message>")
+// name:A; map symbol; map:33377
+VA_CHS_1_1_COMPGEN(UNACCOUNTED, UNKNOWN_SIZE, SCALAR_DELETING_DTOR, "t_add_2nd_handler_1<t_window*, t_combat_action_message>")
 
-// name:A; map symbol; map:33378
-VA_CHT_1_COMPGEN(UNACCOUNTED, UNKNOWN_SIZE, VECTOR_DELETING_DTOR, "t_add_2nd_handler_1<t_window*, t_combat_action_message>")
+// confidence:A; read; slot 0 of the t_add_2nd_handler_1<t_window *, message> vftables: calls 38b8e0, frees on bit 0; shares its body with map 33377; map:33378
+VA_CHS_1_1_COMPGEN(0x0078b860, 0x1e, VECTOR_DELETING_DTOR, "t_add_2nd_handler_1<t_window*, t_combat_action_message>")
 
-// name:A; map symbol; map:33379
-VA_CHT_1(UNACCOUNTED, UNKNOWN_SIZE)
+// confidence:A; read; restores t_abstract_function_1<void, creature> at +8 and t_counted_object at 0; stands among the bound handler destructors here and is what the t_handler_base_1<creature> deleting destructor 1415a0 calls; shares its body with map 15580; map:33379
+VA_CHS_1_1(0x0078b880, 0x21)
 t_bound_handler_1<t_resurrection_spell, t_counted_ptr<t_combat_creature>>::~t_bound_handler_1<t_resurrection_spell, t_counted_ptr<t_combat_creature>>(
 
 )
@@ -1113,7 +1113,7 @@ t_bound_handler_1<t_resurrection_spell, t_counted_ptr<t_combat_creature>>::~t_bo
 }
 
 // name:A; map symbol; map:33380
-VA_CHT_1(UNACCOUNTED, UNKNOWN_SIZE)
+VA_CHS_1_1(UNACCOUNTED, UNKNOWN_SIZE)
 t_bound_handler_3<t_acid, t_counted_ptr<t_combat_creature>, t_map_point_2d, bool>::~t_bound_handler_3<t_acid, t_counted_ptr<t_combat_creature>, t_map_point_2d, bool>(
 
 )
@@ -1121,8 +1121,8 @@ t_bound_handler_3<t_acid, t_counted_ptr<t_combat_creature>, t_map_point_2d, bool
     // Body unavailable.
 }
 
-// name:A; map symbol; map:33381
-VA_CHT_1(UNACCOUNTED, UNKNOWN_SIZE)
+// confidence:A; read; restores t_abstract_function_2<void, t_window *, message> at +8 and t_counted_object at 0; called by the deleting destructor in the t_bound_handler_2<t_sacrifice> vftable; map:33381
+VA_CHS_1_1(0x0078b8b0, 0x21)
 t_bound_handler_2<t_sacrifice, t_window*, t_combat_action_message>::~t_bound_handler_2<t_sacrifice, t_window*, t_combat_action_message>(
 
 )
@@ -1130,15 +1130,15 @@ t_bound_handler_2<t_sacrifice, t_window*, t_combat_action_message>::~t_bound_han
     // Body unavailable.
 }
 
-// confidence:D; align-band; retn;review-status=unreviewed;classification=D:not-a-best-guess; map:33382
-VA_CHT_1(0x0077cce0, 0xd5)
+// name:A; map symbol; map:33382
+VA_CHS_1_1(UNACCOUNTED, UNKNOWN_SIZE)
 t_handler_base_2<t_window*, t_combat_action_message>::~t_handler_base_2<t_window*, t_combat_action_message>()
 {
     // Body unavailable.
 }
 
-// confidence:D; align-band; retn,stable,vptr;review-status=unreviewed;classification=D:not-a-best-guess; map:33383
-VA_CHT_1(0x007811d0, 0x21)
+// name:A; map symbol; map:33383
+VA_CHS_1_1(UNACCOUNTED, UNKNOWN_SIZE)
 t_abstract_function_2<void, t_window*, t_combat_action_message>::~t_abstract_function_2<void, t_window*, t_combat_action_message>(
 
 )
@@ -1146,20 +1146,20 @@ t_abstract_function_2<void, t_window*, t_combat_action_message>::~t_abstract_fun
     // Body unavailable.
 }
 
-// confidence:D; align-band; retn,stable,vslot;review-status=unreviewed;classification=D:not-a-best-guess; map:33384
-VA_CHT_1_COMPGEN(0x00781190, 0x20, SCALAR_DELETING_DTOR, "t_abstract_function_2<void, t_window*, t_combat_action_message>")
+// name:A; map symbol; map:33384
+VA_CHS_1_1_COMPGEN(UNACCOUNTED, UNKNOWN_SIZE, SCALAR_DELETING_DTOR, "t_abstract_function_2<void, t_window*, t_combat_action_message>")
 
-// name:A; map symbol; map:33385
-VA_CHT_1_COMPGEN(UNACCOUNTED, UNKNOWN_SIZE, VECTOR_DELETING_DTOR, "t_abstract_function_2<void, t_window*, t_combat_action_message>")
+// confidence:A; read; stores the t_abstract_function_2<void, t_window *, message> vftable, frees on bit 0; slot 0 of that vftable; shares its body with map 33384; map:33385
+VA_CHS_1_1_COMPGEN(0x0078b840, 0x20, VECTOR_DELETING_DTOR, "t_abstract_function_2<void, t_window*, t_combat_action_message>")
 
 // name:A; map symbol; map:33386
-VA_CHT_1_COMPGEN(UNACCOUNTED, UNKNOWN_SIZE, VECTOR_DELETING_DTOR, "t_handler_base_2<t_window*, t_combat_action_message>")
+VA_CHS_1_1_COMPGEN(UNACCOUNTED, UNKNOWN_SIZE, VECTOR_DELETING_DTOR, "t_handler_base_2<t_window*, t_combat_action_message>")
 
 // name:A; map symbol; map:33387
-VA_CHT_1_COMPGEN(UNACCOUNTED, UNKNOWN_SIZE, SCALAR_DELETING_DTOR, "t_handler_base_2<t_window*, t_combat_action_message>")
+VA_CHS_1_1_COMPGEN(UNACCOUNTED, UNKNOWN_SIZE, SCALAR_DELETING_DTOR, "t_handler_base_2<t_window*, t_combat_action_message>")
 
 // name:A; map symbol; map:33388
-VA_CHT_1(UNACCOUNTED, UNKNOWN_SIZE)
+VA_CHS_1_1(UNACCOUNTED, UNKNOWN_SIZE)
 t_abstract_function_2<void, t_window*, t_combat_action_message>::t_abstract_function_2<void, t_window*, t_combat_action_message>(
 
 )
@@ -1167,8 +1167,8 @@ t_abstract_function_2<void, t_window*, t_combat_action_message>::t_abstract_func
     // Body unavailable.
 }
 
-// name:A; map symbol; map:33389
-VA_CHT_1(UNACCOUNTED, UNKNOWN_SIZE)
+// confidence:A; read; releases the handler at +0x24, destroys the message at +0xc, restores the base vftables; called by its deleting destructor 38b860; map:33389
+VA_CHS_1_1(0x0078b8e0, 0xb1)
 t_add_2nd_handler_1<t_window*, t_combat_action_message>::~t_add_2nd_handler_1<t_window*, t_combat_action_message>(
 
 )
@@ -1176,8 +1176,8 @@ t_add_2nd_handler_1<t_window*, t_combat_action_message>::~t_add_2nd_handler_1<t_
     // Body unavailable.
 }
 
-// name:A; map symbol; map:33390
-VA_CHT_1(UNACCOUNTED, UNKNOWN_SIZE)
+// confidence:A; read; if the handler is set copies the by-value message and calls slot 1 of its function base at +8 with the window; map:33390
+VA_CHS_1_1(0x0078b9a0, 0x105)
 void t_handler_2<t_window*, t_combat_action_message>::operator()(
     t_window* arg_0,
     t_combat_action_message arg_1
@@ -1187,7 +1187,7 @@ void t_handler_2<t_window*, t_combat_action_message>::operator()(
 }
 
 // name:A; map symbol; map:33391
-VA_CHT_1(UNACCOUNTED, UNKNOWN_SIZE)
+VA_CHS_1_1(UNACCOUNTED, UNKNOWN_SIZE)
 t_counted_ptr<t_handler_base_2<t_window*, t_combat_action_message>>::t_counted_ptr<t_handler_base_2<t_window*, t_combat_action_message>>(
     t_handler_base_2<t_window*, t_combat_action_message>* arg_0
 )
@@ -1195,8 +1195,8 @@ t_counted_ptr<t_handler_base_2<t_window*, t_combat_action_message>>::t_counted_p
     // Body unavailable.
 }
 
-// confidence:D; align-band; retn,stable;review-status=unreviewed;classification=D:not-a-best-guess; map:33392
-VA_CHT_1(0x007805f0, 0x9)
+// name:A; map symbol; map:33392
+VA_CHS_1_1(UNACCOUNTED, UNKNOWN_SIZE)
 t_handler_base_2<t_window*, t_combat_action_message>* t_counted_ptr<t_handler_base_2<t_window*, t_combat_action_message>>::operator t_handler_base_2<t_window*, t_combat_action_message>*(
 
 ) const
@@ -1205,7 +1205,7 @@ t_handler_base_2<t_window*, t_combat_action_message>* t_counted_ptr<t_handler_ba
 }
 
 // name:A; map symbol; map:33393
-VA_CHT_1(UNACCOUNTED, UNKNOWN_SIZE)
+VA_CHS_1_1(UNACCOUNTED, UNKNOWN_SIZE)
 t_handler_base_2<t_window*, t_combat_action_message>& t_counted_ptr<t_handler_base_2<t_window*, t_combat_action_message>>::operator*(
 
 ) const
@@ -1214,379 +1214,379 @@ t_handler_base_2<t_window*, t_combat_action_message>& t_counted_ptr<t_handler_ba
 }
 
 // name:A; map symbol; map:33394
-VA_CHT_1_COMPGEN(UNACCOUNTED, UNKNOWN_SIZE, VECTOR_DELETING_DTOR, "t_bound_handler_1<t_resurrection_spell, t_counted_ptr<t_combat_creature>>")
+VA_CHS_1_1_COMPGEN(UNACCOUNTED, UNKNOWN_SIZE, VECTOR_DELETING_DTOR, "t_bound_handler_1<t_resurrection_spell, t_counted_ptr<t_combat_creature>>")
 
-// name:A; map symbol; map:33395
-VA_CHT_1_COMPGEN(UNACCOUNTED, UNKNOWN_SIZE, VECTOR_DELETING_DTOR, "t_add_2nd_handler_1<t_window*, t_combat_action_message>")
+// confidence:A; thunk; adjusts this by 0x8 and jumps to 38b860; map:33395
+VA_CHS_1_1_COMPGEN(0x0078bad0, 0x8, VECTOR_DELETING_DTOR, "t_add_2nd_handler_1<t_window*, t_combat_action_message>")
 
-// confidence:D; align-order; stable;review-status=unreviewed;classification=D:not-a-best-guess; map:33396
-VA_CHT_1_COMPGEN(0x007812e0, 0x8, VECTOR_DELETING_DTOR, "t_handler_base_2<t_window*, t_combat_action_message>")
+// name:A; map symbol; map:33396
+VA_CHS_1_1_COMPGEN(UNACCOUNTED, UNKNOWN_SIZE, VECTOR_DELETING_DTOR, "t_handler_base_2<t_window*, t_combat_action_message>")
 
-// confidence:D; align-order; stable;review-status=unreviewed;classification=D:not-a-best-guess; map:33397
-VA_CHT_1_COMPGEN(0x007812f0, 0x8, VECTOR_DELETING_DTOR, "t_bound_handler_2<t_sacrifice, t_window*, t_combat_action_message>")
+// name:A; map symbol; map:33397
+VA_CHS_1_1_COMPGEN(UNACCOUNTED, UNKNOWN_SIZE, VECTOR_DELETING_DTOR, "t_bound_handler_2<t_sacrifice, t_window*, t_combat_action_message>")
 
-// confidence:D; align-order; stable;review-status=unreviewed;classification=D:not-a-best-guess; map:33398
-VA_CHT_1_COMPGEN(0x00781300, 0x8, VECTOR_DELETING_DTOR, "t_bound_handler_3<t_acid, t_counted_ptr<t_combat_creature>, t_map_point_2d, bool>")
+// name:A; map symbol; map:33398
+VA_CHS_1_1_COMPGEN(UNACCOUNTED, UNKNOWN_SIZE, VECTOR_DELETING_DTOR, "t_bound_handler_3<t_acid, t_counted_ptr<t_combat_creature>, t_map_point_2d, bool>")
 
 // === .rdata (23 symbols) ===
 
 // confidence:A; rtti-name; map:45204
-DATA_CHT_1_COMPGEN(0x008e937c, "const t_resurrection_spell::`vftable'")
+DATA_CHS_1_1_COMPGEN(0x008f60dc, "const t_resurrection_spell::`vftable'")
 
 // confidence:A; rtti-name; map:45205
-DATA_CHT_1_COMPGEN(0x008e93dc, "const t_rebirth_spell::`vftable'")
+DATA_CHS_1_1_COMPGEN(0x008f613c, "const t_rebirth_spell::`vftable'")
 
 // confidence:A; rtti-name; map:45206
-DATA_CHT_1_COMPGEN(0x008e943c, "const t_animate_dead::`vftable'")
+DATA_CHS_1_1_COMPGEN(0x008f619c, "const t_animate_dead::`vftable'")
 
 // confidence:A; rtti-name; map:45207
-DATA_CHT_1_COMPGEN(0x008e94b4, "const t_sacrifice::`vftable'")
+DATA_CHS_1_1_COMPGEN(0x008f6214, "const t_sacrifice::`vftable'")
 
 // confidence:A; rtti-name; map:45208
-DATA_CHT_1_COMPGEN(0x008e9374, "const t_spell_factory<t_resurrection_spell>::`vftable'")
+DATA_CHS_1_1_COMPGEN(0x008f60d4, "const t_spell_factory<t_resurrection_spell>::`vftable'")
 
 // confidence:A; rtti-name; map:45209
-DATA_CHT_1_COMPGEN(0x008e93d4, "const t_spell_factory<t_rebirth_spell>::`vftable'")
+DATA_CHS_1_1_COMPGEN(0x008f6134, "const t_spell_factory<t_rebirth_spell>::`vftable'")
 
 // confidence:A; rtti-name; map:45210
-DATA_CHT_1_COMPGEN(0x008e9434, "const t_spell_factory<t_animate_dead>::`vftable'")
+DATA_CHS_1_1_COMPGEN(0x008f6194, "const t_spell_factory<t_animate_dead>::`vftable'")
 
 // confidence:A; rtti-name; map:45211
-DATA_CHT_1_COMPGEN(0x008e949c, "const t_spell_factory<t_raise_undead>::`vftable'")
+DATA_CHS_1_1_COMPGEN(0x008f61fc, "const t_spell_factory<t_raise_undead>::`vftable'")
 
 // confidence:A; rtti-name; map:45212
-DATA_CHT_1_COMPGEN(0x008e956c, "const t_raise_undead::`vftable'")
+DATA_CHS_1_1_COMPGEN(0x008f62c8, "const t_raise_undead::`vftable'")
 
 // confidence:A; rtti-name; map:45213
-DATA_CHT_1_COMPGEN(0x008e94a4, "const t_spell_factory<t_acid>::`vftable'")
+DATA_CHS_1_1_COMPGEN(0x008f6204, "const t_spell_factory<t_acid>::`vftable'")
 
 // confidence:A; rtti-name; map:45214
-DATA_CHT_1_COMPGEN(0x008e95cc, "const t_acid::`vftable'")
+DATA_CHS_1_1_COMPGEN(0x008f6328, "const t_acid::`vftable'")
 
 // confidence:A; rtti-name; map:45215
-DATA_CHT_1_COMPGEN(0x008e94ac, "const t_spell_factory<t_sacrifice>::`vftable'")
+DATA_CHS_1_1_COMPGEN(0x008f620c, "const t_spell_factory<t_sacrifice>::`vftable'")
 
 // confidence:A; rtti-name; map:45216
-DATA_CHT_1_COMPGEN(0x008e9558, "const t_bound_handler_1<t_resurrection_spell, t_counted_ptr<t_combat_creature>>::`vftable'{for `t_abstract_function_1<void, t_counted_ptr<t_combat_creature>>'}")
+DATA_CHS_1_1_COMPGEN(0x008f62b4, "const t_bound_handler_1<t_resurrection_spell, t_counted_ptr<t_combat_creature>>::`vftable'{for `t_abstract_function_1<void, t_counted_ptr<t_combat_creature>>'}")
 
 // confidence:B; rtti-order; map:45217
-DATA_CHT_1_COMPGEN(0x008e9564, "const t_bound_handler_1<t_resurrection_spell, t_counted_ptr<t_combat_creature>>::`vftable'{for `t_counted_object'}")
+DATA_CHS_1_1_COMPGEN(0x008f62c0, "const t_bound_handler_1<t_resurrection_spell, t_counted_ptr<t_combat_creature>>::`vftable'{for `t_counted_object'}")
 
 // confidence:A; rtti-name; map:45218
-DATA_CHT_1_COMPGEN(0x008e962c, "const t_bound_handler_3<t_acid, t_counted_ptr<t_combat_creature>, t_map_point_2d, bool>::`vftable'{for `t_abstract_function_3<void, t_counted_ptr<t_combat_creature>, t_map_point_2d, bool>'}")
+DATA_CHS_1_1_COMPGEN(0x008f6388, "const t_bound_handler_3<t_acid, t_counted_ptr<t_combat_creature>, t_map_point_2d, bool>::`vftable'{for `t_abstract_function_3<void, t_counted_ptr<t_combat_creature>, t_map_point_2d, bool>'}")
 
 // confidence:B; rtti-order; map:45219
-DATA_CHT_1_COMPGEN(0x008e9638, "const t_bound_handler_3<t_acid, t_counted_ptr<t_combat_creature>, t_map_point_2d, bool>::`vftable'{for `t_counted_object'}")
+DATA_CHS_1_1_COMPGEN(0x008f6394, "const t_bound_handler_3<t_acid, t_counted_ptr<t_combat_creature>, t_map_point_2d, bool>::`vftable'{for `t_counted_object'}")
 
 // confidence:A; rtti-name; map:45220
-DATA_CHT_1_COMPGEN(0x008e9640, "const t_bound_handler_2<t_sacrifice, t_window*, t_combat_action_message>::`vftable'{for `t_abstract_function_2<void, t_window*, t_combat_action_message>'}")
+DATA_CHS_1_1_COMPGEN(0x008f639c, "const t_bound_handler_2<t_sacrifice, t_window*, t_combat_action_message>::`vftable'{for `t_abstract_function_2<void, t_window*, t_combat_action_message>'}")
 
 // confidence:B; rtti-order; map:45221
-DATA_CHT_1_COMPGEN(0x008e964c, "const t_bound_handler_2<t_sacrifice, t_window*, t_combat_action_message>::`vftable'{for `t_counted_object'}")
+DATA_CHS_1_1_COMPGEN(0x008f63a8, "const t_bound_handler_2<t_sacrifice, t_window*, t_combat_action_message>::`vftable'{for `t_counted_object'}")
 
 // confidence:A; rtti-name; map:45222
-DATA_CHT_1_COMPGEN(0x008e9660, "const t_add_2nd_handler_1<t_window*, t_combat_action_message>::`vftable'{for `t_abstract_function_1<void, t_window*>'}")
+DATA_CHS_1_1_COMPGEN(0x008f63bc, "const t_add_2nd_handler_1<t_window*, t_combat_action_message>::`vftable'{for `t_abstract_function_1<void, t_window*>'}")
 
 // confidence:B; rtti-order; map:45223
-DATA_CHT_1_COMPGEN(0x008e966c, "const t_add_2nd_handler_1<t_window*, t_combat_action_message>::`vftable'{for `t_counted_object'}")
+DATA_CHS_1_1_COMPGEN(0x008f63c8, "const t_add_2nd_handler_1<t_window*, t_combat_action_message>::`vftable'{for `t_counted_object'}")
 
 // name:A; map symbol; map:45224
-DATA_CHT_1_COMPGEN(UNACCOUNTED, "const t_handler_base_2<t_window*, t_combat_action_message>::`vftable'{for `t_abstract_function_2<void, t_window*, t_combat_action_message>'}")
+DATA_CHS_1_1_COMPGEN(UNACCOUNTED, "const t_handler_base_2<t_window*, t_combat_action_message>::`vftable'{for `t_abstract_function_2<void, t_window*, t_combat_action_message>'}")
 
 // name:A; map symbol; map:45225
-DATA_CHT_1_COMPGEN(UNACCOUNTED, "const t_handler_base_2<t_window*, t_combat_action_message>::`vftable'{for `t_counted_object'}")
+DATA_CHS_1_1_COMPGEN(UNACCOUNTED, "const t_handler_base_2<t_window*, t_combat_action_message>::`vftable'{for `t_counted_object'}")
 
 // confidence:A; rtti-name; map:45226
-DATA_CHT_1_COMPGEN(0x008e9654, "const t_abstract_function_2<void, t_window*, t_combat_action_message>::`vftable'")
+DATA_CHS_1_1_COMPGEN(0x008f63b0, "const t_abstract_function_2<void, t_window*, t_combat_action_message>::`vftable'")
 
 // === .rdata$r (78 symbols) ===
 
-// confidence:A; rtti-base-descriptor; type-name=.?AVt_resurrection_spell@@;bcd=514064;pmd=0,-1,0;attributes=0;validated-hierarchy-link; map:54317
-DATA_CHT_1_COMPGEN(0x00914064, "t_resurrection_spell::`RTTI Base Class Descriptor at (0, -1, 0, 0)'")
+// confidence:A; rtti-base-descriptor; type-name=.?AVt_resurrection_spell@@;bcd=523c80;pmd=0,-1,0;attributes=0;validated-hierarchy-link; map:54317
+DATA_CHS_1_1_COMPGEN(0x00923c80, "t_resurrection_spell::`RTTI Base Class Descriptor at (0, -1, 0, 0)'")
 
-// confidence:A; rtti-base-array-pointer; type-name=.?AVt_resurrection_spell@@;vft=4e937c;col=5140a0;td=5b1f28;chd=514090;offset=0;cdOffset=0;validated-hierarchy; map:54318
-DATA_CHT_1_COMPGEN(0x0091407c, "t_resurrection_spell::`RTTI Base Class Array'")
+// confidence:A; rtti-base-array-pointer; type-name=.?AVt_resurrection_spell@@;vft=4f60dc;col=523cc0;td=5c90f8;chd=523cb0;offset=0;cdOffset=0;validated-hierarchy; map:54318
+DATA_CHS_1_1_COMPGEN(0x00923c98, "t_resurrection_spell::`RTTI Base Class Array'")
 
-// confidence:A; rtti-hierarchy-pointer; type-name=.?AVt_resurrection_spell@@;vft=4e937c;col=5140a0;td=5b1f28;chd=514090;offset=0;cdOffset=0;validated-hierarchy; map:54319
-DATA_CHT_1_COMPGEN(0x00914090, "t_resurrection_spell::`RTTI Class Hierarchy Descriptor'")
+// confidence:A; rtti-hierarchy-pointer; type-name=.?AVt_resurrection_spell@@;vft=4f60dc;col=523cc0;td=5c90f8;chd=523cb0;offset=0;cdOffset=0;validated-hierarchy; map:54319
+DATA_CHS_1_1_COMPGEN(0x00923cb0, "t_resurrection_spell::`RTTI Class Hierarchy Descriptor'")
 
-// confidence:A; rtti-col-pointer; type-name=.?AVt_resurrection_spell@@;vft=4e937c;col=5140a0;td=5b1f28;chd=514090;offset=0;cdOffset=0;validated-hierarchy; map:54320
-DATA_CHT_1_COMPGEN(0x009140a0, "const t_resurrection_spell::`RTTI Complete Object Locator'")
+// confidence:A; rtti-col-pointer; type-name=.?AVt_resurrection_spell@@;vft=4f60dc;col=523cc0;td=5c90f8;chd=523cb0;offset=0;cdOffset=0;validated-hierarchy; map:54320
+DATA_CHS_1_1_COMPGEN(0x00923cc0, "const t_resurrection_spell::`RTTI Complete Object Locator'")
 
-// confidence:A; rtti-base-descriptor; type-name=.?AVt_rebirth_spell@@;bcd=5140fc;pmd=0,-1,0;attributes=0;validated-hierarchy-link; map:54321
-DATA_CHT_1_COMPGEN(0x009140fc, "t_rebirth_spell::`RTTI Base Class Descriptor at (0, -1, 0, 0)'")
+// confidence:A; rtti-base-descriptor; type-name=.?AVt_rebirth_spell@@;bcd=523d28;pmd=0,-1,0;attributes=0;validated-hierarchy-link; map:54321
+DATA_CHS_1_1_COMPGEN(0x00923d28, "t_rebirth_spell::`RTTI Base Class Descriptor at (0, -1, 0, 0)'")
 
-// confidence:A; rtti-base-array-pointer; type-name=.?AVt_rebirth_spell@@;vft=4e93dc;col=51413c;td=5b1fa0;chd=51412c;offset=0;cdOffset=0;validated-hierarchy; map:54322
-DATA_CHT_1_COMPGEN(0x00914114, "t_rebirth_spell::`RTTI Base Class Array'")
+// confidence:A; rtti-base-array-pointer; type-name=.?AVt_rebirth_spell@@;vft=4f613c;col=523d68;td=5c9178;chd=523d58;offset=0;cdOffset=0;validated-hierarchy; map:54322
+DATA_CHS_1_1_COMPGEN(0x00923d40, "t_rebirth_spell::`RTTI Base Class Array'")
 
-// confidence:A; rtti-hierarchy-pointer; type-name=.?AVt_rebirth_spell@@;vft=4e93dc;col=51413c;td=5b1fa0;chd=51412c;offset=0;cdOffset=0;validated-hierarchy; map:54323
-DATA_CHT_1_COMPGEN(0x0091412c, "t_rebirth_spell::`RTTI Class Hierarchy Descriptor'")
+// confidence:A; rtti-hierarchy-pointer; type-name=.?AVt_rebirth_spell@@;vft=4f613c;col=523d68;td=5c9178;chd=523d58;offset=0;cdOffset=0;validated-hierarchy; map:54323
+DATA_CHS_1_1_COMPGEN(0x00923d58, "t_rebirth_spell::`RTTI Class Hierarchy Descriptor'")
 
-// confidence:A; rtti-col-pointer; type-name=.?AVt_rebirth_spell@@;vft=4e93dc;col=51413c;td=5b1fa0;chd=51412c;offset=0;cdOffset=0;validated-hierarchy; map:54324
-DATA_CHT_1_COMPGEN(0x0091413c, "const t_rebirth_spell::`RTTI Complete Object Locator'")
+// confidence:A; rtti-col-pointer; type-name=.?AVt_rebirth_spell@@;vft=4f613c;col=523d68;td=5c9178;chd=523d58;offset=0;cdOffset=0;validated-hierarchy; map:54324
+DATA_CHS_1_1_COMPGEN(0x00923d68, "const t_rebirth_spell::`RTTI Complete Object Locator'")
 
-// confidence:A; rtti-base-descriptor; type-name=.?AVt_animate_dead@?%C:\Work\game\resurrection_spell.cpp460229584@@;bcd=514198;pmd=0,-1,0;attributes=0;validated-hierarchy-link; map:54325
-DATA_CHT_1_COMPGEN(0x00914198, "t_animate_dead::`RTTI Base Class Descriptor at (0, -1, 0, 0)'")
+// confidence:A; rtti-base-descriptor; type-name=.?AVt_animate_dead@?%C:\work\game\resurrection_spell.cpp208718542@@;bcd=523dd0;pmd=0,-1,0;attributes=0;validated-hierarchy-link; map:54325
+DATA_CHS_1_1_COMPGEN(0x00923dd0, "t_animate_dead::`RTTI Base Class Descriptor at (0, -1, 0, 0)'")
 
-// confidence:A; rtti-base-array-pointer; type-name=.?AVt_animate_dead@?%C:\Work\game\resurrection_spell.cpp460229584@@;vft=4e943c;col=5141d8;td=5b2028;chd=5141c8;offset=0;cdOffset=0;validated-hierarchy; map:54326
-DATA_CHT_1_COMPGEN(0x009141b0, "t_animate_dead::`RTTI Base Class Array'")
+// confidence:A; rtti-base-array-pointer; type-name=.?AVt_animate_dead@?%C:\work\game\resurrection_spell.cpp208718542@@;vft=4f619c;col=523e10;td=5c9200;chd=523e00;offset=0;cdOffset=0;validated-hierarchy; map:54326
+DATA_CHS_1_1_COMPGEN(0x00923de8, "t_animate_dead::`RTTI Base Class Array'")
 
-// confidence:A; rtti-hierarchy-pointer; type-name=.?AVt_animate_dead@?%C:\Work\game\resurrection_spell.cpp460229584@@;vft=4e943c;col=5141d8;td=5b2028;chd=5141c8;offset=0;cdOffset=0;validated-hierarchy; map:54327
-DATA_CHT_1_COMPGEN(0x009141c8, "t_animate_dead::`RTTI Class Hierarchy Descriptor'")
+// confidence:A; rtti-hierarchy-pointer; type-name=.?AVt_animate_dead@?%C:\work\game\resurrection_spell.cpp208718542@@;vft=4f619c;col=523e10;td=5c9200;chd=523e00;offset=0;cdOffset=0;validated-hierarchy; map:54327
+DATA_CHS_1_1_COMPGEN(0x00923e00, "t_animate_dead::`RTTI Class Hierarchy Descriptor'")
 
-// confidence:A; rtti-col-pointer; type-name=.?AVt_animate_dead@?%C:\Work\game\resurrection_spell.cpp460229584@@;vft=4e943c;col=5141d8;td=5b2028;chd=5141c8;offset=0;cdOffset=0;validated-hierarchy; map:54328
-DATA_CHT_1_COMPGEN(0x009141d8, "const t_animate_dead::`RTTI Complete Object Locator'")
+// confidence:A; rtti-col-pointer; type-name=.?AVt_animate_dead@?%C:\work\game\resurrection_spell.cpp208718542@@;vft=4f619c;col=523e10;td=5c9200;chd=523e00;offset=0;cdOffset=0;validated-hierarchy; map:54328
+DATA_CHS_1_1_COMPGEN(0x00923e10, "const t_animate_dead::`RTTI Complete Object Locator'")
 
-// confidence:A; rtti-base-descriptor; type-name=.?AVt_sacrifice@?%C:\Work\game\resurrection_spell.cpp460229584@@;bcd=5142f8;pmd=0,-1,0;attributes=0;validated-hierarchy-link; map:54329
-DATA_CHT_1_COMPGEN(0x009142f8, "t_sacrifice::`RTTI Base Class Descriptor at (0, -1, 0, 0)'")
+// confidence:A; rtti-base-descriptor; type-name=.?AVt_sacrifice@?%C:\work\game\resurrection_spell.cpp208718542@@;bcd=523f50;pmd=0,-1,0;attributes=0;validated-hierarchy-link; map:54329
+DATA_CHS_1_1_COMPGEN(0x00923f50, "t_sacrifice::`RTTI Base Class Descriptor at (0, -1, 0, 0)'")
 
-// confidence:A; rtti-base-array-pointer; type-name=.?AVt_sacrifice@?%C:\Work\game\resurrection_spell.cpp460229584@@;vft=4e94b4;col=514338;td=5b2210;chd=514328;offset=0;cdOffset=0;validated-hierarchy; map:54330
-DATA_CHT_1_COMPGEN(0x00914310, "t_sacrifice::`RTTI Base Class Array'")
+// confidence:A; rtti-base-array-pointer; type-name=.?AVt_sacrifice@?%C:\work\game\resurrection_spell.cpp208718542@@;vft=4f6214;col=523f90;td=5c93e8;chd=523f80;offset=0;cdOffset=0;validated-hierarchy; map:54330
+DATA_CHS_1_1_COMPGEN(0x00923f68, "t_sacrifice::`RTTI Base Class Array'")
 
-// confidence:A; rtti-hierarchy-pointer; type-name=.?AVt_sacrifice@?%C:\Work\game\resurrection_spell.cpp460229584@@;vft=4e94b4;col=514338;td=5b2210;chd=514328;offset=0;cdOffset=0;validated-hierarchy; map:54331
-DATA_CHT_1_COMPGEN(0x00914328, "t_sacrifice::`RTTI Class Hierarchy Descriptor'")
+// confidence:A; rtti-hierarchy-pointer; type-name=.?AVt_sacrifice@?%C:\work\game\resurrection_spell.cpp208718542@@;vft=4f6214;col=523f90;td=5c93e8;chd=523f80;offset=0;cdOffset=0;validated-hierarchy; map:54331
+DATA_CHS_1_1_COMPGEN(0x00923f80, "t_sacrifice::`RTTI Class Hierarchy Descriptor'")
 
-// confidence:A; rtti-col-pointer; type-name=.?AVt_sacrifice@?%C:\Work\game\resurrection_spell.cpp460229584@@;vft=4e94b4;col=514338;td=5b2210;chd=514328;offset=0;cdOffset=0;validated-hierarchy; map:54332
-DATA_CHT_1_COMPGEN(0x00914338, "const t_sacrifice::`RTTI Complete Object Locator'")
+// confidence:A; rtti-col-pointer; type-name=.?AVt_sacrifice@?%C:\work\game\resurrection_spell.cpp208718542@@;vft=4f6214;col=523f90;td=5c93e8;chd=523f80;offset=0;cdOffset=0;validated-hierarchy; map:54332
+DATA_CHS_1_1_COMPGEN(0x00923f90, "const t_sacrifice::`RTTI Complete Object Locator'")
 
-// confidence:A; rtti-base-descriptor; type-name=.?AV?$t_spell_factory@Vt_resurrection_spell@@@@;bcd=51401c;pmd=0,-1,0;attributes=0;validated-hierarchy-link; map:54333
-DATA_CHT_1_COMPGEN(0x0091401c, "t_spell_factory<t_resurrection_spell>::`RTTI Base Class Descriptor at (0, -1, 0, 0)'")
+// confidence:A; rtti-base-descriptor; type-name=.?AV?$t_spell_factory@Vt_resurrection_spell@@@@;bcd=523c30;pmd=0,-1,0;attributes=0;validated-hierarchy-link; map:54333
+DATA_CHS_1_1_COMPGEN(0x00923c30, "t_spell_factory<t_resurrection_spell>::`RTTI Base Class Descriptor at (0, -1, 0, 0)'")
 
-// confidence:A; rtti-base-array-pointer; type-name=.?AV?$t_spell_factory@Vt_resurrection_spell@@@@;vft=4e9374;col=514050;td=5b1ef0;chd=514040;offset=0;cdOffset=0;validated-hierarchy; map:54334
-DATA_CHT_1_COMPGEN(0x00914034, "t_spell_factory<t_resurrection_spell>::`RTTI Base Class Array'")
+// confidence:A; rtti-base-array-pointer; type-name=.?AV?$t_spell_factory@Vt_resurrection_spell@@@@;vft=4f60d4;col=523c68;td=5c90c0;chd=523c58;offset=0;cdOffset=0;validated-hierarchy; map:54334
+DATA_CHS_1_1_COMPGEN(0x00923c48, "t_spell_factory<t_resurrection_spell>::`RTTI Base Class Array'")
 
-// confidence:A; rtti-hierarchy-pointer; type-name=.?AV?$t_spell_factory@Vt_resurrection_spell@@@@;vft=4e9374;col=514050;td=5b1ef0;chd=514040;offset=0;cdOffset=0;validated-hierarchy; map:54335
-DATA_CHT_1_COMPGEN(0x00914040, "t_spell_factory<t_resurrection_spell>::`RTTI Class Hierarchy Descriptor'")
+// confidence:A; rtti-hierarchy-pointer; type-name=.?AV?$t_spell_factory@Vt_resurrection_spell@@@@;vft=4f60d4;col=523c68;td=5c90c0;chd=523c58;offset=0;cdOffset=0;validated-hierarchy; map:54335
+DATA_CHS_1_1_COMPGEN(0x00923c58, "t_spell_factory<t_resurrection_spell>::`RTTI Class Hierarchy Descriptor'")
 
-// confidence:A; rtti-col-pointer; type-name=.?AV?$t_spell_factory@Vt_resurrection_spell@@@@;vft=4e9374;col=514050;td=5b1ef0;chd=514040;offset=0;cdOffset=0;validated-hierarchy; map:54336
-DATA_CHT_1_COMPGEN(0x00914050, "const t_spell_factory<t_resurrection_spell>::`RTTI Complete Object Locator'")
+// confidence:A; rtti-col-pointer; type-name=.?AV?$t_spell_factory@Vt_resurrection_spell@@@@;vft=4f60d4;col=523c68;td=5c90c0;chd=523c58;offset=0;cdOffset=0;validated-hierarchy; map:54336
+DATA_CHS_1_1_COMPGEN(0x00923c68, "const t_spell_factory<t_resurrection_spell>::`RTTI Complete Object Locator'")
 
-// confidence:A; rtti-base-descriptor; type-name=.?AV?$t_spell_factory@Vt_rebirth_spell@@@@;bcd=5140b4;pmd=0,-1,0;attributes=0;validated-hierarchy-link; map:54337
-DATA_CHT_1_COMPGEN(0x009140b4, "t_spell_factory<t_rebirth_spell>::`RTTI Base Class Descriptor at (0, -1, 0, 0)'")
+// confidence:A; rtti-base-descriptor; type-name=.?AV?$t_spell_factory@Vt_rebirth_spell@@@@;bcd=523cd8;pmd=0,-1,0;attributes=0;validated-hierarchy-link; map:54337
+DATA_CHS_1_1_COMPGEN(0x00923cd8, "t_spell_factory<t_rebirth_spell>::`RTTI Base Class Descriptor at (0, -1, 0, 0)'")
 
-// confidence:A; rtti-base-array-pointer; type-name=.?AV?$t_spell_factory@Vt_rebirth_spell@@@@;vft=4e93d4;col=5140e8;td=5b1f6c;chd=5140d8;offset=0;cdOffset=0;validated-hierarchy; map:54338
-DATA_CHT_1_COMPGEN(0x009140cc, "t_spell_factory<t_rebirth_spell>::`RTTI Base Class Array'")
+// confidence:A; rtti-base-array-pointer; type-name=.?AV?$t_spell_factory@Vt_rebirth_spell@@@@;vft=4f6134;col=523d10;td=5c9140;chd=523d00;offset=0;cdOffset=0;validated-hierarchy; map:54338
+DATA_CHS_1_1_COMPGEN(0x00923cf0, "t_spell_factory<t_rebirth_spell>::`RTTI Base Class Array'")
 
-// confidence:A; rtti-hierarchy-pointer; type-name=.?AV?$t_spell_factory@Vt_rebirth_spell@@@@;vft=4e93d4;col=5140e8;td=5b1f6c;chd=5140d8;offset=0;cdOffset=0;validated-hierarchy; map:54339
-DATA_CHT_1_COMPGEN(0x009140d8, "t_spell_factory<t_rebirth_spell>::`RTTI Class Hierarchy Descriptor'")
+// confidence:A; rtti-hierarchy-pointer; type-name=.?AV?$t_spell_factory@Vt_rebirth_spell@@@@;vft=4f6134;col=523d10;td=5c9140;chd=523d00;offset=0;cdOffset=0;validated-hierarchy; map:54339
+DATA_CHS_1_1_COMPGEN(0x00923d00, "t_spell_factory<t_rebirth_spell>::`RTTI Class Hierarchy Descriptor'")
 
-// confidence:A; rtti-col-pointer; type-name=.?AV?$t_spell_factory@Vt_rebirth_spell@@@@;vft=4e93d4;col=5140e8;td=5b1f6c;chd=5140d8;offset=0;cdOffset=0;validated-hierarchy; map:54340
-DATA_CHT_1_COMPGEN(0x009140e8, "const t_spell_factory<t_rebirth_spell>::`RTTI Complete Object Locator'")
+// confidence:A; rtti-col-pointer; type-name=.?AV?$t_spell_factory@Vt_rebirth_spell@@@@;vft=4f6134;col=523d10;td=5c9140;chd=523d00;offset=0;cdOffset=0;validated-hierarchy; map:54340
+DATA_CHS_1_1_COMPGEN(0x00923d10, "const t_spell_factory<t_rebirth_spell>::`RTTI Complete Object Locator'")
 
-// confidence:A; rtti-base-descriptor; type-name=.?AV?$t_spell_factory@Vt_animate_dead@?%C:\Work\game\resurrection_spell.cpp460229584@@@@;bcd=514150;pmd=0,-1,0;attributes=0;validated-hierarchy-link; map:54341
-DATA_CHT_1_COMPGEN(0x00914150, "t_spell_factory<t_animate_dead>::`RTTI Base Class Descriptor at (0, -1, 0, 0)'")
+// confidence:A; rtti-base-descriptor; type-name=.?AV?$t_spell_factory@Vt_animate_dead@?%C:\work\game\resurrection_spell.cpp208718542@@@@;bcd=523d80;pmd=0,-1,0;attributes=0;validated-hierarchy-link; map:54341
+DATA_CHS_1_1_COMPGEN(0x00923d80, "t_spell_factory<t_animate_dead>::`RTTI Base Class Descriptor at (0, -1, 0, 0)'")
 
-// confidence:A; rtti-base-array-pointer; type-name=.?AV?$t_spell_factory@Vt_animate_dead@?%C:\Work\game\resurrection_spell.cpp460229584@@@@;vft=4e9434;col=514184;td=5b1fc0;chd=514174;offset=0;cdOffset=0;validated-hierarchy; map:54342
-DATA_CHT_1_COMPGEN(0x00914168, "t_spell_factory<t_animate_dead>::`RTTI Base Class Array'")
+// confidence:A; rtti-base-array-pointer; type-name=.?AV?$t_spell_factory@Vt_animate_dead@?%C:\work\game\resurrection_spell.cpp208718542@@@@;vft=4f6194;col=523db8;td=5c9198;chd=523da8;offset=0;cdOffset=0;validated-hierarchy; map:54342
+DATA_CHS_1_1_COMPGEN(0x00923d98, "t_spell_factory<t_animate_dead>::`RTTI Base Class Array'")
 
-// confidence:A; rtti-hierarchy-pointer; type-name=.?AV?$t_spell_factory@Vt_animate_dead@?%C:\Work\game\resurrection_spell.cpp460229584@@@@;vft=4e9434;col=514184;td=5b1fc0;chd=514174;offset=0;cdOffset=0;validated-hierarchy; map:54343
-DATA_CHT_1_COMPGEN(0x00914174, "t_spell_factory<t_animate_dead>::`RTTI Class Hierarchy Descriptor'")
+// confidence:A; rtti-hierarchy-pointer; type-name=.?AV?$t_spell_factory@Vt_animate_dead@?%C:\work\game\resurrection_spell.cpp208718542@@@@;vft=4f6194;col=523db8;td=5c9198;chd=523da8;offset=0;cdOffset=0;validated-hierarchy; map:54343
+DATA_CHS_1_1_COMPGEN(0x00923da8, "t_spell_factory<t_animate_dead>::`RTTI Class Hierarchy Descriptor'")
 
-// confidence:A; rtti-col-pointer; type-name=.?AV?$t_spell_factory@Vt_animate_dead@?%C:\Work\game\resurrection_spell.cpp460229584@@@@;vft=4e9434;col=514184;td=5b1fc0;chd=514174;offset=0;cdOffset=0;validated-hierarchy; map:54344
-DATA_CHT_1_COMPGEN(0x00914184, "const t_spell_factory<t_animate_dead>::`RTTI Complete Object Locator'")
+// confidence:A; rtti-col-pointer; type-name=.?AV?$t_spell_factory@Vt_animate_dead@?%C:\work\game\resurrection_spell.cpp208718542@@@@;vft=4f6194;col=523db8;td=5c9198;chd=523da8;offset=0;cdOffset=0;validated-hierarchy; map:54344
+DATA_CHS_1_1_COMPGEN(0x00923db8, "const t_spell_factory<t_animate_dead>::`RTTI Complete Object Locator'")
 
-// confidence:A; rtti-base-descriptor; type-name=.?AV?$t_spell_factory@Vt_raise_undead@?%C:\Work\game\resurrection_spell.cpp460229584@@@@;bcd=5141ec;pmd=0,-1,0;attributes=0;validated-hierarchy-link; map:54345
-DATA_CHT_1_COMPGEN(0x009141ec, "t_spell_factory<t_raise_undead>::`RTTI Base Class Descriptor at (0, -1, 0, 0)'")
+// confidence:A; rtti-base-descriptor; type-name=.?AV?$t_spell_factory@Vt_raise_undead@?%C:\work\game\resurrection_spell.cpp208718542@@@@;bcd=523e28;pmd=0,-1,0;attributes=0;validated-hierarchy-link; map:54345
+DATA_CHS_1_1_COMPGEN(0x00923e28, "t_spell_factory<t_raise_undead>::`RTTI Base Class Descriptor at (0, -1, 0, 0)'")
 
-// confidence:A; rtti-base-array-pointer; type-name=.?AV?$t_spell_factory@Vt_raise_undead@?%C:\Work\game\resurrection_spell.cpp460229584@@@@;vft=4e949c;col=514220;td=5b2088;chd=514210;offset=0;cdOffset=0;validated-hierarchy; map:54346
-DATA_CHT_1_COMPGEN(0x00914204, "t_spell_factory<t_raise_undead>::`RTTI Base Class Array'")
+// confidence:A; rtti-base-array-pointer; type-name=.?AV?$t_spell_factory@Vt_raise_undead@?%C:\work\game\resurrection_spell.cpp208718542@@@@;vft=4f61fc;col=523e60;td=5c9260;chd=523e50;offset=0;cdOffset=0;validated-hierarchy; map:54346
+DATA_CHS_1_1_COMPGEN(0x00923e40, "t_spell_factory<t_raise_undead>::`RTTI Base Class Array'")
 
-// confidence:A; rtti-hierarchy-pointer; type-name=.?AV?$t_spell_factory@Vt_raise_undead@?%C:\Work\game\resurrection_spell.cpp460229584@@@@;vft=4e949c;col=514220;td=5b2088;chd=514210;offset=0;cdOffset=0;validated-hierarchy; map:54347
-DATA_CHT_1_COMPGEN(0x00914210, "t_spell_factory<t_raise_undead>::`RTTI Class Hierarchy Descriptor'")
+// confidence:A; rtti-hierarchy-pointer; type-name=.?AV?$t_spell_factory@Vt_raise_undead@?%C:\work\game\resurrection_spell.cpp208718542@@@@;vft=4f61fc;col=523e60;td=5c9260;chd=523e50;offset=0;cdOffset=0;validated-hierarchy; map:54347
+DATA_CHS_1_1_COMPGEN(0x00923e50, "t_spell_factory<t_raise_undead>::`RTTI Class Hierarchy Descriptor'")
 
-// confidence:A; rtti-col-pointer; type-name=.?AV?$t_spell_factory@Vt_raise_undead@?%C:\Work\game\resurrection_spell.cpp460229584@@@@;vft=4e949c;col=514220;td=5b2088;chd=514210;offset=0;cdOffset=0;validated-hierarchy; map:54348
-DATA_CHT_1_COMPGEN(0x00914220, "const t_spell_factory<t_raise_undead>::`RTTI Complete Object Locator'")
+// confidence:A; rtti-col-pointer; type-name=.?AV?$t_spell_factory@Vt_raise_undead@?%C:\work\game\resurrection_spell.cpp208718542@@@@;vft=4f61fc;col=523e60;td=5c9260;chd=523e50;offset=0;cdOffset=0;validated-hierarchy; map:54348
+DATA_CHS_1_1_COMPGEN(0x00923e60, "const t_spell_factory<t_raise_undead>::`RTTI Complete Object Locator'")
 
-// confidence:A; rtti-base-descriptor; type-name=.?AVt_raise_undead@?%C:\Work\game\resurrection_spell.cpp460229584@@;bcd=5143b0;pmd=0,-1,0;attributes=0;validated-hierarchy-link; map:54349
-DATA_CHT_1_COMPGEN(0x009143b0, "t_raise_undead::`RTTI Base Class Descriptor at (0, -1, 0, 0)'")
+// confidence:A; rtti-base-descriptor; type-name=.?AVt_raise_undead@?%C:\work\game\resurrection_spell.cpp208718542@@;bcd=524018;pmd=0,-1,0;attributes=0;validated-hierarchy-link; map:54349
+DATA_CHS_1_1_COMPGEN(0x00924018, "t_raise_undead::`RTTI Base Class Descriptor at (0, -1, 0, 0)'")
 
-// confidence:A; rtti-base-array-pointer; type-name=.?AVt_raise_undead@?%C:\Work\game\resurrection_spell.cpp460229584@@;vft=4e956c;col=5143f4;td=5b2308;chd=5143e4;offset=0;cdOffset=0;validated-hierarchy; map:54350
-DATA_CHT_1_COMPGEN(0x009143c8, "t_raise_undead::`RTTI Base Class Array'")
+// confidence:A; rtti-base-array-pointer; type-name=.?AVt_raise_undead@?%C:\work\game\resurrection_spell.cpp208718542@@;vft=4f62c8;col=524060;td=5c94e0;chd=524050;offset=0;cdOffset=0;validated-hierarchy; map:54350
+DATA_CHS_1_1_COMPGEN(0x00924030, "t_raise_undead::`RTTI Base Class Array'")
 
-// confidence:A; rtti-hierarchy-pointer; type-name=.?AVt_raise_undead@?%C:\Work\game\resurrection_spell.cpp460229584@@;vft=4e956c;col=5143f4;td=5b2308;chd=5143e4;offset=0;cdOffset=0;validated-hierarchy; map:54351
-DATA_CHT_1_COMPGEN(0x009143e4, "t_raise_undead::`RTTI Class Hierarchy Descriptor'")
+// confidence:A; rtti-hierarchy-pointer; type-name=.?AVt_raise_undead@?%C:\work\game\resurrection_spell.cpp208718542@@;vft=4f62c8;col=524060;td=5c94e0;chd=524050;offset=0;cdOffset=0;validated-hierarchy; map:54351
+DATA_CHS_1_1_COMPGEN(0x00924050, "t_raise_undead::`RTTI Class Hierarchy Descriptor'")
 
-// confidence:A; rtti-col-pointer; type-name=.?AVt_raise_undead@?%C:\Work\game\resurrection_spell.cpp460229584@@;vft=4e956c;col=5143f4;td=5b2308;chd=5143e4;offset=0;cdOffset=0;validated-hierarchy; map:54352
-DATA_CHT_1_COMPGEN(0x009143f4, "const t_raise_undead::`RTTI Complete Object Locator'")
+// confidence:A; rtti-col-pointer; type-name=.?AVt_raise_undead@?%C:\work\game\resurrection_spell.cpp208718542@@;vft=4f62c8;col=524060;td=5c94e0;chd=524050;offset=0;cdOffset=0;validated-hierarchy; map:54352
+DATA_CHS_1_1_COMPGEN(0x00924060, "const t_raise_undead::`RTTI Complete Object Locator'")
 
-// confidence:A; rtti-base-descriptor; type-name=.?AV?$t_spell_factory@Vt_acid@?%C:\Work\game\resurrection_spell.cpp460229584@@@@;bcd=514234;pmd=0,-1,0;attributes=0;validated-hierarchy-link; map:54353
-DATA_CHT_1_COMPGEN(0x00914234, "t_spell_factory<t_acid>::`RTTI Base Class Descriptor at (0, -1, 0, 0)'")
+// confidence:A; rtti-base-descriptor; type-name=.?AV?$t_spell_factory@Vt_acid@?%C:\work\game\resurrection_spell.cpp208718542@@@@;bcd=523e78;pmd=0,-1,0;attributes=0;validated-hierarchy-link; map:54353
+DATA_CHS_1_1_COMPGEN(0x00923e78, "t_spell_factory<t_acid>::`RTTI Base Class Descriptor at (0, -1, 0, 0)'")
 
-// confidence:A; rtti-base-array-pointer; type-name=.?AV?$t_spell_factory@Vt_acid@?%C:\Work\game\resurrection_spell.cpp460229584@@@@;vft=4e94a4;col=514268;td=5b2108;chd=514258;offset=0;cdOffset=0;validated-hierarchy; map:54354
-DATA_CHT_1_COMPGEN(0x0091424c, "t_spell_factory<t_acid>::`RTTI Base Class Array'")
+// confidence:A; rtti-base-array-pointer; type-name=.?AV?$t_spell_factory@Vt_acid@?%C:\work\game\resurrection_spell.cpp208718542@@@@;vft=4f6204;col=523eb0;td=5c92e0;chd=523ea0;offset=0;cdOffset=0;validated-hierarchy; map:54354
+DATA_CHS_1_1_COMPGEN(0x00923e90, "t_spell_factory<t_acid>::`RTTI Base Class Array'")
 
-// confidence:A; rtti-hierarchy-pointer; type-name=.?AV?$t_spell_factory@Vt_acid@?%C:\Work\game\resurrection_spell.cpp460229584@@@@;vft=4e94a4;col=514268;td=5b2108;chd=514258;offset=0;cdOffset=0;validated-hierarchy; map:54355
-DATA_CHT_1_COMPGEN(0x00914258, "t_spell_factory<t_acid>::`RTTI Class Hierarchy Descriptor'")
+// confidence:A; rtti-hierarchy-pointer; type-name=.?AV?$t_spell_factory@Vt_acid@?%C:\work\game\resurrection_spell.cpp208718542@@@@;vft=4f6204;col=523eb0;td=5c92e0;chd=523ea0;offset=0;cdOffset=0;validated-hierarchy; map:54355
+DATA_CHS_1_1_COMPGEN(0x00923ea0, "t_spell_factory<t_acid>::`RTTI Class Hierarchy Descriptor'")
 
-// confidence:A; rtti-col-pointer; type-name=.?AV?$t_spell_factory@Vt_acid@?%C:\Work\game\resurrection_spell.cpp460229584@@@@;vft=4e94a4;col=514268;td=5b2108;chd=514258;offset=0;cdOffset=0;validated-hierarchy; map:54356
-DATA_CHT_1_COMPGEN(0x00914268, "const t_spell_factory<t_acid>::`RTTI Complete Object Locator'")
+// confidence:A; rtti-col-pointer; type-name=.?AV?$t_spell_factory@Vt_acid@?%C:\work\game\resurrection_spell.cpp208718542@@@@;vft=4f6204;col=523eb0;td=5c92e0;chd=523ea0;offset=0;cdOffset=0;validated-hierarchy; map:54356
+DATA_CHS_1_1_COMPGEN(0x00923eb0, "const t_spell_factory<t_acid>::`RTTI Complete Object Locator'")
 
-// confidence:A; rtti-base-descriptor; type-name=.?AVt_acid@?%C:\Work\game\resurrection_spell.cpp460229584@@;bcd=514408;pmd=0,-1,0;attributes=0;validated-hierarchy-link; map:54357
-DATA_CHT_1_COMPGEN(0x00914408, "t_acid::`RTTI Base Class Descriptor at (0, -1, 0, 0)'")
+// confidence:A; rtti-base-descriptor; type-name=.?AVt_acid@?%C:\work\game\resurrection_spell.cpp208718542@@;bcd=524078;pmd=0,-1,0;attributes=0;validated-hierarchy-link; map:54357
+DATA_CHS_1_1_COMPGEN(0x00924078, "t_acid::`RTTI Base Class Descriptor at (0, -1, 0, 0)'")
 
-// confidence:A; rtti-base-array-pointer; type-name=.?AVt_acid@?%C:\Work\game\resurrection_spell.cpp460229584@@;vft=4e95cc;col=51444c;td=5b2358;chd=51443c;offset=0;cdOffset=0;validated-hierarchy; map:54358
-DATA_CHT_1_COMPGEN(0x00914420, "t_acid::`RTTI Base Class Array'")
+// confidence:A; rtti-base-array-pointer; type-name=.?AVt_acid@?%C:\work\game\resurrection_spell.cpp208718542@@;vft=4f6328;col=5240c0;td=5c9530;chd=5240b0;offset=0;cdOffset=0;validated-hierarchy; map:54358
+DATA_CHS_1_1_COMPGEN(0x00924090, "t_acid::`RTTI Base Class Array'")
 
-// confidence:A; rtti-hierarchy-pointer; type-name=.?AVt_acid@?%C:\Work\game\resurrection_spell.cpp460229584@@;vft=4e95cc;col=51444c;td=5b2358;chd=51443c;offset=0;cdOffset=0;validated-hierarchy; map:54359
-DATA_CHT_1_COMPGEN(0x0091443c, "t_acid::`RTTI Class Hierarchy Descriptor'")
+// confidence:A; rtti-hierarchy-pointer; type-name=.?AVt_acid@?%C:\work\game\resurrection_spell.cpp208718542@@;vft=4f6328;col=5240c0;td=5c9530;chd=5240b0;offset=0;cdOffset=0;validated-hierarchy; map:54359
+DATA_CHS_1_1_COMPGEN(0x009240b0, "t_acid::`RTTI Class Hierarchy Descriptor'")
 
-// confidence:A; rtti-col-pointer; type-name=.?AVt_acid@?%C:\Work\game\resurrection_spell.cpp460229584@@;vft=4e95cc;col=51444c;td=5b2358;chd=51443c;offset=0;cdOffset=0;validated-hierarchy; map:54360
-DATA_CHT_1_COMPGEN(0x0091444c, "const t_acid::`RTTI Complete Object Locator'")
+// confidence:A; rtti-col-pointer; type-name=.?AVt_acid@?%C:\work\game\resurrection_spell.cpp208718542@@;vft=4f6328;col=5240c0;td=5c9530;chd=5240b0;offset=0;cdOffset=0;validated-hierarchy; map:54360
+DATA_CHS_1_1_COMPGEN(0x009240c0, "const t_acid::`RTTI Complete Object Locator'")
 
-// confidence:A; rtti-base-descriptor; type-name=.?AV?$t_spell_factory@Vt_sacrifice@?%C:\Work\game\resurrection_spell.cpp460229584@@@@;bcd=51427c;pmd=0,-1,0;attributes=0;validated-hierarchy-link; map:54361
-DATA_CHT_1_COMPGEN(0x0091427c, "t_spell_factory<t_sacrifice>::`RTTI Base Class Descriptor at (0, -1, 0, 0)'")
+// confidence:A; rtti-base-descriptor; type-name=.?AV?$t_spell_factory@Vt_sacrifice@?%C:\work\game\resurrection_spell.cpp208718542@@@@;bcd=523ec8;pmd=0,-1,0;attributes=0;validated-hierarchy-link; map:54361
+DATA_CHS_1_1_COMPGEN(0x00923ec8, "t_spell_factory<t_sacrifice>::`RTTI Base Class Descriptor at (0, -1, 0, 0)'")
 
-// confidence:A; rtti-base-array-pointer; type-name=.?AV?$t_spell_factory@Vt_sacrifice@?%C:\Work\game\resurrection_spell.cpp460229584@@@@;vft=4e94ac;col=5142b0;td=5b2178;chd=5142a0;offset=0;cdOffset=0;validated-hierarchy; map:54362
-DATA_CHT_1_COMPGEN(0x00914294, "t_spell_factory<t_sacrifice>::`RTTI Base Class Array'")
+// confidence:A; rtti-base-array-pointer; type-name=.?AV?$t_spell_factory@Vt_sacrifice@?%C:\work\game\resurrection_spell.cpp208718542@@@@;vft=4f620c;col=523f00;td=5c9350;chd=523ef0;offset=0;cdOffset=0;validated-hierarchy; map:54362
+DATA_CHS_1_1_COMPGEN(0x00923ee0, "t_spell_factory<t_sacrifice>::`RTTI Base Class Array'")
 
-// confidence:A; rtti-hierarchy-pointer; type-name=.?AV?$t_spell_factory@Vt_sacrifice@?%C:\Work\game\resurrection_spell.cpp460229584@@@@;vft=4e94ac;col=5142b0;td=5b2178;chd=5142a0;offset=0;cdOffset=0;validated-hierarchy; map:54363
-DATA_CHT_1_COMPGEN(0x009142a0, "t_spell_factory<t_sacrifice>::`RTTI Class Hierarchy Descriptor'")
+// confidence:A; rtti-hierarchy-pointer; type-name=.?AV?$t_spell_factory@Vt_sacrifice@?%C:\work\game\resurrection_spell.cpp208718542@@@@;vft=4f620c;col=523f00;td=5c9350;chd=523ef0;offset=0;cdOffset=0;validated-hierarchy; map:54363
+DATA_CHS_1_1_COMPGEN(0x00923ef0, "t_spell_factory<t_sacrifice>::`RTTI Class Hierarchy Descriptor'")
 
-// confidence:A; rtti-col-pointer; type-name=.?AV?$t_spell_factory@Vt_sacrifice@?%C:\Work\game\resurrection_spell.cpp460229584@@@@;vft=4e94ac;col=5142b0;td=5b2178;chd=5142a0;offset=0;cdOffset=0;validated-hierarchy; map:54364
-DATA_CHT_1_COMPGEN(0x009142b0, "const t_spell_factory<t_sacrifice>::`RTTI Complete Object Locator'")
+// confidence:A; rtti-col-pointer; type-name=.?AV?$t_spell_factory@Vt_sacrifice@?%C:\work\game\resurrection_spell.cpp208718542@@@@;vft=4f620c;col=523f00;td=5c9350;chd=523ef0;offset=0;cdOffset=0;validated-hierarchy; map:54364
+DATA_CHS_1_1_COMPGEN(0x00923f00, "const t_spell_factory<t_sacrifice>::`RTTI Complete Object Locator'")
 
-// confidence:A; rtti-col-pointer; type-name=.?AV?$t_bound_handler_1@Vt_resurrection_spell@@V?$t_counted_ptr@Vt_combat_creature@@@@@@;vft=4e9558;col=51439c;td=5b22a0;chd=51438c;offset=8;cdOffset=0;validated-hierarchy; map:54365
-DATA_CHT_1_COMPGEN(0x0091439c, "const t_bound_handler_1<t_resurrection_spell, t_counted_ptr<t_combat_creature>>::`RTTI Complete Object Locator'{for `t_abstract_function_1<void, t_counted_ptr<t_combat_creature>>'}")
+// confidence:A; rtti-col-pointer; type-name=.?AV?$t_bound_handler_1@Vt_resurrection_spell@@V?$t_counted_ptr@Vt_combat_creature@@@@@@;vft=4f62b4;col=523fa8;td=5c9478;chd=523ff0;offset=8;cdOffset=0;validated-hierarchy; map:54365
+DATA_CHS_1_1_COMPGEN(0x00923fa8, "const t_bound_handler_1<t_resurrection_spell, t_counted_ptr<t_combat_creature>>::`RTTI Complete Object Locator'{for `t_abstract_function_1<void, t_counted_ptr<t_combat_creature>>'}")
 
-// confidence:A; rtti-base-descriptor; type-name=.?AV?$t_bound_handler_1@Vt_resurrection_spell@@V?$t_counted_ptr@Vt_combat_creature@@@@@@;bcd=514360;pmd=0,-1,0;attributes=0;validated-hierarchy-link; map:54366
-DATA_CHT_1_COMPGEN(0x00914360, "t_bound_handler_1<t_resurrection_spell, t_counted_ptr<t_combat_creature>>::`RTTI Base Class Descriptor at (0, -1, 0, 0)'")
+// confidence:A; rtti-base-descriptor; type-name=.?AV?$t_bound_handler_1@Vt_resurrection_spell@@V?$t_counted_ptr@Vt_combat_creature@@@@@@;bcd=523fc0;pmd=0,-1,0;attributes=0;validated-hierarchy-link; map:54366
+DATA_CHS_1_1_COMPGEN(0x00923fc0, "t_bound_handler_1<t_resurrection_spell, t_counted_ptr<t_combat_creature>>::`RTTI Base Class Descriptor at (0, -1, 0, 0)'")
 
-// confidence:A; rtti-base-array-pointer; type-name=.?AV?$t_bound_handler_1@Vt_resurrection_spell@@V?$t_counted_ptr@Vt_combat_creature@@@@@@;vft=4e9558;col=51439c;td=5b22a0;chd=51438c;offset=8;cdOffset=0;validated-hierarchy; map:54367
-DATA_CHT_1_COMPGEN(0x00914378, "t_bound_handler_1<t_resurrection_spell, t_counted_ptr<t_combat_creature>>::`RTTI Base Class Array'")
+// confidence:A; rtti-base-array-pointer; type-name=.?AV?$t_bound_handler_1@Vt_resurrection_spell@@V?$t_counted_ptr@Vt_combat_creature@@@@@@;vft=4f62b4;col=523fa8;td=5c9478;chd=523ff0;offset=8;cdOffset=0;validated-hierarchy; map:54367
+DATA_CHS_1_1_COMPGEN(0x00923fd8, "t_bound_handler_1<t_resurrection_spell, t_counted_ptr<t_combat_creature>>::`RTTI Base Class Array'")
 
-// confidence:A; rtti-hierarchy-pointer; type-name=.?AV?$t_bound_handler_1@Vt_resurrection_spell@@V?$t_counted_ptr@Vt_combat_creature@@@@@@;vft=4e9558;col=51439c;td=5b22a0;chd=51438c;offset=8;cdOffset=0;validated-hierarchy; map:54368
-DATA_CHT_1_COMPGEN(0x0091438c, "t_bound_handler_1<t_resurrection_spell, t_counted_ptr<t_combat_creature>>::`RTTI Class Hierarchy Descriptor'")
+// confidence:A; rtti-hierarchy-pointer; type-name=.?AV?$t_bound_handler_1@Vt_resurrection_spell@@V?$t_counted_ptr@Vt_combat_creature@@@@@@;vft=4f62b4;col=523fa8;td=5c9478;chd=523ff0;offset=8;cdOffset=0;validated-hierarchy; map:54368
+DATA_CHS_1_1_COMPGEN(0x00923ff0, "t_bound_handler_1<t_resurrection_spell, t_counted_ptr<t_combat_creature>>::`RTTI Class Hierarchy Descriptor'")
 
 // name:A; map symbol; map:54369
-DATA_CHT_1_COMPGEN(UNACCOUNTED, "const t_bound_handler_1<t_resurrection_spell, t_counted_ptr<t_combat_creature>>::`RTTI Complete Object Locator'{for `t_counted_object'}")
+DATA_CHS_1_1_COMPGEN(UNACCOUNTED, "const t_bound_handler_1<t_resurrection_spell, t_counted_ptr<t_combat_creature>>::`RTTI Complete Object Locator'{for `t_counted_object'}")
 
-// confidence:A; rtti-col-pointer; type-name=.?AV?$t_bound_handler_3@Vt_acid@?%C:\Work\game\resurrection_spell.cpp460229584@@V?$t_counted_ptr@Vt_combat_creature@@@@Ut_map_point_2d@@_N@@;vft=4e962c;col=5144b0;td=5b23a0;chd=5144a0;offset=8;cdOffset=0;validated-hierarchy; map:54370
-DATA_CHT_1_COMPGEN(0x009144b0, "const t_bound_handler_3<t_acid, t_counted_ptr<t_combat_creature>, t_map_point_2d, bool>::`RTTI Complete Object Locator'{for `t_abstract_function_3<void, t_counted_ptr<t_combat_creature>, t_map_point_2d, bool>'}")
+// confidence:A; rtti-col-pointer; type-name=.?AV?$t_bound_handler_3@Vt_acid@?%C:\work\game\resurrection_spell.cpp208718542@@V?$t_counted_ptr@Vt_combat_creature@@@@Ut_map_point_2d@@_N@@;vft=4f6388;col=5240d8;td=5c9578;chd=524120;offset=8;cdOffset=0;validated-hierarchy; map:54370
+DATA_CHS_1_1_COMPGEN(0x009240d8, "const t_bound_handler_3<t_acid, t_counted_ptr<t_combat_creature>, t_map_point_2d, bool>::`RTTI Complete Object Locator'{for `t_abstract_function_3<void, t_counted_ptr<t_combat_creature>, t_map_point_2d, bool>'}")
 
-// confidence:A; rtti-base-descriptor; type-name=.?AV?$t_bound_handler_3@Vt_acid@?%C:\Work\game\resurrection_spell.cpp460229584@@V?$t_counted_ptr@Vt_combat_creature@@@@Ut_map_point_2d@@_N@@;bcd=514474;pmd=0,-1,0;attributes=0;validated-hierarchy-link; map:54371
-DATA_CHT_1_COMPGEN(0x00914474, "t_bound_handler_3<t_acid, t_counted_ptr<t_combat_creature>, t_map_point_2d, bool>::`RTTI Base Class Descriptor at (0, -1, 0, 0)'")
+// confidence:A; rtti-base-descriptor; type-name=.?AV?$t_bound_handler_3@Vt_acid@?%C:\work\game\resurrection_spell.cpp208718542@@V?$t_counted_ptr@Vt_combat_creature@@@@Ut_map_point_2d@@_N@@;bcd=5240f0;pmd=0,-1,0;attributes=0;validated-hierarchy-link; map:54371
+DATA_CHS_1_1_COMPGEN(0x009240f0, "t_bound_handler_3<t_acid, t_counted_ptr<t_combat_creature>, t_map_point_2d, bool>::`RTTI Base Class Descriptor at (0, -1, 0, 0)'")
 
-// confidence:A; rtti-base-array-pointer; type-name=.?AV?$t_bound_handler_3@Vt_acid@?%C:\Work\game\resurrection_spell.cpp460229584@@V?$t_counted_ptr@Vt_combat_creature@@@@Ut_map_point_2d@@_N@@;vft=4e962c;col=5144b0;td=5b23a0;chd=5144a0;offset=8;cdOffset=0;validated-hierarchy; map:54372
-DATA_CHT_1_COMPGEN(0x0091448c, "t_bound_handler_3<t_acid, t_counted_ptr<t_combat_creature>, t_map_point_2d, bool>::`RTTI Base Class Array'")
+// confidence:A; rtti-base-array-pointer; type-name=.?AV?$t_bound_handler_3@Vt_acid@?%C:\work\game\resurrection_spell.cpp208718542@@V?$t_counted_ptr@Vt_combat_creature@@@@Ut_map_point_2d@@_N@@;vft=4f6388;col=5240d8;td=5c9578;chd=524120;offset=8;cdOffset=0;validated-hierarchy; map:54372
+DATA_CHS_1_1_COMPGEN(0x00924108, "t_bound_handler_3<t_acid, t_counted_ptr<t_combat_creature>, t_map_point_2d, bool>::`RTTI Base Class Array'")
 
-// confidence:A; rtti-hierarchy-pointer; type-name=.?AV?$t_bound_handler_3@Vt_acid@?%C:\Work\game\resurrection_spell.cpp460229584@@V?$t_counted_ptr@Vt_combat_creature@@@@Ut_map_point_2d@@_N@@;vft=4e962c;col=5144b0;td=5b23a0;chd=5144a0;offset=8;cdOffset=0;validated-hierarchy; map:54373
-DATA_CHT_1_COMPGEN(0x009144a0, "t_bound_handler_3<t_acid, t_counted_ptr<t_combat_creature>, t_map_point_2d, bool>::`RTTI Class Hierarchy Descriptor'")
+// confidence:A; rtti-hierarchy-pointer; type-name=.?AV?$t_bound_handler_3@Vt_acid@?%C:\work\game\resurrection_spell.cpp208718542@@V?$t_counted_ptr@Vt_combat_creature@@@@Ut_map_point_2d@@_N@@;vft=4f6388;col=5240d8;td=5c9578;chd=524120;offset=8;cdOffset=0;validated-hierarchy; map:54373
+DATA_CHS_1_1_COMPGEN(0x00924120, "t_bound_handler_3<t_acid, t_counted_ptr<t_combat_creature>, t_map_point_2d, bool>::`RTTI Class Hierarchy Descriptor'")
 
 // name:A; map symbol; map:54374
-DATA_CHT_1_COMPGEN(UNACCOUNTED, "const t_bound_handler_3<t_acid, t_counted_ptr<t_combat_creature>, t_map_point_2d, bool>::`RTTI Complete Object Locator'{for `t_counted_object'}")
+DATA_CHS_1_1_COMPGEN(UNACCOUNTED, "const t_bound_handler_3<t_acid, t_counted_ptr<t_combat_creature>, t_map_point_2d, bool>::`RTTI Complete Object Locator'{for `t_counted_object'}")
 
-// confidence:A; rtti-col-pointer; type-name=.?AV?$t_bound_handler_2@Vt_sacrifice@?%C:\Work\game\resurrection_spell.cpp460229584@@PAVt_window@@Vt_combat_action_message@@@@;vft=4e9640;col=514588;td=5b24d8;chd=514578;offset=8;cdOffset=0;validated-hierarchy; map:54375
-DATA_CHT_1_COMPGEN(0x00914588, "const t_bound_handler_2<t_sacrifice, t_window*, t_combat_action_message>::`RTTI Complete Object Locator'{for `t_abstract_function_2<void, t_window*, t_combat_action_message>'}")
+// confidence:A; rtti-col-pointer; type-name=.?AV?$t_bound_handler_2@Vt_sacrifice@?%C:\work\game\resurrection_spell.cpp208718542@@PAVt_window@@Vt_combat_action_message@@@@;vft=4f639c;col=524190;td=5c96b0;chd=524208;offset=8;cdOffset=0;validated-hierarchy; map:54375
+DATA_CHS_1_1_COMPGEN(0x00924190, "const t_bound_handler_2<t_sacrifice, t_window*, t_combat_action_message>::`RTTI Complete Object Locator'{for `t_abstract_function_2<void, t_window*, t_combat_action_message>'}")
 
-// confidence:A; rtti-base-descriptor; type-name=.?AV?$t_abstract_function_2@XPAVt_window@@Vt_combat_action_message@@@@;bcd=51451c;pmd=8,-1,0;attributes=0;validated-hierarchy-link; map:54376
-DATA_CHT_1_COMPGEN(0x0091451c, "t_abstract_function_2<void, t_window*, t_combat_action_message>::`RTTI Base Class Descriptor at (8, -1, 0, 0)'")
+// confidence:A; rtti-base-descriptor; type-name=.?AV?$t_abstract_function_2@XPAVt_window@@Vt_combat_action_message@@@@;bcd=5241a8;pmd=8,-1,0;attributes=0;validated-hierarchy-link; map:54376
+DATA_CHS_1_1_COMPGEN(0x009241a8, "t_abstract_function_2<void, t_window*, t_combat_action_message>::`RTTI Base Class Descriptor at (8, -1, 0, 0)'")
 
-// confidence:A; rtti-base-descriptor; type-name=.?AV?$t_handler_base_2@PAVt_window@@Vt_combat_action_message@@@@;bcd=514534;pmd=0,-1,0;attributes=0;validated-hierarchy-link; map:54377
-DATA_CHT_1_COMPGEN(0x00914534, "t_handler_base_2<t_window*, t_combat_action_message>::`RTTI Base Class Descriptor at (0, -1, 0, 0)'")
+// confidence:A; rtti-base-descriptor; type-name=.?AV?$t_handler_base_2@PAVt_window@@Vt_combat_action_message@@@@;bcd=5241c0;pmd=0,-1,0;attributes=0;validated-hierarchy-link; map:54377
+DATA_CHS_1_1_COMPGEN(0x009241c0, "t_handler_base_2<t_window*, t_combat_action_message>::`RTTI Base Class Descriptor at (0, -1, 0, 0)'")
 
-// confidence:A; rtti-base-descriptor; type-name=.?AV?$t_bound_handler_2@Vt_sacrifice@?%C:\Work\game\resurrection_spell.cpp460229584@@PAVt_window@@Vt_combat_action_message@@@@;bcd=51454c;pmd=0,-1,0;attributes=0;validated-hierarchy-link; map:54378
-DATA_CHT_1_COMPGEN(0x0091454c, "t_bound_handler_2<t_sacrifice, t_window*, t_combat_action_message>::`RTTI Base Class Descriptor at (0, -1, 0, 0)'")
+// confidence:A; rtti-base-descriptor; type-name=.?AV?$t_bound_handler_2@Vt_sacrifice@?%C:\work\game\resurrection_spell.cpp208718542@@PAVt_window@@Vt_combat_action_message@@@@;bcd=5241d8;pmd=0,-1,0;attributes=0;validated-hierarchy-link; map:54378
+DATA_CHS_1_1_COMPGEN(0x009241d8, "t_bound_handler_2<t_sacrifice, t_window*, t_combat_action_message>::`RTTI Base Class Descriptor at (0, -1, 0, 0)'")
 
-// confidence:A; rtti-base-array-pointer; type-name=.?AV?$t_bound_handler_2@Vt_sacrifice@?%C:\Work\game\resurrection_spell.cpp460229584@@PAVt_window@@Vt_combat_action_message@@@@;vft=4e9640;col=514588;td=5b24d8;chd=514578;offset=8;cdOffset=0;validated-hierarchy; map:54379
-DATA_CHT_1_COMPGEN(0x00914564, "t_bound_handler_2<t_sacrifice, t_window*, t_combat_action_message>::`RTTI Base Class Array'")
+// confidence:A; rtti-base-array-pointer; type-name=.?AV?$t_bound_handler_2@Vt_sacrifice@?%C:\work\game\resurrection_spell.cpp208718542@@PAVt_window@@Vt_combat_action_message@@@@;vft=4f639c;col=524190;td=5c96b0;chd=524208;offset=8;cdOffset=0;validated-hierarchy; map:54379
+DATA_CHS_1_1_COMPGEN(0x009241f0, "t_bound_handler_2<t_sacrifice, t_window*, t_combat_action_message>::`RTTI Base Class Array'")
 
-// confidence:A; rtti-hierarchy-pointer; type-name=.?AV?$t_bound_handler_2@Vt_sacrifice@?%C:\Work\game\resurrection_spell.cpp460229584@@PAVt_window@@Vt_combat_action_message@@@@;vft=4e9640;col=514588;td=5b24d8;chd=514578;offset=8;cdOffset=0;validated-hierarchy; map:54380
-DATA_CHT_1_COMPGEN(0x00914578, "t_bound_handler_2<t_sacrifice, t_window*, t_combat_action_message>::`RTTI Class Hierarchy Descriptor'")
+// confidence:A; rtti-hierarchy-pointer; type-name=.?AV?$t_bound_handler_2@Vt_sacrifice@?%C:\work\game\resurrection_spell.cpp208718542@@PAVt_window@@Vt_combat_action_message@@@@;vft=4f639c;col=524190;td=5c96b0;chd=524208;offset=8;cdOffset=0;validated-hierarchy; map:54380
+DATA_CHS_1_1_COMPGEN(0x00924208, "t_bound_handler_2<t_sacrifice, t_window*, t_combat_action_message>::`RTTI Class Hierarchy Descriptor'")
 
 // name:A; map symbol; map:54381
-DATA_CHT_1_COMPGEN(UNACCOUNTED, "const t_bound_handler_2<t_sacrifice, t_window*, t_combat_action_message>::`RTTI Complete Object Locator'{for `t_counted_object'}")
+DATA_CHS_1_1_COMPGEN(UNACCOUNTED, "const t_bound_handler_2<t_sacrifice, t_window*, t_combat_action_message>::`RTTI Complete Object Locator'{for `t_counted_object'}")
 
-// confidence:A; rtti-col-pointer; type-name=.?AV?$t_add_2nd_handler_1@PAVt_window@@Vt_combat_action_message@@@@;vft=4e9660;col=5145ec;td=5b2560;chd=5145dc;offset=8;cdOffset=0;validated-hierarchy; map:54382
-DATA_CHT_1_COMPGEN(0x009145ec, "const t_add_2nd_handler_1<t_window*, t_combat_action_message>::`RTTI Complete Object Locator'{for `t_abstract_function_1<void, t_window*>'}")
+// confidence:A; rtti-col-pointer; type-name=.?AV?$t_add_2nd_handler_1@PAVt_window@@Vt_combat_action_message@@@@;vft=4f63bc;col=524230;td=5c9738;chd=524278;offset=8;cdOffset=0;validated-hierarchy; map:54382
+DATA_CHS_1_1_COMPGEN(0x00924230, "const t_add_2nd_handler_1<t_window*, t_combat_action_message>::`RTTI Complete Object Locator'{for `t_abstract_function_1<void, t_window*>'}")
 
-// confidence:A; rtti-base-descriptor; type-name=.?AV?$t_add_2nd_handler_1@PAVt_window@@Vt_combat_action_message@@@@;bcd=5145b0;pmd=0,-1,0;attributes=0;validated-hierarchy-link; map:54383
-DATA_CHT_1_COMPGEN(0x009145b0, "t_add_2nd_handler_1<t_window*, t_combat_action_message>::`RTTI Base Class Descriptor at (0, -1, 0, 0)'")
+// confidence:A; rtti-base-descriptor; type-name=.?AV?$t_add_2nd_handler_1@PAVt_window@@Vt_combat_action_message@@@@;bcd=524248;pmd=0,-1,0;attributes=0;validated-hierarchy-link; map:54383
+DATA_CHS_1_1_COMPGEN(0x00924248, "t_add_2nd_handler_1<t_window*, t_combat_action_message>::`RTTI Base Class Descriptor at (0, -1, 0, 0)'")
 
-// confidence:A; rtti-base-array-pointer; type-name=.?AV?$t_add_2nd_handler_1@PAVt_window@@Vt_combat_action_message@@@@;vft=4e9660;col=5145ec;td=5b2560;chd=5145dc;offset=8;cdOffset=0;validated-hierarchy; map:54384
-DATA_CHT_1_COMPGEN(0x009145c8, "t_add_2nd_handler_1<t_window*, t_combat_action_message>::`RTTI Base Class Array'")
+// confidence:A; rtti-base-array-pointer; type-name=.?AV?$t_add_2nd_handler_1@PAVt_window@@Vt_combat_action_message@@@@;vft=4f63bc;col=524230;td=5c9738;chd=524278;offset=8;cdOffset=0;validated-hierarchy; map:54384
+DATA_CHS_1_1_COMPGEN(0x00924260, "t_add_2nd_handler_1<t_window*, t_combat_action_message>::`RTTI Base Class Array'")
 
-// confidence:A; rtti-hierarchy-pointer; type-name=.?AV?$t_add_2nd_handler_1@PAVt_window@@Vt_combat_action_message@@@@;vft=4e9660;col=5145ec;td=5b2560;chd=5145dc;offset=8;cdOffset=0;validated-hierarchy; map:54385
-DATA_CHT_1_COMPGEN(0x009145dc, "t_add_2nd_handler_1<t_window*, t_combat_action_message>::`RTTI Class Hierarchy Descriptor'")
+// confidence:A; rtti-hierarchy-pointer; type-name=.?AV?$t_add_2nd_handler_1@PAVt_window@@Vt_combat_action_message@@@@;vft=4f63bc;col=524230;td=5c9738;chd=524278;offset=8;cdOffset=0;validated-hierarchy; map:54385
+DATA_CHS_1_1_COMPGEN(0x00924278, "t_add_2nd_handler_1<t_window*, t_combat_action_message>::`RTTI Class Hierarchy Descriptor'")
 
 // name:A; map symbol; map:54386
-DATA_CHT_1_COMPGEN(UNACCOUNTED, "const t_add_2nd_handler_1<t_window*, t_combat_action_message>::`RTTI Complete Object Locator'{for `t_counted_object'}")
+DATA_CHS_1_1_COMPGEN(UNACCOUNTED, "const t_add_2nd_handler_1<t_window*, t_combat_action_message>::`RTTI Complete Object Locator'{for `t_counted_object'}")
 
 // name:A; map symbol; map:54387
-DATA_CHT_1_COMPGEN(UNACCOUNTED, "const t_handler_base_2<t_window*, t_combat_action_message>::`RTTI Complete Object Locator'{for `t_abstract_function_2<void, t_window*, t_combat_action_message>'}")
+DATA_CHS_1_1_COMPGEN(UNACCOUNTED, "const t_handler_base_2<t_window*, t_combat_action_message>::`RTTI Complete Object Locator'{for `t_abstract_function_2<void, t_window*, t_combat_action_message>'}")
 
 // name:A; map symbol; map:54388
-DATA_CHT_1_COMPGEN(UNACCOUNTED, "t_handler_base_2<t_window*, t_combat_action_message>::`RTTI Base Class Array'")
+DATA_CHS_1_1_COMPGEN(UNACCOUNTED, "t_handler_base_2<t_window*, t_combat_action_message>::`RTTI Base Class Array'")
 
 // name:A; map symbol; map:54389
-DATA_CHT_1_COMPGEN(UNACCOUNTED, "t_handler_base_2<t_window*, t_combat_action_message>::`RTTI Class Hierarchy Descriptor'")
+DATA_CHS_1_1_COMPGEN(UNACCOUNTED, "t_handler_base_2<t_window*, t_combat_action_message>::`RTTI Class Hierarchy Descriptor'")
 
 // name:A; map symbol; map:54390
-DATA_CHT_1_COMPGEN(UNACCOUNTED, "const t_handler_base_2<t_window*, t_combat_action_message>::`RTTI Complete Object Locator'{for `t_counted_object'}")
+DATA_CHS_1_1_COMPGEN(UNACCOUNTED, "const t_handler_base_2<t_window*, t_combat_action_message>::`RTTI Complete Object Locator'{for `t_counted_object'}")
 
-// confidence:A; rtti-base-descriptor; type-name=.?AV?$t_abstract_function_2@XPAVt_window@@Vt_combat_action_message@@@@;bcd=5144c4;pmd=0,-1,0;attributes=0;validated-hierarchy-link; map:54391
-DATA_CHT_1_COMPGEN(0x009144c4, "t_abstract_function_2<void, t_window*, t_combat_action_message>::`RTTI Base Class Descriptor at (0, -1, 0, 0)'")
+// confidence:A; rtti-base-descriptor; type-name=.?AV?$t_abstract_function_2@XPAVt_window@@Vt_combat_action_message@@@@;bcd=524148;pmd=0,-1,0;attributes=0;validated-hierarchy-link; map:54391
+DATA_CHS_1_1_COMPGEN(0x00924148, "t_abstract_function_2<void, t_window*, t_combat_action_message>::`RTTI Base Class Descriptor at (0, -1, 0, 0)'")
 
-// confidence:A; rtti-base-array-pointer; type-name=.?AV?$t_abstract_function_2@XPAVt_window@@Vt_combat_action_message@@@@;vft=4e9654;col=5144f4;td=5b2438;chd=5144e4;offset=0;cdOffset=0;validated-hierarchy; map:54392
-DATA_CHT_1_COMPGEN(0x009144dc, "t_abstract_function_2<void, t_window*, t_combat_action_message>::`RTTI Base Class Array'")
+// confidence:A; rtti-base-array-pointer; type-name=.?AV?$t_abstract_function_2@XPAVt_window@@Vt_combat_action_message@@@@;vft=4f63b0;col=524178;td=5c9610;chd=524168;offset=0;cdOffset=0;validated-hierarchy; map:54392
+DATA_CHS_1_1_COMPGEN(0x00924160, "t_abstract_function_2<void, t_window*, t_combat_action_message>::`RTTI Base Class Array'")
 
-// confidence:A; rtti-hierarchy-pointer; type-name=.?AV?$t_abstract_function_2@XPAVt_window@@Vt_combat_action_message@@@@;vft=4e9654;col=5144f4;td=5b2438;chd=5144e4;offset=0;cdOffset=0;validated-hierarchy; map:54393
-DATA_CHT_1_COMPGEN(0x009144e4, "t_abstract_function_2<void, t_window*, t_combat_action_message>::`RTTI Class Hierarchy Descriptor'")
+// confidence:A; rtti-hierarchy-pointer; type-name=.?AV?$t_abstract_function_2@XPAVt_window@@Vt_combat_action_message@@@@;vft=4f63b0;col=524178;td=5c9610;chd=524168;offset=0;cdOffset=0;validated-hierarchy; map:54393
+DATA_CHS_1_1_COMPGEN(0x00924168, "t_abstract_function_2<void, t_window*, t_combat_action_message>::`RTTI Class Hierarchy Descriptor'")
 
-// confidence:A; rtti-col-pointer; type-name=.?AV?$t_abstract_function_2@XPAVt_window@@Vt_combat_action_message@@@@;vft=4e9654;col=5144f4;td=5b2438;chd=5144e4;offset=0;cdOffset=0;validated-hierarchy; map:54394
-DATA_CHT_1_COMPGEN(0x009144f4, "const t_abstract_function_2<void, t_window*, t_combat_action_message>::`RTTI Complete Object Locator'")
+// confidence:A; rtti-col-pointer; type-name=.?AV?$t_abstract_function_2@XPAVt_window@@Vt_combat_action_message@@@@;vft=4f63b0;col=524178;td=5c9610;chd=524168;offset=0;cdOffset=0;validated-hierarchy; map:54394
+DATA_CHS_1_1_COMPGEN(0x00924178, "const t_abstract_function_2<void, t_window*, t_combat_action_message>::`RTTI Complete Object Locator'")
 
 // === .data (18 symbols) ===
 
-// confidence:A; rtti-type-name; type-name=.?AVt_resurrection_spell@@;td=5b1f28;validated-header; map:59046
-DATA_CHT_1_COMPGEN(0x009b1f28, "t_resurrection_spell `RTTI Type Descriptor'")
+// confidence:A; rtti-type-name; type-name=.?AVt_resurrection_spell@@;td=5c90f8;validated-header; map:59046
+DATA_CHS_1_1_COMPGEN(0x009c90f8, "t_resurrection_spell `RTTI Type Descriptor'")
 
-// confidence:A; rtti-type-name; type-name=.?AVt_rebirth_spell@@;td=5b1fa0;validated-header; map:59047
-DATA_CHT_1_COMPGEN(0x009b1fa0, "t_rebirth_spell `RTTI Type Descriptor'")
+// confidence:A; rtti-type-name; type-name=.?AVt_rebirth_spell@@;td=5c9178;validated-header; map:59047
+DATA_CHS_1_1_COMPGEN(0x009c9178, "t_rebirth_spell `RTTI Type Descriptor'")
 
-// confidence:A; rtti-type-name; type-name=.?AVt_animate_dead@?%C:\Work\game\resurrection_spell.cpp460229584@@;td=5b2028;validated-header; map:59048
-DATA_CHT_1_COMPGEN(0x009b2028, "t_animate_dead `RTTI Type Descriptor'")
+// confidence:A; rtti-type-name; type-name=.?AVt_animate_dead@?%C:\work\game\resurrection_spell.cpp208718542@@;td=5c9200;validated-header; map:59048
+DATA_CHS_1_1_COMPGEN(0x009c9200, "t_animate_dead `RTTI Type Descriptor'")
 
-// confidence:A; rtti-type-name; type-name=.?AVt_sacrifice@?%C:\Work\game\resurrection_spell.cpp460229584@@;td=5b2210;validated-header; map:59049
-DATA_CHT_1_COMPGEN(0x009b2210, "t_sacrifice `RTTI Type Descriptor'")
+// confidence:A; rtti-type-name; type-name=.?AVt_sacrifice@?%C:\work\game\resurrection_spell.cpp208718542@@;td=5c93e8;validated-header; map:59049
+DATA_CHS_1_1_COMPGEN(0x009c93e8, "t_sacrifice `RTTI Type Descriptor'")
 
-// confidence:A; rtti-type-name; type-name=.?AV?$t_spell_factory@Vt_resurrection_spell@@@@;td=5b1ef0;validated-header; map:59050
-DATA_CHT_1_COMPGEN(0x009b1ef0, "t_spell_factory<t_resurrection_spell> `RTTI Type Descriptor'")
+// confidence:A; rtti-type-name; type-name=.?AV?$t_spell_factory@Vt_resurrection_spell@@@@;td=5c90c0;validated-header; map:59050
+DATA_CHS_1_1_COMPGEN(0x009c90c0, "t_spell_factory<t_resurrection_spell> `RTTI Type Descriptor'")
 
-// confidence:A; rtti-type-name; type-name=.?AV?$t_spell_factory@Vt_rebirth_spell@@@@;td=5b1f6c;validated-header; map:59051
-DATA_CHT_1_COMPGEN(0x009b1f6c, "t_spell_factory<t_rebirth_spell> `RTTI Type Descriptor'")
+// confidence:A; rtti-type-name; type-name=.?AV?$t_spell_factory@Vt_rebirth_spell@@@@;td=5c9140;validated-header; map:59051
+DATA_CHS_1_1_COMPGEN(0x009c9140, "t_spell_factory<t_rebirth_spell> `RTTI Type Descriptor'")
 
-// confidence:A; rtti-type-name; type-name=.?AV?$t_spell_factory@Vt_animate_dead@?%C:\Work\game\resurrection_spell.cpp460229584@@@@;td=5b1fc0;validated-header; map:59052
-DATA_CHT_1_COMPGEN(0x009b1fc0, "t_spell_factory<t_animate_dead> `RTTI Type Descriptor'")
+// confidence:A; rtti-type-name; type-name=.?AV?$t_spell_factory@Vt_animate_dead@?%C:\work\game\resurrection_spell.cpp208718542@@@@;td=5c9198;validated-header; map:59052
+DATA_CHS_1_1_COMPGEN(0x009c9198, "t_spell_factory<t_animate_dead> `RTTI Type Descriptor'")
 
-// confidence:A; rtti-type-name; type-name=.?AV?$t_spell_factory@Vt_raise_undead@?%C:\Work\game\resurrection_spell.cpp460229584@@@@;td=5b2088;validated-header; map:59053
-DATA_CHT_1_COMPGEN(0x009b2088, "t_spell_factory<t_raise_undead> `RTTI Type Descriptor'")
+// confidence:A; rtti-type-name; type-name=.?AV?$t_spell_factory@Vt_raise_undead@?%C:\work\game\resurrection_spell.cpp208718542@@@@;td=5c9260;validated-header; map:59053
+DATA_CHS_1_1_COMPGEN(0x009c9260, "t_spell_factory<t_raise_undead> `RTTI Type Descriptor'")
 
-// confidence:A; rtti-type-name; type-name=.?AVt_raise_undead@?%C:\Work\game\resurrection_spell.cpp460229584@@;td=5b2308;validated-header; map:59054
-DATA_CHT_1_COMPGEN(0x009b2308, "t_raise_undead `RTTI Type Descriptor'")
+// confidence:A; rtti-type-name; type-name=.?AVt_raise_undead@?%C:\work\game\resurrection_spell.cpp208718542@@;td=5c94e0;validated-header; map:59054
+DATA_CHS_1_1_COMPGEN(0x009c94e0, "t_raise_undead `RTTI Type Descriptor'")
 
-// confidence:A; rtti-type-name; type-name=.?AV?$t_spell_factory@Vt_acid@?%C:\Work\game\resurrection_spell.cpp460229584@@@@;td=5b2108;validated-header; map:59055
-DATA_CHT_1_COMPGEN(0x009b2108, "t_spell_factory<t_acid> `RTTI Type Descriptor'")
+// confidence:A; rtti-type-name; type-name=.?AV?$t_spell_factory@Vt_acid@?%C:\work\game\resurrection_spell.cpp208718542@@@@;td=5c92e0;validated-header; map:59055
+DATA_CHS_1_1_COMPGEN(0x009c92e0, "t_spell_factory<t_acid> `RTTI Type Descriptor'")
 
-// confidence:A; rtti-type-name; type-name=.?AVt_acid@?%C:\Work\game\resurrection_spell.cpp460229584@@;td=5b2358;validated-header; map:59056
-DATA_CHT_1_COMPGEN(0x009b2358, "t_acid `RTTI Type Descriptor'")
+// confidence:A; rtti-type-name; type-name=.?AVt_acid@?%C:\work\game\resurrection_spell.cpp208718542@@;td=5c9530;validated-header; map:59056
+DATA_CHS_1_1_COMPGEN(0x009c9530, "t_acid `RTTI Type Descriptor'")
 
-// confidence:A; rtti-type-name; type-name=.?AV?$t_spell_factory@Vt_sacrifice@?%C:\Work\game\resurrection_spell.cpp460229584@@@@;td=5b2178;validated-header; map:59057
-DATA_CHT_1_COMPGEN(0x009b2178, "t_spell_factory<t_sacrifice> `RTTI Type Descriptor'")
+// confidence:A; rtti-type-name; type-name=.?AV?$t_spell_factory@Vt_sacrifice@?%C:\work\game\resurrection_spell.cpp208718542@@@@;td=5c9350;validated-header; map:59057
+DATA_CHS_1_1_COMPGEN(0x009c9350, "t_spell_factory<t_sacrifice> `RTTI Type Descriptor'")
 
-// confidence:A; rtti-type-name; type-name=.?AV?$t_bound_handler_1@Vt_resurrection_spell@@V?$t_counted_ptr@Vt_combat_creature@@@@@@;td=5b22a0;validated-header; map:59058
-DATA_CHT_1_COMPGEN(0x009b22a0, "t_bound_handler_1<t_resurrection_spell, t_counted_ptr<t_combat_creature>> `RTTI Type Descriptor'")
+// confidence:A; rtti-type-name; type-name=.?AV?$t_bound_handler_1@Vt_resurrection_spell@@V?$t_counted_ptr@Vt_combat_creature@@@@@@;td=5c9478;validated-header; map:59058
+DATA_CHS_1_1_COMPGEN(0x009c9478, "t_bound_handler_1<t_resurrection_spell, t_counted_ptr<t_combat_creature>> `RTTI Type Descriptor'")
 
-// confidence:A; rtti-type-name; type-name=.?AV?$t_bound_handler_3@Vt_acid@?%C:\Work\game\resurrection_spell.cpp460229584@@V?$t_counted_ptr@Vt_combat_creature@@@@Ut_map_point_2d@@_N@@;td=5b23a0;validated-header; map:59059
-DATA_CHT_1_COMPGEN(0x009b23a0, "t_bound_handler_3<t_acid, t_counted_ptr<t_combat_creature>, t_map_point_2d, bool> `RTTI Type Descriptor'")
+// confidence:A; rtti-type-name; type-name=.?AV?$t_bound_handler_3@Vt_acid@?%C:\work\game\resurrection_spell.cpp208718542@@V?$t_counted_ptr@Vt_combat_creature@@@@Ut_map_point_2d@@_N@@;td=5c9578;validated-header; map:59059
+DATA_CHS_1_1_COMPGEN(0x009c9578, "t_bound_handler_3<t_acid, t_counted_ptr<t_combat_creature>, t_map_point_2d, bool> `RTTI Type Descriptor'")
 
-// confidence:A; rtti-type-name; type-name=.?AV?$t_abstract_function_2@XPAVt_window@@Vt_combat_action_message@@@@;td=5b2438;validated-header; map:59060
-DATA_CHT_1_COMPGEN(0x009b2438, "t_abstract_function_2<void, t_window*, t_combat_action_message> `RTTI Type Descriptor'")
+// confidence:A; rtti-type-name; type-name=.?AV?$t_abstract_function_2@XPAVt_window@@Vt_combat_action_message@@@@;td=5c9610;validated-header; map:59060
+DATA_CHS_1_1_COMPGEN(0x009c9610, "t_abstract_function_2<void, t_window*, t_combat_action_message> `RTTI Type Descriptor'")
 
-// confidence:A; rtti-type-name; type-name=.?AV?$t_handler_base_2@PAVt_window@@Vt_combat_action_message@@@@;td=5b2488;validated-header; map:59061
-DATA_CHT_1_COMPGEN(0x009b2488, "t_handler_base_2<t_window*, t_combat_action_message> `RTTI Type Descriptor'")
+// confidence:A; rtti-type-name; type-name=.?AV?$t_handler_base_2@PAVt_window@@Vt_combat_action_message@@@@;td=5c9660;validated-header; map:59061
+DATA_CHS_1_1_COMPGEN(0x009c9660, "t_handler_base_2<t_window*, t_combat_action_message> `RTTI Type Descriptor'")
 
-// confidence:A; rtti-type-name; type-name=.?AV?$t_bound_handler_2@Vt_sacrifice@?%C:\Work\game\resurrection_spell.cpp460229584@@PAVt_window@@Vt_combat_action_message@@@@;td=5b24d8;validated-header; map:59062
-DATA_CHT_1_COMPGEN(0x009b24d8, "t_bound_handler_2<t_sacrifice, t_window*, t_combat_action_message> `RTTI Type Descriptor'")
+// confidence:A; rtti-type-name; type-name=.?AV?$t_bound_handler_2@Vt_sacrifice@?%C:\work\game\resurrection_spell.cpp208718542@@PAVt_window@@Vt_combat_action_message@@@@;td=5c96b0;validated-header; map:59062
+DATA_CHS_1_1_COMPGEN(0x009c96b0, "t_bound_handler_2<t_sacrifice, t_window*, t_combat_action_message> `RTTI Type Descriptor'")
 
-// confidence:A; rtti-type-name; type-name=.?AV?$t_add_2nd_handler_1@PAVt_window@@Vt_combat_action_message@@@@;td=5b2560;validated-header; map:59063
-DATA_CHT_1_COMPGEN(0x009b2560, "t_add_2nd_handler_1<t_window*, t_combat_action_message> `RTTI Type Descriptor'")
+// confidence:A; rtti-type-name; type-name=.?AV?$t_add_2nd_handler_1@PAVt_window@@Vt_combat_action_message@@@@;td=5c9738;validated-header; map:59063
+DATA_CHS_1_1_COMPGEN(0x009c9738, "t_add_2nd_handler_1<t_window*, t_combat_action_message> `RTTI Type Descriptor'")

@@ -1,29 +1,29 @@
 // skill_button.cpp — generated source carcass, not a buildable reconstruction.
 // Source [B]: inferred .cpp basename from map object; extension not recorded
-// Target: cht-1.x; sha256=e8c0ad0fac9e62bde8764761ec48bce387d0a92f1747eca9c6b79479b1f8d53f
-// Accounted 8/9 (A:0 B:1 C:0); unaccounted 1; skipped std 1.
+// Target: chs-1.1; sha256=749411d9854988cbdf6e4a6d3d9b67fe9bb517cf95c32840e6eb6957bb7f3c18
+// Accounted 8/9 (A:3 B:5 C:0); unaccounted 1; skipped std 1.
 // Debug signatures; arg_N names are synthetic. Bodies and initial values are unavailable.
 // map:N identifies ../symbols.tsv map_id (full signatures, evidence, and address provenance).
-// VA_CHT_1/DATA_CHT_1: absolute VAs; confidence: A/B/C. Pointer-chain evidence uses RVAs.
+// VA_CHS_1_1/DATA_CHS_1_1: absolute VAs; confidence: A/B/C. Pointer-chain evidence uses RVAs.
 
 #include "../va.h"
 
 // === .text (8 symbols) ===
 
-// confidence:D; dyninit-init; owner-conf-B;review-status=unreviewed;classification=D:not-a-best-guess; map:62718; name:B (dyninit; see ledger)
-VA_CHT_1_COMPGEN(0x007bb860, 0x11, STATIC_INIT_DISPATCH, k_skill_frames)
+// confidence:B; dyninit-init; owner-conf-B; map:62718; name:B (dyninit; see ledger)
+VA_CHS_1_1_COMPGEN(0x007c6470, 0x11, STATIC_INIT_DISPATCH, k_skill_frames)
 
-// confidence:D; dyninit-ctor; owner-conf-B;review-status=unreviewed;classification=D:not-a-best-guess; map:62719; name:B (dyninit; see ledger)
-VA_CHT_1_COMPGEN(0x007bb880, 0xd7, STATIC_CTOR, k_skill_frames)
+// confidence:B; dyninit-ctor; owner-conf-B; map:62719; name:B (dyninit; see ledger)
+VA_CHS_1_1_COMPGEN(0x007c6490, 0xd8, STATIC_CTOR, k_skill_frames)
 
 // name:B; dyninit; see ledger; map:62720
-VA_CHT_1_COMPGEN(UNACCOUNTED, UNKNOWN_SIZE, STATIC_ATEXIT, k_skill_frames)
+VA_CHS_1_1_COMPGEN(UNACCOUNTED, UNKNOWN_SIZE, STATIC_ATEXIT, k_skill_frames)
 
-// confidence:D; dyninit-dtor; owner-conf-B;review-status=unreviewed;classification=D:not-a-best-guess; map:62721; name:B (dyninit; see ledger)
-VA_CHT_1_COMPGEN(0x007bb960, 0xa, STATIC_DTOR, k_skill_frames)
+// confidence:B; dyninit-dtor; owner-conf-B; map:62721; name:B (dyninit; see ledger)
+VA_CHS_1_1_COMPGEN(0x007c6570, 0xa, STATIC_DTOR, k_skill_frames)
 
-// confidence:D; align-order; retn,stable;review-status=unreviewed;classification=D:not-a-best-guess; map:37413
-VA_CHT_1(0x007bb970, 0x3ff)
+// confidence:A; read; finds "icon" and "released", builds windows with a t_skill_icon (only when the bool argument is false) and the frame bitmap and sets them as button images; ret 8; map:37413
+VA_CHS_1_1(0x007c6580, 0x3ff)
 void create_skill_button(
     t_button* arg_0,
     t_skill const& arg_1,
@@ -34,8 +34,8 @@ void create_skill_button(
     // Body unavailable.
 }
 
-// confidence:D; align-order; retn,stable;review-status=unreviewed;classification=D:not-a-best-guess; map:37414
-VA_CHT_1(0x007bbd70, 0x5f0)
+// confidence:A; read; finds "icon", "released", "pressed" and "highlighted" in the first bitmap group and name + "_released" etc. in the second, sets the layered windows as button images; the treasure chest calls it; ret 8; map:37414
+VA_CHS_1_1(0x007c6980, 0x5f7)
 void create_frame_button(
     t_button* arg_0,
     t_cached_ptr<t_bitmap_group> const& arg_1,
@@ -46,8 +46,8 @@ void create_frame_button(
     // Body unavailable.
 }
 
-// confidence:D; align-order; retn,stable;review-status=unreviewed;classification=D:not-a-best-guess; map:37415
-VA_CHT_1(0x007bc360, 0x21b)
+// confidence:A; read; finds "icon" and "released", creates one t_skill_icon at the point and a t_bitmap_layer_window frame around it in the window argument, no button; ret 8; map:37415
+VA_CHS_1_1(0x007c6f80, 0x21b)
 void create_framed_skill(
     t_skill const& arg_0,
     t_screen_point const& arg_1,
@@ -58,11 +58,11 @@ void create_framed_skill(
     // Body unavailable.
 }
 
-// confidence:D; dyninit-tinit; owner-conf-B;review-status=unreviewed;classification=D:not-a-best-guess; map:62722; name:B (dyninit; see ledger)
-VA_CHT_1_COMPGEN(0x007bc580, 0x20, STATIC_INIT_DISPATCH, skill_button)
+// confidence:B; dyninit-tinit; owner-conf-B; map:62722; name:B (dyninit; see ledger)
+VA_CHS_1_1_COMPGEN(0x007c71a0, 0x20, STATIC_INIT_DISPATCH, skill_button)
 
 // === .bss (1 symbols) ===
 
 // confidence:B; dyninit-global; owner-conf-B; map:60361
-DATA_CHT_1(0x009f55f4)
+DATA_CHS_1_1(0x00a0bf20)
 t_bitmap_group_cache const k_skill_frames; // Initial value unavailable.

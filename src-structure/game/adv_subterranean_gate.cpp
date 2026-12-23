@@ -1,31 +1,31 @@
 // adv_subterranean_gate.cpp — generated source carcass, not a buildable reconstruction.
 // Source [A]: anonymous-namespace source tag: C:\work\game\adv_subterranean_gate.cpp
-// Target: cht-1.x; sha256=e8c0ad0fac9e62bde8764761ec48bce387d0a92f1747eca9c6b79479b1f8d53f
-// Accounted 69/105 (A:13 B:3 C:0); unaccounted 36; skipped std 57.
+// Target: chs-1.1; sha256=749411d9854988cbdf6e4a6d3d9b67fe9bb517cf95c32840e6eb6957bb7f3c18
+// Accounted 39/105 (A:26 B:11 C:2); unaccounted 66; skipped std 57.
 // Debug signatures; arg_N names are synthetic. Bodies and initial values are unavailable.
 // map:N identifies ../symbols.tsv map_id (full signatures, evidence, and address provenance).
-// VA_CHT_1/DATA_CHT_1: absolute VAs; confidence: A/B/C. Pointer-chain evidence uses RVAs.
+// VA_CHS_1_1/DATA_CHS_1_1: absolute VAs; confidence: A/B/C. Pointer-chain evidence uses RVAs.
 
 #include "../va.h"
 
 // === .text (83 symbols) ===
 
-// confidence:D; dyninit-init; owner-conf-C;review-status=unreviewed;classification=D:not-a-best-guess; map:70786; name:C (dyninit; see ledger)
-VA_CHT_1_COMPGEN(0x00466ae0, 0x15, STATIC_INIT_DISPATCH, "adv_subterranean_gate#1")
+// confidence:C; dyninit-init; owner-conf-C; map:70786; name:C (dyninit; see ledger)
+VA_CHS_1_1_COMPGEN(0x004685a0, 0x15, STATIC_INIT_DISPATCH, "adv_subterranean_gate#1")
 
 // name:C; dyninit; see ledger; map:70787
-VA_CHT_1_COMPGEN(UNACCOUNTED, UNKNOWN_SIZE, STATIC_CTOR, "adv_subterranean_gate#1")
+VA_CHS_1_1_COMPGEN(UNACCOUNTED, UNKNOWN_SIZE, STATIC_CTOR, "adv_subterranean_gate#1")
 
-// confidence:D; dyninit-init; owner-conf-B;review-status=unreviewed;classification=D:not-a-best-guess; map:70788; name:B (dyninit; see ledger)
-VA_CHT_1_COMPGEN(0x00466b00, 0x1c, STATIC_INIT_DISPATCH, g_adv_subterranean_gate_registration)
+// confidence:B; dyninit-init; owner-conf-B; map:70788; name:B (dyninit; see ledger)
+VA_CHS_1_1_COMPGEN(0x004685c0, 0x1c, STATIC_INIT_DISPATCH, g_adv_subterranean_gate_registration)
 
 // name:B; dyninit; see ledger; map:70789
-VA_CHT_1_COMPGEN(UNACCOUNTED, UNKNOWN_SIZE, STATIC_CTOR, g_adv_subterranean_gate_registration)
+VA_CHS_1_1_COMPGEN(UNACCOUNTED, UNKNOWN_SIZE, STATIC_CTOR, g_adv_subterranean_gate_registration)
 
 namespace {
 
 // name:A; map symbol; map:5895
-VA_CHT_1(UNACCOUNTED, UNKNOWN_SIZE)
+VA_CHS_1_1(UNACCOUNTED, UNKNOWN_SIZE)
 int to_gateway_base_save_version(int arg_0)
 {
     // Body unavailable.
@@ -33,22 +33,22 @@ int to_gateway_base_save_version(int arg_0)
 
 } // anonymous namespace
 
-// confidence:D; align-order; retn,stable,vptr;review-status=unreviewed;classification=D:not-a-best-guess; map:5896
-VA_CHT_1(0x00466b20, 0x16f)
+// confidence:A; read; stores the t_gateway_base then the t_adv_subterranean_gate vftables and zeroes the partner gate at +0x58; map:5896
+VA_CHS_1_1(0x004685e0, 0x16f)
 t_adv_subterranean_gate::t_adv_subterranean_gate(std::string const& arg_0)
 {
     // Body unavailable.
 }
 
-// confidence:D; align-order; retn,stable,vptr;review-status=unreviewed;classification=D:not-a-best-guess; map:5897
-VA_CHT_1(0x00466cc0, 0xdb)
+// confidence:A; read; stores the t_adv_subterranean_gate vftables, releases the counted partner at +0x58, then the t_gateway_base string and the bases; map:5897
+VA_CHS_1_1(0x00468780, 0xe4)
 t_adv_subterranean_gate::~t_adv_subterranean_gate()
 {
     // Body unavailable.
 }
 
-// confidence:D; align-order; retn,stable,vslot;review-status=unreviewed;classification=D:not-a-best-guess; map:5898
-VA_CHT_1(0x00466da0, 0x214)
+// confidence:A; read; slot 3 of t_adv_subterranean_gate: "denied" dialog when the partner at +0x58 is null, else "initial" text and t_gateway_base::teleport_army; map:5898
+VA_CHS_1_1(0x00468870, 0x238)
 void t_adv_subterranean_gate::activate_trigger(
     t_army* arg_0,
     t_adv_map_point const& arg_1,
@@ -61,8 +61,8 @@ void t_adv_subterranean_gate::activate_trigger(
 
 namespace {
 
-// confidence:D; align-order; retn,stable;review-status=unreviewed;classification=D:not-a-best-guess; map:5899
-VA_CHT_1(0x00466fc0, 0xdb)
+// confidence:A; read; compares the squared distance at +0, then x and y of the first gate and of the second gate, returns bool "less"; map:5899
+VA_CHS_1_1(0x00468ab0, 0xe1)
 bool operator<(t_gate_pair const& arg_0, t_gate_pair const& arg_1)
 {
     // Body unavailable.
@@ -70,43 +70,43 @@ bool operator<(t_gate_pair const& arg_0, t_gate_pair const& arg_1)
 
 } // anonymous namespace
 
-// confidence:D; align-order; retn,stable;review-status=unreviewed;classification=D:not-a-best-guess; map:5900
-VA_CHT_1(0x004670a0, 0x334)
+// confidence:A; read; pairs every level 0 gate with every level 1 gate of get_subterranean_gates, sorts the vector of 12-byte pairs, links unpaired gates through +0x58; map:5900
+VA_CHS_1_1(0x00468ba0, 0x28a)
 void t_adv_subterranean_gate::calculate_pairs(t_adventure_map* arg_0)
 {
     // Body unavailable.
 }
 
-// confidence:D; align-order; retn,vslot;review-status=unreviewed;classification=D:not-a-best-guess; map:5901
-VA_CHT_1(0x00467490, 0x99)
+// confidence:B; anchor; virtual; map:5901
+VA_CHS_1_1(0x00468fa0, 0x99)
 void t_adv_subterranean_gate::destroy()
 {
     // Body unavailable.
 }
 
 // name:A; map symbol; map:5902
-VA_CHT_1(UNACCOUNTED, UNKNOWN_SIZE)
+VA_CHS_1_1(UNACCOUNTED, UNKNOWN_SIZE)
 int t_adv_subterranean_gate::get_version() const
 {
     // Body unavailable.
 }
 
-// confidence:D; align-order; retn,stable,vslot;review-status=unreviewed;classification=D:not-a-best-guess; map:5903
-VA_CHT_1(0x00467530, 0x22)
+// confidence:A; read; releases the counted pointer +0x58 and zeroes it; slot 21 of t_adv_subterranean_gate, between destroy 68fa0 and place 69070; map:5903
+VA_CHS_1_1(0x00469040, 0x22)
 void t_adv_subterranean_gate::on_adventure_map_destruction()
 {
     // Body unavailable.
 }
 
-// confidence:D; align-order; retn,stable,vslot;review-status=unreviewed;classification=D:not-a-best-guess; map:5904
-VA_CHT_1(0x00467560, 0x2f)
+// confidence:B; anchor; virtual; map:5904
+VA_CHS_1_1(0x00469070, 0x2f)
 void t_adv_subterranean_gate::place(t_adventure_map& arg_0, t_adv_map_point const& arg_1)
 {
     // Body unavailable.
 }
 
-// confidence:D; align-order; retn,stable,vslot;review-status=unreviewed;classification=D:not-a-best-guess; map:5905
-VA_CHT_1(0x00467590, 0x95)
+// confidence:B; anchor; virtual; map:5905
+VA_CHS_1_1(0x004690a0, 0x95)
 void t_adv_subterranean_gate::pathing_destination_query(
     t_adventure_path_point const& arg_0,
     t_adventure_path_finder& arg_1
@@ -115,8 +115,8 @@ void t_adv_subterranean_gate::pathing_destination_query(
     // Body unavailable.
 }
 
-// confidence:D; align-order; retn,stable,vslot;review-status=unreviewed;classification=D:not-a-best-guess; map:5906
-VA_CHT_1(0x00467630, 0x50)
+// confidence:B; anchor; virtual; map:5906
+VA_CHS_1_1(0x00469140, 0x50)
 bool t_adv_subterranean_gate::read(
     std::basic_streambuf<char, std::char_traits<char>>& arg_0,
     t_qualified_adv_object_type const& arg_1,
@@ -126,58 +126,58 @@ bool t_adv_subterranean_gate::read(
     // Body unavailable.
 }
 
-// name:A; map symbol; map:5907
-VA_CHT_1(UNACCOUNTED, UNKNOWN_SIZE)
+// confidence:B; anchor; virtual; map:5907
+VA_CHS_1_1(0x00469190, 0xa1)
 void t_adv_subterranean_gate::read_postplacement(t_adventure_map& arg_0)
 {
     // Body unavailable.
 }
 
-// name:A; map symbol; map:5908
-VA_CHT_1(UNACCOUNTED, UNKNOWN_SIZE)
+// confidence:B; anchor; virtual; map:5908
+VA_CHS_1_1(0x00469240, 0x3f)
 bool t_adv_subterranean_gate::write(std::basic_streambuf<char, std::char_traits<char>>& arg_0) const
 {
     // Body unavailable.
 }
 
-// confidence:D; dyninit-tinit; owner-conf-B;review-status=unreviewed;classification=D:not-a-best-guess; map:70790; name:B (dyninit; see ledger)
-VA_CHT_1(0x00467f60, 0x20)
+// confidence:B; dyninit-tinit; owner-conf-B; map:70790; name:B (dyninit; see ledger)
+VA_CHS_1_1(0x00469ad0, 0x20)
 // adv_subterranean_gate$tinit1
 // Function body not reconstructed; signature retained as a comment.
 
-// confidence:D; dyninit-tinit; owner-conf-C;review-status=unreviewed;classification=D:not-a-best-guess; map:70792; name:B (dyninit; see ledger)
-VA_CHT_1(0x00468270, 0x5c)
+// confidence:C; dyninit-tinit; owner-conf-C; map:70792; name:B (dyninit; see ledger)
+VA_CHS_1_1(0x00469d30, 0x5c)
 // adv_subterranean_gate$tinit2
 // Function body not reconstructed; signature retained as a comment.
 
 // name:B; dyninit; see ledger; map:70793
-VA_CHT_1(UNACCOUNTED, UNKNOWN_SIZE)
+VA_CHS_1_1(UNACCOUNTED, UNKNOWN_SIZE)
 // adv_subterranean_gate$tatexit2
 // Function body not reconstructed; signature retained as a comment.
 
 // name:B; dyninit; see ledger; map:70794
-VA_CHT_1(UNACCOUNTED, UNKNOWN_SIZE)
+VA_CHS_1_1(UNACCOUNTED, UNKNOWN_SIZE)
 // adv_subterranean_gate$tatexit3
 // Function body not reconstructed; signature retained as a comment.
 
 // name:B; dyninit; see ledger; map:70795
-VA_CHT_1(UNACCOUNTED, UNKNOWN_SIZE)
+VA_CHS_1_1(UNACCOUNTED, UNKNOWN_SIZE)
 // adv_subterranean_gate$tatexit4
 // Function body not reconstructed; signature retained as a comment.
 
-// confidence:D; align-band; retn,stable,vslot;review-status=unreviewed;classification=D:not-a-best-guess; map:5909
-VA_CHT_1_COMPGEN(0x00466c90, 0x2d, VECTOR_DELETING_DTOR, t_adv_subterranean_gate)
+// name:A; map symbol; map:5909
+VA_CHS_1_1_COMPGEN(UNACCOUNTED, UNKNOWN_SIZE, VECTOR_DELETING_DTOR, t_adv_subterranean_gate)
 
-// name:A; map symbol; map:5910
-VA_CHT_1_COMPGEN(UNACCOUNTED, UNKNOWN_SIZE, SCALAR_DELETING_DTOR, t_adv_subterranean_gate)
+// confidence:A; read; slot 0 of the three t_adv_subterranean_gate vftables: calls 68780, the virtual bases, and frees on bit 0; shares its body with map 5909; map:5910
+VA_CHS_1_1_COMPGEN(0x00468750, 0x2d, SCALAR_DELETING_DTOR, t_adv_subterranean_gate)
 
-// confidence:D; align-band; retn,stable;review-status=unreviewed;classification=D:not-a-best-guess; map:5911
-VA_CHT_1(0x00467b90, 0x29)
+// name:A; map symbol; map:5911
+VA_CHS_1_1(UNACCOUNTED, UNKNOWN_SIZE)
 // public: void t_adv_subterranean_gate::`vbase dtor'(void)
 // Function body not reconstructed; signature retained as a comment.
 
-// confidence:D; align-band; retn,stable;review-status=unreviewed;classification=D:not-a-best-guess; map:5912
-VA_CHT_1(0x004677b0, 0x20)
+// name:A; map symbol; map:5912
+VA_CHS_1_1(UNACCOUNTED, UNKNOWN_SIZE)
 t_counted_ptr<t_adv_subterranean_gate>::~t_counted_ptr<t_adv_subterranean_gate>()
 {
     // Body unavailable.
@@ -185,8 +185,8 @@ t_counted_ptr<t_adv_subterranean_gate>::~t_counted_ptr<t_adv_subterranean_gate>(
 
 namespace {
 
-// name:A; map symbol; map:5913
-VA_CHT_1(UNACCOUNTED, UNKNOWN_SIZE)
+// confidence:A; read; takes two counted gates by value (ret 8), stores them at +4 and +8 and dx*dx + dy*dy of their positions at +0; map:5913
+VA_CHS_1_1(0x00468e30, 0xf4)
 t_gate_pair::t_gate_pair(
     t_counted_ptr<t_adv_subterranean_gate> arg_0,
     t_counted_ptr<t_adv_subterranean_gate> arg_1
@@ -198,21 +198,21 @@ t_gate_pair::t_gate_pair(
 } // anonymous namespace
 
 // name:A; map symbol; map:5914
-VA_CHT_1(UNACCOUNTED, UNKNOWN_SIZE)
+VA_CHS_1_1(UNACCOUNTED, UNKNOWN_SIZE)
 int distance_squared(t_map_point_2d const& arg_0)
 {
     // Body unavailable.
 }
 
-// confidence:D; align-band; retn,stable;review-status=unreviewed;classification=D:not-a-best-guess; map:5915
-VA_CHT_1(0x00467730, 0x3d)
+// name:A; map symbol; map:5915
+VA_CHS_1_1(UNACCOUNTED, UNKNOWN_SIZE)
 t_adv_map_point operator-(t_adv_map_point const& arg_0, t_level_map_point_2d const& arg_1)
 {
     // Body unavailable.
 }
 
 // name:A; map symbol; map:5916
-VA_CHT_1(UNACCOUNTED, UNKNOWN_SIZE)
+VA_CHS_1_1(UNACCOUNTED, UNKNOWN_SIZE)
 t_adv_map_point& t_adv_map_point::operator-=(t_level_map_point_2d const& arg_0)
 {
     // Body unavailable.
@@ -220,8 +220,8 @@ t_adv_map_point& t_adv_map_point::operator-=(t_level_map_point_2d const& arg_0)
 
 namespace {
 
-// name:A; map symbol; map:5917
-VA_CHT_1(UNACCOUNTED, UNKNOWN_SIZE)
+// confidence:A; read; releases the counted pointers at +8 and +4 of a 12-byte element; destroys t_gate_pair elements and locals of _Sort_0 and calculate_pairs; map:5917
+VA_CHS_1_1(0x00468f30, 0x69)
 t_gate_pair::~t_gate_pair()
 {
     // Body unavailable.
@@ -230,21 +230,21 @@ t_gate_pair::~t_gate_pair()
 } // anonymous namespace
 
 // name:A; map symbol; map:5918
-VA_CHT_1(UNACCOUNTED, UNKNOWN_SIZE)
+VA_CHS_1_1(UNACCOUNTED, UNKNOWN_SIZE)
 unsigned int t_adventure_object::get_global_id() const
 {
     // Body unavailable.
 }
 
-// confidence:D; align-band; retn,stable;review-status=unreviewed;classification=D:not-a-best-guess; map:5919
-VA_CHT_1(0x00467aa0, 0x68)
+// confidence:A; read; returns 0 for a zero id passed by value, else finds it in the map at t_adventure_map+0x228 and returns the object at node+0x10, or 0 at the end; get_adventure_object_with_gid (9443) would dereference its argument; map:5919
+VA_CHS_1_1(0x0078fc90, 0x6e)
 t_adventure_object* t_adventure_map::get_object_by_global_id(unsigned int arg_0)
 {
     // Body unavailable.
 }
 
 // name:A; map symbol; map:5960
-VA_CHT_1(UNACCOUNTED, UNKNOWN_SIZE)
+VA_CHS_1_1(UNACCOUNTED, UNKNOWN_SIZE)
 t_counted_ptr<t_adv_subterranean_gate>::t_counted_ptr<t_adv_subterranean_gate>(
     t_counted_ptr<t_adv_subterranean_gate> const& arg_0
 )
@@ -253,28 +253,28 @@ t_counted_ptr<t_adv_subterranean_gate>::t_counted_ptr<t_adv_subterranean_gate>(
 }
 
 // name:A; map symbol; map:5961
-VA_CHT_1(UNACCOUNTED, UNKNOWN_SIZE)
+VA_CHS_1_1(UNACCOUNTED, UNKNOWN_SIZE)
 t_counted_ptr<t_adv_subterranean_gate>::t_counted_ptr<t_adv_subterranean_gate>(t_adv_subterranean_gate* arg_0)
 {
     // Body unavailable.
 }
 
 // name:A; map symbol; map:5962
-VA_CHT_1(UNACCOUNTED, UNKNOWN_SIZE)
+VA_CHS_1_1(UNACCOUNTED, UNKNOWN_SIZE)
 t_counted_ptr<t_adv_subterranean_gate>::t_counted_ptr<t_adv_subterranean_gate>()
 {
     // Body unavailable.
 }
 
 // name:A; map symbol; map:5963
-VA_CHT_1(UNACCOUNTED, UNKNOWN_SIZE)
+VA_CHS_1_1(UNACCOUNTED, UNKNOWN_SIZE)
 t_adv_subterranean_gate* t_counted_ptr<t_adv_subterranean_gate>::get() const
 {
     // Body unavailable.
 }
 
 // name:A; map symbol; map:5964
-VA_CHT_1(UNACCOUNTED, UNKNOWN_SIZE)
+VA_CHS_1_1(UNACCOUNTED, UNKNOWN_SIZE)
 t_counted_ptr<t_adv_subterranean_gate>& t_counted_ptr<t_adv_subterranean_gate>::operator=(
     t_counted_ptr<t_adv_subterranean_gate> const& arg_0
 )
@@ -283,7 +283,7 @@ t_counted_ptr<t_adv_subterranean_gate>& t_counted_ptr<t_adv_subterranean_gate>::
 }
 
 // name:A; map symbol; map:5965
-VA_CHT_1(UNACCOUNTED, UNKNOWN_SIZE)
+VA_CHS_1_1(UNACCOUNTED, UNKNOWN_SIZE)
 t_counted_ptr<t_adv_subterranean_gate>& t_counted_ptr<t_adv_subterranean_gate>::operator=(
     t_adv_subterranean_gate* arg_0
 )
@@ -292,28 +292,28 @@ t_counted_ptr<t_adv_subterranean_gate>& t_counted_ptr<t_adv_subterranean_gate>::
 }
 
 // name:A; map symbol; map:5966
-VA_CHT_1(UNACCOUNTED, UNKNOWN_SIZE)
+VA_CHS_1_1(UNACCOUNTED, UNKNOWN_SIZE)
 t_adv_subterranean_gate* t_counted_ptr<t_adv_subterranean_gate>::operator->() const
 {
     // Body unavailable.
 }
 
 // name:A; map symbol; map:5967
-VA_CHT_1(UNACCOUNTED, UNKNOWN_SIZE)
+VA_CHS_1_1(UNACCOUNTED, UNKNOWN_SIZE)
 t_adv_subterranean_gate& t_counted_ptr<t_adv_subterranean_gate>::operator*() const
 {
     // Body unavailable.
 }
 
 // name:A; map symbol; map:5968
-VA_CHT_1(UNACCOUNTED, UNKNOWN_SIZE)
+VA_CHS_1_1(UNACCOUNTED, UNKNOWN_SIZE)
 t_adventure_object* t_counted_ptr<t_adventure_object>::operator t_adventure_object*() const
 {
     // Body unavailable.
 }
 
 // name:A; map symbol; map:5969
-VA_CHT_1(UNACCOUNTED, UNKNOWN_SIZE)
+VA_CHS_1_1(UNACCOUNTED, UNKNOWN_SIZE)
 t_object_registration<t_adv_subterranean_gate>::t_object_registration<t_adv_subterranean_gate>(
     t_adv_object_type arg_0
 )
@@ -322,21 +322,21 @@ t_object_registration<t_adv_subterranean_gate>::t_object_registration<t_adv_subt
 }
 
 // name:A; map symbol; map:5970
-VA_CHT_1(UNACCOUNTED, UNKNOWN_SIZE)
+VA_CHS_1_1(UNACCOUNTED, UNKNOWN_SIZE)
 unsigned int square(unsigned int const& arg_0)
 {
     // Body unavailable.
 }
 
 // name:A; map symbol; map:5977
-VA_CHT_1(UNACCOUNTED, UNKNOWN_SIZE)
+VA_CHS_1_1(UNACCOUNTED, UNKNOWN_SIZE)
 t_object_factory<t_adv_subterranean_gate>::t_object_factory<t_adv_subterranean_gate>()
 {
     // Body unavailable.
 }
 
-// confidence:A; align-band; retn,stable,vslot;vftable-certificate=67a30:5978;class=t_object_factory<class t_adv_subterranean_gate>;proof=unique-hierarchy-method-and-slot-cleanup;cleanup=8;checked-rtti-and-raw-slots;vft=4d2074,col=4f8e58,offset=0,slot=0,entry=67a30; map:5978
-VA_CHT_1(0x00467a30, 0x62)
+// confidence:A; read; slot 0 of t_object_factory<t_adv_subterranean_gate>: news 0x70 bytes and calls the t_adv_subterranean_gate ctor; map:5978
+VA_CHS_1_1(0x004695e0, 0x62)
 t_stationary_adventure_object* t_object_factory<t_adv_subterranean_gate>::create(
     std::string const& arg_0,
     t_qualified_adv_object_type const& arg_1
@@ -347,15 +347,15 @@ t_stationary_adventure_object* t_object_factory<t_adv_subterranean_gate>::create
 
 namespace {
 
-// confidence:D; align-band; retn,stable;review-status=unreviewed;classification=D:not-a-best-guess; map:5979
-VA_CHT_1(0x004673e0, 0x37)
+// confidence:A; read; t_gate_pair::operator=: copies the distance and reassigns the counted pointers at +4 and +8 releasing the old ones; ret 4 with one reference and no loop; map:5979
+VA_CHS_1_1(0x00469a40, 0x5b)
 t_gate_pair& t_gate_pair::operator=(t_gate_pair const& arg_0)
 {
     // Body unavailable.
 }
 
-// confidence:D; align-band; retn;review-status=unreviewed;classification=D:not-a-best-guess; map:5980
-VA_CHT_1(0x00467ed0, 0x5b)
+// confidence:A; read; t_gate_pair copy ctor: copies three dwords, adds a reference to both pointers, returns this; makes the by-value arguments of _Median; map:5980
+VA_CHS_1_1(0x00469aa0, 0x2d)
 t_gate_pair::t_gate_pair(t_gate_pair const& arg_0)
 {
     // Body unavailable.
@@ -364,245 +364,245 @@ t_gate_pair::t_gate_pair(t_gate_pair const& arg_0)
 } // anonymous namespace
 
 // name:A; map symbol; map:5981
-VA_CHT_1_COMPGEN(UNACCOUNTED, UNKNOWN_SIZE, SCALAR_DELETING_DTOR, t_gate_pair)
+VA_CHS_1_1_COMPGEN(UNACCOUNTED, UNKNOWN_SIZE, SCALAR_DELETING_DTOR, t_gate_pair)
 
 // name:A; map symbol; map:5992
-VA_CHT_1_COMPGEN(UNACCOUNTED, UNKNOWN_SIZE, VECTOR_DELETING_DTOR, t_adv_subterranean_gate)
+VA_CHS_1_1_COMPGEN(UNACCOUNTED, UNKNOWN_SIZE, VECTOR_DELETING_DTOR, t_adv_subterranean_gate)
 
-// confidence:D; align-order; stable;review-status=unreviewed;classification=D:not-a-best-guess; map:5993
-VA_CHT_1_COMPGEN(0x004687c0, 0x8, VECTOR_DELETING_DTOR, t_adv_subterranean_gate)
+// name:A; map symbol; map:5993
+VA_CHS_1_1_COMPGEN(UNACCOUNTED, UNKNOWN_SIZE, VECTOR_DELETING_DTOR, t_adv_subterranean_gate)
 
-// confidence:D; align-order; stable;review-status=unreviewed;classification=D:not-a-best-guess; map:5994
-VA_CHT_1(0x004687d0, 0xb)
+// name:A; map symbol; map:5994
+VA_CHS_1_1(UNACCOUNTED, UNKNOWN_SIZE)
 // [thunk]: public: virtual void t_abstract_stationary_adv_object::accept`vtordisp{-4, 24}'(t_abstract_adv_object_visitor&) const
 // Function body not reconstructed; signature retained as a comment.
 
-// confidence:D; align-order; stable;review-status=unreviewed;classification=D:not-a-best-guess; map:5995
-VA_CHT_1(0x004687e0, 0xb)
+// name:A; map symbol; map:5995
+VA_CHS_1_1(UNACCOUNTED, UNKNOWN_SIZE)
 // [thunk]: public: virtual void t_abstract_stationary_adv_object::accept`vtordisp{-4, 24}'(t_abstract_adv_object_visitor&)
 // Function body not reconstructed; signature retained as a comment.
 
-// confidence:D; align-order; stable;review-status=unreviewed;classification=D:not-a-best-guess; map:5996
-VA_CHT_1(0x004687f0, 0xb)
+// name:A; map symbol; map:5996
+VA_CHS_1_1(UNACCOUNTED, UNKNOWN_SIZE)
 // [thunk]: public: virtual bool t_abstract_stationary_adv_object::animates`vtordisp{-4, 24}'(void) const
 // Function body not reconstructed; signature retained as a comment.
 
-// confidence:D; align-order; stable;review-status=unreviewed;classification=D:not-a-best-guess; map:5997
-VA_CHT_1(0x00468800, 0xb)
+// name:A; map symbol; map:5997
+VA_CHS_1_1(UNACCOUNTED, UNKNOWN_SIZE)
 // [thunk]: public: virtual std::auto_ptr<t_abstract_adv_object> t_adventure_object::clone`adjustor{32}'(void) const
 // Function body not reconstructed; signature retained as a comment.
 
-// confidence:D; align-order; stable;review-status=unreviewed;classification=D:not-a-best-guess; map:5998
-VA_CHT_1(0x00468810, 0x8)
+// name:A; map symbol; map:5998
+VA_CHS_1_1(UNACCOUNTED, UNKNOWN_SIZE)
 // [thunk]: public: virtual void t_abstract_stationary_adv_object::draw_shadow_to`vtordisp{-4, 24}'(unsigned long, t_abstract_bitmap<unsigned short>&, t_screen_point const&) const
 // Function body not reconstructed; signature retained as a comment.
 
-// confidence:D; align-order; stable;review-status=unreviewed;classification=D:not-a-best-guess; map:5999
-VA_CHT_1(0x00468820, 0xb)
+// name:A; map symbol; map:5999
+VA_CHS_1_1(UNACCOUNTED, UNKNOWN_SIZE)
 // [thunk]: public: virtual void t_abstract_stationary_adv_object::draw_shadow_to`vtordisp{-4, 24}'(unsigned long, t_screen_rect const&, t_abstract_bitmap<unsigned short>&, t_screen_point const&) const
 // Function body not reconstructed; signature retained as a comment.
 
-// confidence:D; align-order; stable;review-status=unreviewed;classification=D:not-a-best-guess; map:6000
-VA_CHT_1(0x00468830, 0xb)
+// name:A; map symbol; map:6000
+VA_CHS_1_1(UNACCOUNTED, UNKNOWN_SIZE)
 // [thunk]: public: virtual void t_abstract_stationary_adv_object::draw_subimage_to`vtordisp{-4, 24}'(int, unsigned long, t_abstract_bitmap<unsigned short>&, t_screen_point const&) const
 // Function body not reconstructed; signature retained as a comment.
 
-// confidence:D; align-order; stable;review-status=unreviewed;classification=D:not-a-best-guess; map:6001
-VA_CHT_1(0x00468840, 0xb)
+// name:A; map symbol; map:6001
+VA_CHS_1_1(UNACCOUNTED, UNKNOWN_SIZE)
 // [thunk]: public: virtual void t_abstract_stationary_adv_object::draw_subimage_to`vtordisp{-4, 24}'(int, unsigned long, t_screen_rect const&, t_abstract_bitmap<unsigned short>&, t_screen_point const&, int) const
 // Function body not reconstructed; signature retained as a comment.
 
-// confidence:D; align-order; stable;review-status=unreviewed;classification=D:not-a-best-guess; map:6002
-VA_CHT_1(0x00468850, 0xb)
+// name:A; map symbol; map:6002
+VA_CHS_1_1(UNACCOUNTED, UNKNOWN_SIZE)
 // [thunk]: public: virtual void t_abstract_stationary_adv_object::draw_to`vtordisp{-4, 24}'(unsigned long, t_abstract_bitmap<unsigned short>&, t_screen_point const&) const
 // Function body not reconstructed; signature retained as a comment.
 
-// confidence:D; align-order; stable;review-status=unreviewed;classification=D:not-a-best-guess; map:6003
-VA_CHT_1(0x00468860, 0xb)
+// name:A; map symbol; map:6003
+VA_CHS_1_1(UNACCOUNTED, UNKNOWN_SIZE)
 // [thunk]: public: virtual void t_abstract_stationary_adv_object::draw_to`vtordisp{-4, 24}'(unsigned long, t_screen_rect const&, t_abstract_bitmap<unsigned short>&, t_screen_point const&) const
 // Function body not reconstructed; signature retained as a comment.
 
-// confidence:D; align-order; stable;review-status=unreviewed;classification=D:not-a-best-guess; map:6004
-VA_CHT_1(0x00468870, 0xb)
+// name:A; map symbol; map:6004
+VA_CHS_1_1(UNACCOUNTED, UNKNOWN_SIZE)
 // [thunk]: public: virtual t_footprint const& t_abstract_stationary_adv_object::get_footprint`vtordisp{-4, 24}'(void) const
 // Function body not reconstructed; signature retained as a comment.
 
-// confidence:D; align-order; stable;review-status=unreviewed;classification=D:not-a-best-guess; map:6005
-VA_CHT_1(0x00468880, 0xb)
+// name:A; map symbol; map:6005
+VA_CHS_1_1(UNACCOUNTED, UNKNOWN_SIZE)
 // [thunk]: public: virtual t_screen_rect t_abstract_stationary_adv_object::get_rect`vtordisp{-4, 24}'(unsigned long) const
 // Function body not reconstructed; signature retained as a comment.
 
-// confidence:D; align-order; stable;review-status=unreviewed;classification=D:not-a-best-guess; map:6006
-VA_CHT_1(0x00468890, 0xb)
+// name:A; map symbol; map:6006
+VA_CHS_1_1(UNACCOUNTED, UNKNOWN_SIZE)
 // [thunk]: public: virtual t_screen_rect t_abstract_stationary_adv_object::get_rect`vtordisp{-4, 24}'(void) const
 // Function body not reconstructed; signature retained as a comment.
 
-// confidence:D; align-order; stable;review-status=unreviewed;classification=D:not-a-best-guess; map:6007
-VA_CHT_1(0x004688a0, 0xb)
+// name:A; map symbol; map:6007
+VA_CHS_1_1(UNACCOUNTED, UNKNOWN_SIZE)
 // [thunk]: public: virtual t_screen_rect t_abstract_stationary_adv_object::get_shadow_rect`vtordisp{-4, 24}'(unsigned long) const
 // Function body not reconstructed; signature retained as a comment.
 
-// confidence:D; align-order; stable;review-status=unreviewed;classification=D:not-a-best-guess; map:6008
-VA_CHT_1(0x004688b0, 0xb)
+// name:A; map symbol; map:6008
+VA_CHS_1_1(UNACCOUNTED, UNKNOWN_SIZE)
 // [thunk]: public: virtual t_screen_rect t_abstract_stationary_adv_object::get_shadow_rect`vtordisp{-4, 24}'(void) const
 // Function body not reconstructed; signature retained as a comment.
 
-// confidence:D; align-order; stable;review-status=unreviewed;classification=D:not-a-best-guess; map:6009
-VA_CHT_1(0x004688c0, 0xb)
+// name:A; map symbol; map:6009
+VA_CHS_1_1(UNACCOUNTED, UNKNOWN_SIZE)
 // [thunk]: public: virtual int t_abstract_stationary_adv_object::get_subimage_count`vtordisp{-4, 24}'(void) const
 // Function body not reconstructed; signature retained as a comment.
 
-// confidence:D; align-order; stable;review-status=unreviewed;classification=D:not-a-best-guess; map:6010
-VA_CHT_1(0x004688d0, 0xb)
+// name:A; map symbol; map:6010
+VA_CHS_1_1(UNACCOUNTED, UNKNOWN_SIZE)
 // [thunk]: public: virtual int t_stationary_adventure_object::get_subimage_depth_offset`vtordisp{-4, 24}'(int) const
 // Function body not reconstructed; signature retained as a comment.
 
-// confidence:D; align-order; stable;review-status=unreviewed;classification=D:not-a-best-guess; map:6011
-VA_CHT_1(0x004688e0, 0xb)
+// name:A; map symbol; map:6011
+VA_CHS_1_1(UNACCOUNTED, UNKNOWN_SIZE)
 // [thunk]: public: virtual t_screen_rect t_abstract_stationary_adv_object::get_subimage_rect`vtordisp{-4, 24}'(int, unsigned long) const
 // Function body not reconstructed; signature retained as a comment.
 
-// confidence:D; align-order; stable;review-status=unreviewed;classification=D:not-a-best-guess; map:6012
-VA_CHT_1(0x004688f0, 0xb)
+// name:A; map symbol; map:6012
+VA_CHS_1_1(UNACCOUNTED, UNKNOWN_SIZE)
 // [thunk]: public: virtual t_screen_rect t_abstract_stationary_adv_object::get_subimage_rect`vtordisp{-4, 24}'(int) const
 // Function body not reconstructed; signature retained as a comment.
 
-// confidence:D; align-order; stable;review-status=unreviewed;classification=D:not-a-best-guess; map:6013
-VA_CHT_1(0x00468900, 0xb)
+// name:A; map symbol; map:6013
+VA_CHS_1_1(UNACCOUNTED, UNKNOWN_SIZE)
 // [thunk]: public: virtual bool t_abstract_stationary_adv_object::hit_test`vtordisp{-4, 24}'(unsigned long, t_screen_point const&) const
 // Function body not reconstructed; signature retained as a comment.
 
-// confidence:D; align-order; stable;review-status=unreviewed;classification=D:not-a-best-guess; map:6014
-VA_CHT_1(0x00468910, 0xb)
+// name:A; map symbol; map:6014
+VA_CHS_1_1(UNACCOUNTED, UNKNOWN_SIZE)
 // [thunk]: public: virtual bool t_abstract_stationary_adv_object::is_decorative`vtordisp{-4, 24}'(void) const
 // Function body not reconstructed; signature retained as a comment.
 
-// confidence:D; align-order; stable;review-status=unreviewed;classification=D:not-a-best-guess; map:6015
-VA_CHT_1(0x00468920, 0xb)
+// name:A; map symbol; map:6015
+VA_CHS_1_1(UNACCOUNTED, UNKNOWN_SIZE)
 // [thunk]: public: virtual bool t_abstract_stationary_adv_object::needs_redrawing`vtordisp{-4, 24}'(unsigned long, unsigned long) const
 // Function body not reconstructed; signature retained as a comment.
 
-// confidence:D; align-order; stable;review-status=unreviewed;classification=D:not-a-best-guess; map:6016
-VA_CHT_1(0x00468930, 0xb)
+// name:A; map symbol; map:6016
+VA_CHS_1_1(UNACCOUNTED, UNKNOWN_SIZE)
 // [thunk]: public: virtual bool t_abstract_stationary_adv_object::subimage_animates`vtordisp{-4, 24}'(int) const
 // Function body not reconstructed; signature retained as a comment.
 
-// confidence:D; align-order; stable;review-status=unreviewed;classification=D:not-a-best-guess; map:6017
-VA_CHT_1(0x00468940, 0xb)
+// name:A; map symbol; map:6017
+VA_CHS_1_1(UNACCOUNTED, UNKNOWN_SIZE)
 // [thunk]: public: virtual bool t_abstract_stationary_adv_object::subimage_is_underlay`vtordisp{-4, 24}'(int) const
 // Function body not reconstructed; signature retained as a comment.
 
-// confidence:D; align-order; stable;review-status=unreviewed;classification=D:not-a-best-guess; map:6018
-VA_CHT_1(0x00468950, 0xb)
+// name:A; map symbol; map:6018
+VA_CHS_1_1(UNACCOUNTED, UNKNOWN_SIZE)
 // [thunk]: public: virtual bool t_abstract_stationary_adv_object::subimage_needs_redrawing`vtordisp{-4, 24}'(int, unsigned long, unsigned long) const
 // Function body not reconstructed; signature retained as a comment.
 
-// confidence:D; align-order; stable;review-status=unreviewed;classification=D:not-a-best-guess; map:6019
-VA_CHT_1(0x00468960, 0xb)
+// confidence:A; thunk; adjusts this by 0x20 and jumps to e9020; map:6019
+VA_CHS_1_1(0x0046a2a0, 0x8)
 // [thunk]: public: virtual bool t_adventure_object::uses_bridge_heights`adjustor{32}'(void) const
 // Function body not reconstructed; signature retained as a comment.
 
-// confidence:D; align-order; stable;review-status=unreviewed;classification=D:not-a-best-guess; map:6020
-VA_CHT_1(0x00468970, 0x8)
+// name:A; map symbol; map:6020
+VA_CHS_1_1(UNACCOUNTED, UNKNOWN_SIZE)
 // [thunk]: public: virtual t_adventure_ai const* t_adventure_object::get_ai`vtordisp{-4, 32}'(void) const
 // Function body not reconstructed; signature retained as a comment.
 
-// confidence:D; align-order; stable;review-status=unreviewed;classification=D:not-a-best-guess; map:6021
-VA_CHT_1(0x00468980, 0xb)
+// name:A; map symbol; map:6021
+VA_CHS_1_1(UNACCOUNTED, UNKNOWN_SIZE)
 // [thunk]: public: virtual t_adventure_frame* t_adventure_object::get_adventure_frame`vtordisp{-4, 32}'(void) const
 // Function body not reconstructed; signature retained as a comment.
 
-// confidence:D; align-order; stable;review-status=unreviewed;classification=D:not-a-best-guess; map:6022
-VA_CHT_1(0x00468990, 0xb)
+// name:A; map symbol; map:6022
+VA_CHS_1_1(UNACCOUNTED, UNKNOWN_SIZE)
 // [thunk]: public: virtual t_adventure_object* t_adventure_object::get_adventure_object`vtordisp{-4, 32}'(void)
 // Function body not reconstructed; signature retained as a comment.
 
-// confidence:D; align-order; stable;review-status=unreviewed;classification=D:not-a-best-guess; map:6023
-VA_CHT_1(0x004689a0, 0xb)
+// name:A; map symbol; map:6023
+VA_CHS_1_1(UNACCOUNTED, UNKNOWN_SIZE)
 // [thunk]: public: virtual t_adventure_map* t_adventure_object::get_map`vtordisp{-4, 32}'(void) const
 // Function body not reconstructed; signature retained as a comment.
 
-// confidence:D; align-order; stable;review-status=unreviewed;classification=D:not-a-best-guess; map:6024
-VA_CHT_1(0x004689b0, 0xb)
+// name:A; map symbol; map:6024
+VA_CHS_1_1(UNACCOUNTED, UNKNOWN_SIZE)
 // [thunk]: public: virtual t_adv_map_point t_adventure_object::get_position`vtordisp{-4, 32}'(void) const
 // Function body not reconstructed; signature retained as a comment.
 
 // === .rdata (7 symbols) ===
 
 // name:A; map symbol; map:43027
-DATA_CHT_1_COMPGEN(UNACCOUNTED, "const t_adv_subterranean_gate::`vftable'{for `t_adv_object_map_info'}")
+DATA_CHS_1_1_COMPGEN(UNACCOUNTED, "const t_adv_subterranean_gate::`vftable'{for `t_adv_object_map_info'}")
 
 // confidence:A; rtti-name; map:43028
-DATA_CHT_1_COMPGEN(0x008d207c, "const t_adv_subterranean_gate::`vftable'")
+DATA_CHS_1_1_COMPGEN(0x008df014, "const t_adv_subterranean_gate::`vftable'")
 
 // confidence:B; rtti-order; map:43029
-DATA_CHT_1_COMPGEN(0x008d213c, "const t_adv_subterranean_gate::`vftable'{for `t_adventure_object_memory_cache_refrence'}")
+DATA_CHS_1_1_COMPGEN(0x008df0d4, "const t_adv_subterranean_gate::`vftable'{for `t_adventure_object_memory_cache_refrence'}")
 
 // confidence:B; rtti-order; map:43030
-DATA_CHT_1_COMPGEN(0x008d2144, "const t_adv_subterranean_gate::`vftable'{for `t_counted_object'}")
+DATA_CHS_1_1_COMPGEN(0x008df0dc, "const t_adv_subterranean_gate::`vftable'{for `t_counted_object'}")
 
 // name:A; map symbol; map:43031
-DATA_CHT_1_COMPGEN(UNACCOUNTED, "const t_adv_subterranean_gate::`vbtable'{for `t_adventure_object'}")
+DATA_CHS_1_1_COMPGEN(UNACCOUNTED, "const t_adv_subterranean_gate::`vbtable'{for `t_adventure_object'}")
 
 // name:A; map symbol; map:43032
-DATA_CHT_1_COMPGEN(UNACCOUNTED, "const t_adv_subterranean_gate::`vbtable'{for `t_abstract_stationary_adv_object'}")
+DATA_CHS_1_1_COMPGEN(UNACCOUNTED, "const t_adv_subterranean_gate::`vbtable'{for `t_abstract_stationary_adv_object'}")
 
 // confidence:A; rtti-name; map:43033
-DATA_CHT_1_COMPGEN(0x008d2074, "const t_object_factory<t_adv_subterranean_gate>::`vftable'")
+DATA_CHS_1_1_COMPGEN(0x008df00c, "const t_object_factory<t_adv_subterranean_gate>::`vftable'")
 
 // === .rdata$r (11 symbols) ===
 
 // name:A; map symbol; map:48359
-DATA_CHT_1_COMPGEN(UNACCOUNTED, "const t_adv_subterranean_gate::`RTTI Complete Object Locator'{for `t_adv_object_map_info'}")
+DATA_CHS_1_1_COMPGEN(UNACCOUNTED, "const t_adv_subterranean_gate::`RTTI Complete Object Locator'{for `t_adv_object_map_info'}")
 
-// confidence:A; rtti-col-pointer; type-name=.?AVt_adv_subterranean_gate@@;vft=4d207c;col=4f8efc;td=58acb0;chd=4f8eec;offset=108;cdOffset=0;validated-hierarchy; map:48360
-DATA_CHT_1_COMPGEN(0x008f8efc, "const t_adv_subterranean_gate::`RTTI Complete Object Locator'")
+// confidence:A; rtti-col-pointer; type-name=.?AVt_adv_subterranean_gate@@;vft=4df014;col=5062f8;td=5a3e20;chd=506388;offset=108;cdOffset=0;validated-hierarchy; map:48360
+DATA_CHS_1_1_COMPGEN(0x009062f8, "const t_adv_subterranean_gate::`RTTI Complete Object Locator'")
 
 // name:A; map symbol; map:48361
-DATA_CHT_1_COMPGEN(UNACCOUNTED, "const t_adv_subterranean_gate::`RTTI Complete Object Locator'{for `t_adventure_object_memory_cache_refrence'}")
+DATA_CHS_1_1_COMPGEN(UNACCOUNTED, "const t_adv_subterranean_gate::`RTTI Complete Object Locator'{for `t_adventure_object_memory_cache_refrence'}")
 
-// confidence:A; rtti-base-descriptor; type-name=.?AVt_adv_subterranean_gate@@;bcd=4f8ea8;pmd=0,-1,0;attributes=0;validated-hierarchy-link; map:48362
-DATA_CHT_1_COMPGEN(0x008f8ea8, "t_adv_subterranean_gate::`RTTI Base Class Descriptor at (0, -1, 0, 0)'")
+// confidence:A; rtti-base-descriptor; type-name=.?AVt_adv_subterranean_gate@@;bcd=506340;pmd=0,-1,0;attributes=0;validated-hierarchy-link; map:48362
+DATA_CHS_1_1_COMPGEN(0x00906340, "t_adv_subterranean_gate::`RTTI Base Class Descriptor at (0, -1, 0, 0)'")
 
-// confidence:A; rtti-base-array-pointer; type-name=.?AVt_adv_subterranean_gate@@;vft=4d207c;col=4f8efc;td=58acb0;chd=4f8eec;offset=108;cdOffset=0;validated-hierarchy; map:48363
-DATA_CHT_1_COMPGEN(0x008f8ec0, "t_adv_subterranean_gate::`RTTI Base Class Array'")
+// confidence:A; rtti-base-array-pointer; type-name=.?AVt_adv_subterranean_gate@@;vft=4df014;col=5062f8;td=5a3e20;chd=506388;offset=108;cdOffset=0;validated-hierarchy; map:48363
+DATA_CHS_1_1_COMPGEN(0x00906358, "t_adv_subterranean_gate::`RTTI Base Class Array'")
 
-// confidence:A; rtti-hierarchy-pointer; type-name=.?AVt_adv_subterranean_gate@@;vft=4d207c;col=4f8efc;td=58acb0;chd=4f8eec;offset=108;cdOffset=0;validated-hierarchy; map:48364
-DATA_CHT_1_COMPGEN(0x008f8eec, "t_adv_subterranean_gate::`RTTI Class Hierarchy Descriptor'")
+// confidence:A; rtti-hierarchy-pointer; type-name=.?AVt_adv_subterranean_gate@@;vft=4df014;col=5062f8;td=5a3e20;chd=506388;offset=108;cdOffset=0;validated-hierarchy; map:48364
+DATA_CHS_1_1_COMPGEN(0x00906388, "t_adv_subterranean_gate::`RTTI Class Hierarchy Descriptor'")
 
 // name:A; map symbol; map:48365
-DATA_CHT_1_COMPGEN(UNACCOUNTED, "const t_adv_subterranean_gate::`RTTI Complete Object Locator'{for `t_counted_object'}")
+DATA_CHS_1_1_COMPGEN(UNACCOUNTED, "const t_adv_subterranean_gate::`RTTI Complete Object Locator'{for `t_counted_object'}")
 
-// confidence:A; rtti-base-descriptor; type-name=.?AV?$t_object_factory@Vt_adv_subterranean_gate@@@@;bcd=4f8e24;pmd=0,-1,0;attributes=0;validated-hierarchy-link; map:48366
-DATA_CHT_1_COMPGEN(0x008f8e24, "t_object_factory<t_adv_subterranean_gate>::`RTTI Base Class Descriptor at (0, -1, 0, 0)'")
+// confidence:A; rtti-base-descriptor; type-name=.?AV?$t_object_factory@Vt_adv_subterranean_gate@@@@;bcd=5062a8;pmd=0,-1,0;attributes=0;validated-hierarchy-link; map:48366
+DATA_CHS_1_1_COMPGEN(0x009062a8, "t_object_factory<t_adv_subterranean_gate>::`RTTI Base Class Descriptor at (0, -1, 0, 0)'")
 
-// confidence:A; rtti-base-array-pointer; type-name=.?AV?$t_object_factory@Vt_adv_subterranean_gate@@@@;vft=4d2074;col=4f8e58;td=58ac74;chd=4f8e48;offset=0;cdOffset=0;validated-hierarchy; map:48367
-DATA_CHT_1_COMPGEN(0x008f8e3c, "t_object_factory<t_adv_subterranean_gate>::`RTTI Base Class Array'")
+// confidence:A; rtti-base-array-pointer; type-name=.?AV?$t_object_factory@Vt_adv_subterranean_gate@@@@;vft=4df00c;col=5062e0;td=5a3de0;chd=5062d0;offset=0;cdOffset=0;validated-hierarchy; map:48367
+DATA_CHS_1_1_COMPGEN(0x009062c0, "t_object_factory<t_adv_subterranean_gate>::`RTTI Base Class Array'")
 
-// confidence:A; rtti-hierarchy-pointer; type-name=.?AV?$t_object_factory@Vt_adv_subterranean_gate@@@@;vft=4d2074;col=4f8e58;td=58ac74;chd=4f8e48;offset=0;cdOffset=0;validated-hierarchy; map:48368
-DATA_CHT_1_COMPGEN(0x008f8e48, "t_object_factory<t_adv_subterranean_gate>::`RTTI Class Hierarchy Descriptor'")
+// confidence:A; rtti-hierarchy-pointer; type-name=.?AV?$t_object_factory@Vt_adv_subterranean_gate@@@@;vft=4df00c;col=5062e0;td=5a3de0;chd=5062d0;offset=0;cdOffset=0;validated-hierarchy; map:48368
+DATA_CHS_1_1_COMPGEN(0x009062d0, "t_object_factory<t_adv_subterranean_gate>::`RTTI Class Hierarchy Descriptor'")
 
-// confidence:A; rtti-col-pointer; type-name=.?AV?$t_object_factory@Vt_adv_subterranean_gate@@@@;vft=4d2074;col=4f8e58;td=58ac74;chd=4f8e48;offset=0;cdOffset=0;validated-hierarchy; map:48369
-DATA_CHT_1_COMPGEN(0x008f8e58, "const t_object_factory<t_adv_subterranean_gate>::`RTTI Complete Object Locator'")
+// confidence:A; rtti-col-pointer; type-name=.?AV?$t_object_factory@Vt_adv_subterranean_gate@@@@;vft=4df00c;col=5062e0;td=5a3de0;chd=5062d0;offset=0;cdOffset=0;validated-hierarchy; map:48369
+DATA_CHS_1_1_COMPGEN(0x009062e0, "const t_object_factory<t_adv_subterranean_gate>::`RTTI Complete Object Locator'")
 
 // === .data (2 symbols) ===
 
-// confidence:A; rtti-type-name; type-name=.?AVt_adv_subterranean_gate@@;td=58acb0;validated-header; map:57561
-DATA_CHT_1_COMPGEN(0x0098acb0, "t_adv_subterranean_gate `RTTI Type Descriptor'")
+// confidence:A; rtti-type-name; type-name=.?AVt_adv_subterranean_gate@@;td=5a3e20;validated-header; map:57561
+DATA_CHS_1_1_COMPGEN(0x009a3e20, "t_adv_subterranean_gate `RTTI Type Descriptor'")
 
-// confidence:A; rtti-type-name; type-name=.?AV?$t_object_factory@Vt_adv_subterranean_gate@@@@;td=58ac74;validated-header; map:57562
-DATA_CHT_1_COMPGEN(0x0098ac74, "t_object_factory<t_adv_subterranean_gate> `RTTI Type Descriptor'")
+// confidence:A; rtti-type-name; type-name=.?AV?$t_object_factory@Vt_adv_subterranean_gate@@@@;td=5a3de0;validated-header; map:57562
+DATA_CHS_1_1_COMPGEN(0x009a3de0, "t_object_factory<t_adv_subterranean_gate> `RTTI Type Descriptor'")
 
 // === .bss (2 symbols) ===
 
 namespace {
 
 // confidence:B; dyninit-global; owner-conf-B; map:59966
-DATA_CHT_1(0x009cfc78)
+DATA_CHS_1_1(0x009e51c0)
 t_object_registration<t_adv_subterranean_gate> g_adv_subterranean_gate_registration; // Initial value unavailable.
 
 } // anonymous namespace
 
 // name:A; map symbol; map:59967
-DATA_CHT_1(UNACCOUNTED)
+DATA_CHS_1_1(UNACCOUNTED)
 std::_Tree<unsigned int, std::pair<unsigned int const, t_counted_ptr<t_adventure_object>>, std::map<unsigned int, t_counted_ptr<t_adventure_object>, std::less<unsigned int>, std::allocator<t_counted_ptr<t_adventure_object>>>::_Kfn, std::less<unsigned int>, std::allocator<t_counted_ptr<t_adventure_object>>>::_Node*std::_Tree<unsigned int, std::pair<unsigned int const, t_counted_ptr<t_adventure_object>>, std::map<unsigned int, t_counted_ptr<t_adventure_object>, std::less<unsigned int>, std::allocator<t_counted_ptr<t_adventure_object>>>::_Kfn, std::less<unsigned int>, std::allocator<t_counted_ptr<t_adventure_object>>>::_Nil; // Initial value unavailable.

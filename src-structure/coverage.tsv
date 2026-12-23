@@ -5,57 +5,57 @@ input_map	excluded_library	4284	distinct debug map IDs; library symbols are outs
 game_map	total	67704	distinct debug map IDs; accounted = proposed retail match, not verification
 game_map	skipped_std	14120	distinct debug map IDs; accounted = proposed retail match, not verification
 game_map	included	53584	distinct debug map IDs; accounted = proposed retail match, not verification
-game_map	accounted	30079	distinct debug map IDs; accounted = proposed retail match, not verification
-game_map	unaccounted	23505	distinct debug map IDs; accounted = proposed retail match, not verification
-game_map	A	11910	distinct debug map IDs; accounted = proposed retail match, not verification
-game_map	B	990	distinct debug map IDs; accounted = proposed retail match, not verification
-game_map	C	153	distinct debug map IDs; accounted = proposed retail match, not verification
-game_map	D	17026	distinct debug map IDs; accounted = proposed retail match, not verification
+game_map	accounted	30004	distinct debug map IDs; accounted = proposed retail match, not verification
+game_map	unaccounted	23580	distinct debug map IDs; accounted = proposed retail match, not verification
+game_map	A	21921	distinct debug map IDs; accounted = proposed retail match, not verification
+game_map	B	3411	distinct debug map IDs; accounted = proposed retail match, not verification
+game_map	C	4672	distinct debug map IDs; accounted = proposed retail match, not verification
+game_map	D	0	distinct debug map IDs; accounted = proposed retail match, not verification
 compiler_data	total	15314	distinct debug map IDs; accounted = proposed retail match, not verification
 compiler_data	skipped_std	22	distinct debug map IDs; accounted = proposed retail match, not verification
 compiler_data	included	15292	distinct debug map IDs; accounted = proposed retail match, not verification
-compiler_data	accounted	12324	distinct debug map IDs; accounted = proposed retail match, not verification
-compiler_data	unaccounted	2968	distinct debug map IDs; accounted = proposed retail match, not verification
-compiler_data	A	11540	distinct debug map IDs; accounted = proposed retail match, not verification
+compiler_data	accounted	12323	distinct debug map IDs; accounted = proposed retail match, not verification
+compiler_data	unaccounted	2969	distinct debug map IDs; accounted = proposed retail match, not verification
+compiler_data	A	11539	distinct debug map IDs; accounted = proposed retail match, not verification
 compiler_data	B	784	distinct debug map IDs; accounted = proposed retail match, not verification
 compiler_data	C	0	distinct debug map IDs; accounted = proposed retail match, not verification
 compiler_data	D	0	distinct debug map IDs; accounted = proposed retail match, not verification
 file_local_functions	total	5035	distinct debug map IDs; accounted = proposed retail match, not verification
 file_local_functions	skipped_std	1652	distinct debug map IDs; accounted = proposed retail match, not verification
 file_local_functions	included	3383	distinct debug map IDs; accounted = proposed retail match, not verification
-file_local_functions	accounted	1420	distinct debug map IDs; accounted = proposed retail match, not verification
-file_local_functions	unaccounted	1963	distinct debug map IDs; accounted = proposed retail match, not verification
-file_local_functions	A	127	distinct debug map IDs; accounted = proposed retail match, not verification
-file_local_functions	B	0	distinct debug map IDs; accounted = proposed retail match, not verification
-file_local_functions	C	4	distinct debug map IDs; accounted = proposed retail match, not verification
-file_local_functions	D	1289	distinct debug map IDs; accounted = proposed retail match, not verification
+file_local_functions	accounted	1605	distinct debug map IDs; accounted = proposed retail match, not verification
+file_local_functions	unaccounted	1778	distinct debug map IDs; accounted = proposed retail match, not verification
+file_local_functions	A	1342	distinct debug map IDs; accounted = proposed retail match, not verification
+file_local_functions	B	263	distinct debug map IDs; accounted = proposed retail match, not verification
+file_local_functions	C	0	distinct debug map IDs; accounted = proposed retail match, not verification
+file_local_functions	D	0	distinct debug map IDs; accounted = proposed retail match, not verification
 functions	total	7536	distinct debug map IDs; accounted = proposed retail match, not verification
 functions	skipped_std	0	distinct debug map IDs; accounted = proposed retail match, not verification
 functions	included	7536	distinct debug map IDs; accounted = proposed retail match, not verification
-functions	accounted	5809	distinct debug map IDs; accounted = proposed retail match, not verification
-functions	unaccounted	1727	distinct debug map IDs; accounted = proposed retail match, not verification
-functions	A	101	distinct debug map IDs; accounted = proposed retail match, not verification
-functions	B	29	distinct debug map IDs; accounted = proposed retail match, not verification
-functions	C	37	distinct debug map IDs; accounted = proposed retail match, not verification
-functions	D	5642	distinct debug map IDs; accounted = proposed retail match, not verification
+functions	accounted	5926	distinct debug map IDs; accounted = proposed retail match, not verification
+functions	unaccounted	1610	distinct debug map IDs; accounted = proposed retail match, not verification
+functions	A	5394	distinct debug map IDs; accounted = proposed retail match, not verification
+functions	B	532	distinct debug map IDs; accounted = proposed retail match, not verification
+functions	C	0	distinct debug map IDs; accounted = proposed retail match, not verification
+functions	D	0	distinct debug map IDs; accounted = proposed retail match, not verification
 inline_and_template_functions	total	28300	distinct debug map IDs; accounted = proposed retail match, not verification
 inline_and_template_functions	skipped_std	11823	distinct debug map IDs; accounted = proposed retail match, not verification
 inline_and_template_functions	included	16477	distinct debug map IDs; accounted = proposed retail match, not verification
-inline_and_template_functions	accounted	4550	distinct debug map IDs; accounted = proposed retail match, not verification
-inline_and_template_functions	unaccounted	11927	distinct debug map IDs; accounted = proposed retail match, not verification
-inline_and_template_functions	A	141	distinct debug map IDs; accounted = proposed retail match, not verification
-inline_and_template_functions	B	0	distinct debug map IDs; accounted = proposed retail match, not verification
-inline_and_template_functions	C	20	distinct debug map IDs; accounted = proposed retail match, not verification
-inline_and_template_functions	D	4389	distinct debug map IDs; accounted = proposed retail match, not verification
+inline_and_template_functions	accounted	3865	distinct debug map IDs; accounted = proposed retail match, not verification
+inline_and_template_functions	unaccounted	12612	distinct debug map IDs; accounted = proposed retail match, not verification
+inline_and_template_functions	A	3470	distinct debug map IDs; accounted = proposed retail match, not verification
+inline_and_template_functions	B	395	distinct debug map IDs; accounted = proposed retail match, not verification
+inline_and_template_functions	C	0	distinct debug map IDs; accounted = proposed retail match, not verification
+inline_and_template_functions	D	0	distinct debug map IDs; accounted = proposed retail match, not verification
 static_initializers	total	10278	distinct debug map IDs; accounted = proposed retail match, not verification
 static_initializers	skipped_std	551	distinct debug map IDs; accounted = proposed retail match, not verification
 static_initializers	included	9727	distinct debug map IDs; accounted = proposed retail match, not verification
-static_initializers	accounted	5719	distinct debug map IDs; accounted = proposed retail match, not verification
-static_initializers	unaccounted	4008	distinct debug map IDs; accounted = proposed retail match, not verification
-static_initializers	A	1	distinct debug map IDs; accounted = proposed retail match, not verification
-static_initializers	B	3	distinct debug map IDs; accounted = proposed retail match, not verification
-static_initializers	C	9	distinct debug map IDs; accounted = proposed retail match, not verification
-static_initializers	D	5706	distinct debug map IDs; accounted = proposed retail match, not verification
+static_initializers	accounted	6028	distinct debug map IDs; accounted = proposed retail match, not verification
+static_initializers	unaccounted	3699	distinct debug map IDs; accounted = proposed retail match, not verification
+static_initializers	A	176	distinct debug map IDs; accounted = proposed retail match, not verification
+static_initializers	B	1263	distinct debug map IDs; accounted = proposed retail match, not verification
+static_initializers	C	4589	distinct debug map IDs; accounted = proposed retail match, not verification
+static_initializers	D	0	distinct debug map IDs; accounted = proposed retail match, not verification
 statics_and_globals	total	982	distinct debug map IDs; accounted = proposed retail match, not verification
 statics_and_globals	skipped_std	72	distinct debug map IDs; accounted = proposed retail match, not verification
 statics_and_globals	included	910	distinct debug map IDs; accounted = proposed retail match, not verification
@@ -76,9 +76,9 @@ string_literals	C	0	distinct debug map IDs; accounted = proposed retail match, n
 string_literals	D	0	distinct debug map IDs; accounted = proposed retail match, not verification
 structure	source_files	586	flat synthetic game directory
 structure	objects_without_source	1	flat synthetic game directory
-retail_functions	total	49630	exported function starts, including libraries and EH funclets; no inferred game ownership
-retail_functions	game	17498	exported function starts, including libraries and EH funclets; no inferred game ownership
-retail_functions	library	170	exported function starts, including libraries and EH funclets; no inferred game ownership
-retail_functions	skipped_std	1651	exported function starts, including libraries and EH funclets; no inferred game ownership
-retail_functions	unaccounted	30311	exported function starts, including libraries and EH funclets; no inferred game ownership
-retail_functions	named_without_feature	0	named addresses absent from function export; excluded from retail denominator
+retail_functions	total	49262	exported function starts, including libraries and EH funclets; no inferred game ownership
+retail_functions	game	16854	exported function starts, including libraries and EH funclets; no inferred game ownership
+retail_functions	library	822	exported function starts, including libraries and EH funclets; no inferred game ownership
+retail_functions	skipped_std	2072	exported function starts, including libraries and EH funclets; no inferred game ownership
+retail_functions	unaccounted	29514	exported function starts, including libraries and EH funclets; no inferred game ownership
+retail_functions	named_without_feature	799	named addresses absent from function export; excluded from retail denominator

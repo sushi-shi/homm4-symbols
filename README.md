@@ -11,7 +11,8 @@ leaked debug-build linker map (Oct 2002). Applies to IDA or Ghidra. Not a decomp
   ([`asm-reviews.tsv`](maps/chs-1.1/asm-reviews.tsv)), no symbol used twice
 - What became of each of the 49,062 game functions of the debug build, and who needed the inline ones first
   ([`debug-functions.tsv`](maps/chs-1.1/debug-functions.tsv))
-- The best names in this repository. There is no Ghidra or IDA export for it yet.
+- The best names in this repository, with the same IDA and Ghidra export as the others ([`names.tsv`](maps/chs-1.1/names.tsv))
+- `heroes4.exe` sha256: `749411d9854988cbdf6e4a6d3d9b67fe9bb517cf95c32840e6eb6957bb7f3c18`
 
 **Traditional Chinese 1.x** (`cht-1.x`)
 - `heroes4.exe` sha256: `e8c0ad0fac9e62bde8764761ec48bce387d0a92f1747eca9c6b79479b1f8d53f`
@@ -56,7 +57,7 @@ How the names are made and how to rebuild them: [tools/README.md](tools/README.m
 
 ## Synthetic game structure
 
-`tools/py tools/gen_structure.py cht-1.x` generates a flat `game/` source inventory under
+`tools/py tools/gen_structure.py chs-1.1` generates a flat `game/` source inventory under
 `src-structure/`, with functions, statics, globals, and current retail mappings.
 `units.tsv` gives per-file counters; `coverage.tsv` gives overall accounted/unaccounted counts
 and A/B/C/D breakdowns. Standard-library entries are skipped in the source view and counted

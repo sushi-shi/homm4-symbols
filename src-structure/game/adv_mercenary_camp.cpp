@@ -1,30 +1,30 @@
 // adv_mercenary_camp.cpp — generated source carcass, not a buildable reconstruction.
 // Source [B]: inferred .cpp basename from map object; extension not recorded
-// Target: cht-1.x; sha256=e8c0ad0fac9e62bde8764761ec48bce387d0a92f1747eca9c6b79479b1f8d53f
-// Accounted 23/37 (A:13 B:2 C:0); unaccounted 14; skipped std 1.
+// Target: chs-1.1; sha256=749411d9854988cbdf6e4a6d3d9b67fe9bb517cf95c32840e6eb6957bb7f3c18
+// Accounted 23/37 (A:19 B:3 C:1); unaccounted 14; skipped std 1.
 // Debug signatures; arg_N names are synthetic. Bodies and initial values are unavailable.
 // map:N identifies ../symbols.tsv map_id (full signatures, evidence, and address provenance).
-// VA_CHT_1/DATA_CHT_1: absolute VAs; confidence: A/B/C. Pointer-chain evidence uses RVAs.
+// VA_CHS_1_1/DATA_CHS_1_1: absolute VAs; confidence: A/B/C. Pointer-chain evidence uses RVAs.
 
 #include "../va.h"
 
 // === .text (16 symbols) ===
 
-// confidence:D; dyninit-init; owner-conf-C;review-status=unreviewed;classification=D:not-a-best-guess; map:71040; name:C (dyninit; see ledger)
-VA_CHT_1_COMPGEN(0x00441970, 0x1c, STATIC_INIT_DISPATCH, "adv_mercenary_camp#1")
+// confidence:C; dyninit-init; owner-conf-C; map:71040; name:C (dyninit; see ledger)
+VA_CHS_1_1_COMPGEN(0x004427f0, 0x1c, STATIC_INIT_DISPATCH, "adv_mercenary_camp#1")
 
 // name:C; dyninit; see ledger; map:71041
-VA_CHT_1_COMPGEN(UNACCOUNTED, UNKNOWN_SIZE, STATIC_CTOR, "adv_mercenary_camp#1")
+VA_CHS_1_1_COMPGEN(UNACCOUNTED, UNKNOWN_SIZE, STATIC_CTOR, "adv_mercenary_camp#1")
 
-// confidence:D; align-order; retn,stable,vptr;review-status=unreviewed;classification=D:not-a-best-guess; map:4832
-VA_CHT_1(0x00441990, 0x157)
+// confidence:A; read; constructor: base ctors, then stores t_single_use_object and finally t_adv_mercenary_camp vftables, +0x48 = -1; map:4832
+VA_CHS_1_1(0x00442810, 0x157)
 t_adv_mercenary_camp::t_adv_mercenary_camp(std::string const& arg_0)
 {
     // Body unavailable.
 }
 
-// confidence:D; align-order; retn,stable,vslot;review-status=unreviewed;classification=D:not-a-best-guess; map:4833
-VA_CHT_1(0x00441b80, 0x144)
+// confidence:A; read; slot 44 of t_adv_mercenary_camp; replaces "%speed" in the string with abbreviated number and returns the string through the hidden pointer; map:4833
+VA_CHS_1_1(0x00442a00, 0x146)
 std::string t_adv_mercenary_camp::add_icons(
     t_basic_dialog* arg_0,
     std::string const& arg_1,
@@ -34,15 +34,15 @@ std::string t_adv_mercenary_camp::add_icons(
     // Body unavailable.
 }
 
-// name:A; map symbol; map:4834
-VA_CHT_1(UNACCOUNTED, UNKNOWN_SIZE)
+// confidence:A; read; slot 46 of t_adv_mercenary_camp; only increments hero +0x28 (speed bonus) for the t_hero argument, ret 4; map:4834
+VA_CHS_1_1(0x00442b50, 0xa)
 void t_adv_mercenary_camp::visit(t_hero* arg_0)
 {
     // Body unavailable.
 }
 
-// confidence:D; align-order; retn,stable,vslot;review-status=unreviewed;classification=D:not-a-best-guess; map:4835
-VA_CHT_1(0x00441ce0, 0x6a)
+// confidence:A; read; slot 4 of t_adv_mercenary_camp; loops 7 stacks, for heroes not has_visited adds ai_value_of_additional_move_speed * 1.5, returns float; map:4835
+VA_CHS_1_1(0x00442b60, 0x62)
 float t_adv_mercenary_camp::ai_value(
     t_adventure_ai const& arg_0,
     t_creature_array const& arg_1,
@@ -52,29 +52,29 @@ float t_adv_mercenary_camp::ai_value(
     // Body unavailable.
 }
 
-// confidence:D; dyninit-tinit; owner-conf-B;review-status=unreviewed;classification=D:not-a-best-guess; map:71042; name:B (dyninit; see ledger)
-VA_CHT_1_COMPGEN(0x00441dc0, 0x20, STATIC_INIT_DISPATCH, adv_mercenary_camp)
+// confidence:B; dyninit-tinit; owner-conf-B; map:71042; name:B (dyninit; see ledger)
+VA_CHS_1_1_COMPGEN(0x00442c40, 0x20, STATIC_INIT_DISPATCH, adv_mercenary_camp)
 
-// confidence:D; align-band; retn,stable,vslot;review-status=unreviewed;classification=D:not-a-best-guess; map:4836
-VA_CHT_1_COMPGEN(0x00441af0, 0x2d, VECTOR_DELETING_DTOR, t_adv_mercenary_camp)
+// name:A; map symbol; map:4836
+VA_CHS_1_1_COMPGEN(UNACCOUNTED, UNKNOWN_SIZE, VECTOR_DELETING_DTOR, t_adv_mercenary_camp)
 
-// name:A; map symbol; map:4837
-VA_CHT_1_COMPGEN(UNACCOUNTED, UNKNOWN_SIZE, SCALAR_DELETING_DTOR, t_adv_mercenary_camp)
+// confidence:A; read; slot 0 of t_adv_mercenary_camp; calls ~t_adv_mercenary_camp 429a0 and the t_abstract_adv_object virtual base dtor, frees on bit 0; shares its body with map 4836; map:4837
+VA_CHS_1_1_COMPGEN(0x00442970, 0x2d, SCALAR_DELETING_DTOR, t_adv_mercenary_camp)
 
-// confidence:D; align-band; retn,stable;review-status=unreviewed;classification=D:not-a-best-guess; map:4838
-VA_CHT_1(0x00441b20, 0x57)
+// name:A; map symbol; map:4838
+VA_CHS_1_1(UNACCOUNTED, UNKNOWN_SIZE)
 // public: void t_adv_mercenary_camp::`vbase dtor'(void)
 // Function body not reconstructed; signature retained as a comment.
 
-// name:A; map symbol; map:4839
-VA_CHT_1(UNACCOUNTED, UNKNOWN_SIZE)
+// confidence:A; read; called only by t_adv_mercenary_camp deleting dtor before the virtual base dtor; runs ~t_adventure_object and ~t_abstract_stationary_adv_object (+0x4c); map:4839
+VA_CHS_1_1(0x004429a0, 0x57)
 t_adv_mercenary_camp::~t_adv_mercenary_camp()
 {
     // Body unavailable.
 }
 
 // name:A; map symbol; map:4840
-VA_CHT_1(UNACCOUNTED, UNKNOWN_SIZE)
+VA_CHS_1_1(UNACCOUNTED, UNKNOWN_SIZE)
 t_object_registration<t_adv_mercenary_camp>::t_object_registration<t_adv_mercenary_camp>(
     t_adv_object_type arg_0
 )
@@ -83,14 +83,14 @@ t_object_registration<t_adv_mercenary_camp>::t_object_registration<t_adv_mercena
 }
 
 // name:A; map symbol; map:4841
-VA_CHT_1(UNACCOUNTED, UNKNOWN_SIZE)
+VA_CHS_1_1(UNACCOUNTED, UNKNOWN_SIZE)
 t_object_factory<t_adv_mercenary_camp>::t_object_factory<t_adv_mercenary_camp>()
 {
     // Body unavailable.
 }
 
-// confidence:A; align-band; retn,stable,vslot;vftable-certificate=41d50:4842;class=t_object_factory<class t_adv_mercenary_camp>;proof=unique-hierarchy-method-and-slot-cleanup;cleanup=8;checked-rtti-and-raw-slots;vft=4d05cc,col=4f7ca8,offset=0,slot=0,entry=41d50; map:4842
-VA_CHT_1(0x00441d50, 0x62)
+// confidence:A; read; slot 0 of t_object_factory<t_adv_mercenary_camp>; new(0x5c) and calls t_adv_mercenary_camp ctor; map:4842
+VA_CHS_1_1(0x00442bd0, 0x62)
 t_stationary_adventure_object* t_object_factory<t_adv_mercenary_camp>::create(
     std::string const& arg_0,
     t_qualified_adv_object_type const& arg_1
@@ -100,77 +100,77 @@ t_stationary_adventure_object* t_object_factory<t_adv_mercenary_camp>::create(
 }
 
 // name:A; map symbol; map:4843
-VA_CHT_1_COMPGEN(UNACCOUNTED, UNKNOWN_SIZE, VECTOR_DELETING_DTOR, t_adv_mercenary_camp)
+VA_CHS_1_1_COMPGEN(UNACCOUNTED, UNKNOWN_SIZE, VECTOR_DELETING_DTOR, t_adv_mercenary_camp)
 
-// confidence:D; align-order; stable;review-status=unreviewed;classification=D:not-a-best-guess; map:4844
-VA_CHT_1_COMPGEN(0x00441df0, 0xb, VECTOR_DELETING_DTOR, t_adv_mercenary_camp)
+// name:A; map symbol; map:4844
+VA_CHS_1_1_COMPGEN(UNACCOUNTED, UNKNOWN_SIZE, VECTOR_DELETING_DTOR, t_adv_mercenary_camp)
 
 // === .rdata (8 symbols) ===
 
 // name:A; map symbol; map:42897
-DATA_CHT_1_COMPGEN(UNACCOUNTED, "const t_adv_mercenary_camp::`vftable'{for `t_adv_object_map_info'}")
+DATA_CHS_1_1_COMPGEN(UNACCOUNTED, "const t_adv_mercenary_camp::`vftable'{for `t_adv_object_map_info'}")
 
 // confidence:A; rtti-name; map:42898
-DATA_CHT_1_COMPGEN(0x008d05d4, "const t_adv_mercenary_camp::`vftable'")
+DATA_CHS_1_1_COMPGEN(0x008dd57c, "const t_adv_mercenary_camp::`vftable'")
 
 // confidence:B; rtti-order; map:42899
-DATA_CHT_1_COMPGEN(0x008d0694, "const t_adv_mercenary_camp::`vftable'{for `t_adventure_object_memory_cache_refrence'}")
+DATA_CHS_1_1_COMPGEN(0x008dd63c, "const t_adv_mercenary_camp::`vftable'{for `t_adventure_object_memory_cache_refrence'}")
 
 // confidence:B; rtti-order; map:42900
-DATA_CHT_1_COMPGEN(0x008d069c, "const t_adv_mercenary_camp::`vftable'{for `t_counted_object'}")
+DATA_CHS_1_1_COMPGEN(0x008dd644, "const t_adv_mercenary_camp::`vftable'{for `t_counted_object'}")
 
 // name:A; map symbol; map:42901
-DATA_CHT_1_COMPGEN(UNACCOUNTED, "const t_adv_mercenary_camp::`vbtable'{for `t_adventure_object'}")
+DATA_CHS_1_1_COMPGEN(UNACCOUNTED, "const t_adv_mercenary_camp::`vbtable'{for `t_adventure_object'}")
 
 // name:A; map symbol; map:42902
-DATA_CHT_1_COMPGEN(UNACCOUNTED, "const t_adv_mercenary_camp::`vbtable'{for `t_abstract_stationary_adv_object'}")
+DATA_CHS_1_1_COMPGEN(UNACCOUNTED, "const t_adv_mercenary_camp::`vbtable'{for `t_abstract_stationary_adv_object'}")
 
 // name:A; map symbol; map:42903
-DATA_CHT_1(UNACCOUNTED)
+DATA_CHS_1_1(UNACCOUNTED)
 // __real@4@3fffc000000000000000
 
 // confidence:A; rtti-name; map:42904
-DATA_CHT_1_COMPGEN(0x008d05cc, "const t_object_factory<t_adv_mercenary_camp>::`vftable'")
+DATA_CHS_1_1_COMPGEN(0x008dd574, "const t_object_factory<t_adv_mercenary_camp>::`vftable'")
 
 // === .rdata$r (11 symbols) ===
 
 // name:A; map symbol; map:48127
-DATA_CHT_1_COMPGEN(UNACCOUNTED, "const t_adv_mercenary_camp::`RTTI Complete Object Locator'{for `t_adv_object_map_info'}")
+DATA_CHS_1_1_COMPGEN(UNACCOUNTED, "const t_adv_mercenary_camp::`RTTI Complete Object Locator'{for `t_adv_object_map_info'}")
 
-// confidence:A; rtti-col-pointer; type-name=.?AVt_adv_mercenary_camp@@;vft=4d05d4;col=4f7d4c;td=588ce8;chd=4f7d3c;offset=88;cdOffset=0;validated-hierarchy; map:48128
-DATA_CHT_1_COMPGEN(0x008f7d4c, "const t_adv_mercenary_camp::`RTTI Complete Object Locator'")
+// confidence:A; rtti-col-pointer; type-name=.?AVt_adv_mercenary_camp@@;vft=4dd57c;col=504f78;td=5a1df0;chd=505008;offset=88;cdOffset=0;validated-hierarchy; map:48128
+DATA_CHS_1_1_COMPGEN(0x00904f78, "const t_adv_mercenary_camp::`RTTI Complete Object Locator'")
 
 // name:A; map symbol; map:48129
-DATA_CHT_1_COMPGEN(UNACCOUNTED, "const t_adv_mercenary_camp::`RTTI Complete Object Locator'{for `t_adventure_object_memory_cache_refrence'}")
+DATA_CHS_1_1_COMPGEN(UNACCOUNTED, "const t_adv_mercenary_camp::`RTTI Complete Object Locator'{for `t_adventure_object_memory_cache_refrence'}")
 
-// confidence:A; rtti-base-descriptor; type-name=.?AVt_adv_mercenary_camp@@;bcd=4f7cf8;pmd=0,-1,0;attributes=0;validated-hierarchy-link; map:48130
-DATA_CHT_1_COMPGEN(0x008f7cf8, "t_adv_mercenary_camp::`RTTI Base Class Descriptor at (0, -1, 0, 0)'")
+// confidence:A; rtti-base-descriptor; type-name=.?AVt_adv_mercenary_camp@@;bcd=504fc0;pmd=0,-1,0;attributes=0;validated-hierarchy-link; map:48130
+DATA_CHS_1_1_COMPGEN(0x00904fc0, "t_adv_mercenary_camp::`RTTI Base Class Descriptor at (0, -1, 0, 0)'")
 
-// confidence:A; rtti-base-array-pointer; type-name=.?AVt_adv_mercenary_camp@@;vft=4d05d4;col=4f7d4c;td=588ce8;chd=4f7d3c;offset=88;cdOffset=0;validated-hierarchy; map:48131
-DATA_CHT_1_COMPGEN(0x008f7d10, "t_adv_mercenary_camp::`RTTI Base Class Array'")
+// confidence:A; rtti-base-array-pointer; type-name=.?AVt_adv_mercenary_camp@@;vft=4dd57c;col=504f78;td=5a1df0;chd=505008;offset=88;cdOffset=0;validated-hierarchy; map:48131
+DATA_CHS_1_1_COMPGEN(0x00904fd8, "t_adv_mercenary_camp::`RTTI Base Class Array'")
 
-// confidence:A; rtti-hierarchy-pointer; type-name=.?AVt_adv_mercenary_camp@@;vft=4d05d4;col=4f7d4c;td=588ce8;chd=4f7d3c;offset=88;cdOffset=0;validated-hierarchy; map:48132
-DATA_CHT_1_COMPGEN(0x008f7d3c, "t_adv_mercenary_camp::`RTTI Class Hierarchy Descriptor'")
+// confidence:A; rtti-hierarchy-pointer; type-name=.?AVt_adv_mercenary_camp@@;vft=4dd57c;col=504f78;td=5a1df0;chd=505008;offset=88;cdOffset=0;validated-hierarchy; map:48132
+DATA_CHS_1_1_COMPGEN(0x00905008, "t_adv_mercenary_camp::`RTTI Class Hierarchy Descriptor'")
 
 // name:A; map symbol; map:48133
-DATA_CHT_1_COMPGEN(UNACCOUNTED, "const t_adv_mercenary_camp::`RTTI Complete Object Locator'{for `t_counted_object'}")
+DATA_CHS_1_1_COMPGEN(UNACCOUNTED, "const t_adv_mercenary_camp::`RTTI Complete Object Locator'{for `t_counted_object'}")
 
-// confidence:A; rtti-base-descriptor; type-name=.?AV?$t_object_factory@Vt_adv_mercenary_camp@@@@;bcd=4f7c74;pmd=0,-1,0;attributes=0;validated-hierarchy-link; map:48134
-DATA_CHT_1_COMPGEN(0x008f7c74, "t_object_factory<t_adv_mercenary_camp>::`RTTI Base Class Descriptor at (0, -1, 0, 0)'")
+// confidence:A; rtti-base-descriptor; type-name=.?AV?$t_object_factory@Vt_adv_mercenary_camp@@@@;bcd=504f28;pmd=0,-1,0;attributes=0;validated-hierarchy-link; map:48134
+DATA_CHS_1_1_COMPGEN(0x00904f28, "t_object_factory<t_adv_mercenary_camp>::`RTTI Base Class Descriptor at (0, -1, 0, 0)'")
 
-// confidence:A; rtti-base-array-pointer; type-name=.?AV?$t_object_factory@Vt_adv_mercenary_camp@@@@;vft=4d05cc;col=4f7ca8;td=588cac;chd=4f7c98;offset=0;cdOffset=0;validated-hierarchy; map:48135
-DATA_CHT_1_COMPGEN(0x008f7c8c, "t_object_factory<t_adv_mercenary_camp>::`RTTI Base Class Array'")
+// confidence:A; rtti-base-array-pointer; type-name=.?AV?$t_object_factory@Vt_adv_mercenary_camp@@@@;vft=4dd574;col=504f60;td=5a1db0;chd=504f50;offset=0;cdOffset=0;validated-hierarchy; map:48135
+DATA_CHS_1_1_COMPGEN(0x00904f40, "t_object_factory<t_adv_mercenary_camp>::`RTTI Base Class Array'")
 
-// confidence:A; rtti-hierarchy-pointer; type-name=.?AV?$t_object_factory@Vt_adv_mercenary_camp@@@@;vft=4d05cc;col=4f7ca8;td=588cac;chd=4f7c98;offset=0;cdOffset=0;validated-hierarchy; map:48136
-DATA_CHT_1_COMPGEN(0x008f7c98, "t_object_factory<t_adv_mercenary_camp>::`RTTI Class Hierarchy Descriptor'")
+// confidence:A; rtti-hierarchy-pointer; type-name=.?AV?$t_object_factory@Vt_adv_mercenary_camp@@@@;vft=4dd574;col=504f60;td=5a1db0;chd=504f50;offset=0;cdOffset=0;validated-hierarchy; map:48136
+DATA_CHS_1_1_COMPGEN(0x00904f50, "t_object_factory<t_adv_mercenary_camp>::`RTTI Class Hierarchy Descriptor'")
 
-// confidence:A; rtti-col-pointer; type-name=.?AV?$t_object_factory@Vt_adv_mercenary_camp@@@@;vft=4d05cc;col=4f7ca8;td=588cac;chd=4f7c98;offset=0;cdOffset=0;validated-hierarchy; map:48137
-DATA_CHT_1_COMPGEN(0x008f7ca8, "const t_object_factory<t_adv_mercenary_camp>::`RTTI Complete Object Locator'")
+// confidence:A; rtti-col-pointer; type-name=.?AV?$t_object_factory@Vt_adv_mercenary_camp@@@@;vft=4dd574;col=504f60;td=5a1db0;chd=504f50;offset=0;cdOffset=0;validated-hierarchy; map:48137
+DATA_CHS_1_1_COMPGEN(0x00904f60, "const t_object_factory<t_adv_mercenary_camp>::`RTTI Complete Object Locator'")
 
 // === .data (2 symbols) ===
 
-// confidence:A; rtti-type-name; type-name=.?AVt_adv_mercenary_camp@@;td=588ce8;validated-header; map:57503
-DATA_CHT_1_COMPGEN(0x00988ce8, "t_adv_mercenary_camp `RTTI Type Descriptor'")
+// confidence:A; rtti-type-name; type-name=.?AVt_adv_mercenary_camp@@;td=5a1df0;validated-header; map:57503
+DATA_CHS_1_1_COMPGEN(0x009a1df0, "t_adv_mercenary_camp `RTTI Type Descriptor'")
 
-// confidence:A; rtti-type-name; type-name=.?AV?$t_object_factory@Vt_adv_mercenary_camp@@@@;td=588cac;validated-header; map:57504
-DATA_CHT_1_COMPGEN(0x00988cac, "t_object_factory<t_adv_mercenary_camp> `RTTI Type Descriptor'")
+// confidence:A; rtti-type-name; type-name=.?AV?$t_object_factory@Vt_adv_mercenary_camp@@@@;td=5a1db0;validated-header; map:57504
+DATA_CHS_1_1_COMPGEN(0x009a1db0, "t_object_factory<t_adv_mercenary_camp> `RTTI Type Descriptor'")

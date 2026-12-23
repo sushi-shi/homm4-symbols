@@ -5,6 +5,9 @@ usage: emit_map.py <target_id> [--structural-only | --source <retail_source>]
 reads work/<target>/{align,align_novft,vftables}.tsv, dyninit_join and rtti_join pairs,
       symbols/symbols.tsv, maps/<target>/manual.tsv and reviews.tsv (optional)
 
+A target whose functions were named by reading (maps/<target>/asm-reviews.tsv) takes its function
+names from there, from the exact static-init pairs and from the library matches; no alignment is used.
+
 --structural-only verifies the exe hash and emits checked RTTI data/primary vftables
 without reading alignments, static-init pairs, or manual overrides.
 For target.json source != map, the default combines these structures with validated
@@ -24,6 +27,8 @@ Tiers:
      static-init pieces (ctor/atexit/dtor) of an XCU slot; vftables paired by order
   C  uncertain name (reviewed unresolved when the D policy is enabled)
   D  unreviewed function proposal, not a best guess
+Named by reading: A read from the code, identical library bytes, or a thunk of such a function; B a library
+function named by its relocations or callers, static-init pieces; C a reader was unsure or the owner of a static is.
 """
 import argparse
 import csv
@@ -126,6 +131,74 @@ def finish(target, rows):
     write_names(target, apply_reviews(target, rows))
 
 
+def read_names(target, add, rows, syms):
+    """Function names of a target whose code was read (tools/README.md, "Naming by reading")."""
+    import re
+
+    import asmview
+    import virtuals
+    os.environ["HOMM4_NO_CONTROLS"] = "1"
+    V = asmview.View(target)
+    size = lambda x: f"{V.F[x]['size']:x}" if x in V.F else ""
+    for r in read_tsv(paths.maps(target, "asm-reviews.tsv")):
+        x = int(r["rva"], 16)
+        if r["verdict"] in ("confirmed", "renamed"):
+            note = r["evidence"] + (f"; shares its body with map {r['also']}" if r["also"] else "")
+            add(x, size(x), "func", "A", r["map_id"], "read", note)
+    for d in dyninit_join.join(target):
+        x = d["rva"]
+        if x not in rows:
+            add(x, size(x) if d["kind"] == "func" else "", d["kind"], d["conf"], d["map_id"], f"dyninit-{d['role']}",
+                f"owner-conf-{d['conf']}", name=d["name"])
+    def plain(x, name, tier, method, note):
+        rows[x] = dict(rva=x, size=size(x), kind="func", tier=tier, name=name, demangled="", method=method,
+                       evidence=note, map_id="", map_va="", obj="", score="", via="")
+    by = {}
+    for i, q in syms.items():
+        if q["kind"] == "func" and q["lib"]:
+            by.setdefault((q["mangled"], q["obj"]), i)
+            by.setdefault(q["mangled"], i)
+    for r in read_tsv(paths.maps(target, "library-names.tsv")):
+        plain(int(r["rva"], 16), r["name"], "A" if r["map_id"] else "B", "library-read", r["evidence"])
+    for r in read_tsv(paths.work(target, "libs.tsv")):
+        x, tier = int(r["rva"], 16), "A" if r["how"] == "bytes" else "B"
+        note = f"{r['lib']} {r['obj']}".strip()
+        if x in rows:
+            continue
+        i = by.get((r["name"], r["obj"])) or by.get(r["name"])
+        if i:
+            add(x, size(x), "func", tier, i, "library-" + r["how"], note)
+        else:
+            plain(x, r["name"], tier, "library-" + r["how"], note)
+    for x, m in V.name.items():                      # exit routines and what the matcher proved without a reader
+        if x not in rows and x in V.sure and x in V.anchor:
+            add(x, size(x), "func", "B", m, "anchor", V.anchor[x])
+    # `sub ecx, n; jmp f` is the adjustor thunk of f; the map names some of them
+    thunks = {}
+    for i, q in syms.items():
+        m = re.match(r"\[thunk\].*`adjustor\{(\d+)\}'", q["demangled"] or "")
+        if m:
+            thunks[re.sub(r"\[thunk\]:|`adjustor\{\d+\}'| ", "", q["demangled"]), int(m[1])] = i
+    for x in sorted(V.F):
+        y = virtuals.follow_thunk(V.img, x)
+        if y != x and y in rows and x not in rows:
+            b = V.img[x:x + 6]
+            n = b[2] if b[:2] == b"\x83\xe9" else int.from_bytes(b[2:6], "little") if b[:2] == b"\x81\xe9" else 0
+            i = thunks.get((rows[y]["demangled"].replace(" ", ""), n))
+            if i:
+                add(x, size(x), "func", rows[y]["tier"], i, "thunk", f"adjusts this by {n:#x} and jumps to {y:x}")
+            else:
+                plain(x, f"{rows[y]['name']}$adjustor{n:#x}" if n else f"{rows[y]['name']}$jump", rows[y]["tier"], "thunk",
+                      f"adjusts this by {n:#x} and jumps to {y:x}" if n else f"jumps to {y:x}")
+    for x in V.F:                                    # start-up and exit routines without a map partner: role and owner only
+        if x not in rows and x in V.static:
+            plain(x, V.static[x], "C", "dyninit-role", "start-up or exit routine; no single map symbol fits")
+    left = [x for x in V.F if x not in rows]
+    no = {int(r["rva"], 16) for r in read_tsv(paths.maps(target, "asm-reviews.tsv")) if r["verdict"] == "rejected"}
+    print(f"{len(V.F)} functions; without a name {len(left)}, of these {len(no & set(left))} have none in the map by a reader's verdict",
+          [f"{x:x}" for x in left if x not in no][:12], file=sys.stderr)
+
+
 def main(target, structural_only=False, source=None, reviews_only=False):
     if reviews_only:
         rows = {int(r["rva"], 16): r for r in read_tsv(paths.maps(target, "names.tsv"))}
@@ -152,6 +225,13 @@ def main(target, structural_only=False, source=None, reviews_only=False):
         if cur is None or TIERS.index(tier) < TIERS.index(cur["tier"]):
             rows[rva] = r
 
+    read = not structures and os.path.exists(paths.maps(target, "asm-reviews.tsv"))
+    if read:
+        read_names(target, add, rows, syms)
+        structures = True
+        for v in read_tsv(paths.work(target, "vftables.tsv")):
+            add(int(v["rva"], 16), f"{4 * int(v['nslots']):x}", "vftable", "A" if v["how"] == "name" else "B",
+                v["map_id"], f"rtti-{v['how']}")
     nov = {} if structures else {r["map_id"]: r["rva"] for r in read_tsv(paths.work(target, "align_novft.tsv"))}
     dj = [] if structures else dyninit_join.join(target)
     dj_ids = {d["map_id"] for d in dj}
@@ -180,7 +260,7 @@ def main(target, structural_only=False, source=None, reviews_only=False):
         add(int(v["rva"], 16), f"{4 * int(v['nslots']):x}", "vftable", "A" if v["how"] == "name" else "B",
             v["map_id"], f"rtti-{v['how']}")
 
-    if structures:
+    if structures and not read:
         for r in rtti_join.primary_vftables(target):
             add(r["rva"], f"{r['size']:x}", "vftable", r["tier"], r["map_id"], r["method"], r["evidence"])
 
