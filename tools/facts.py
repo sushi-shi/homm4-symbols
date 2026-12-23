@@ -19,7 +19,7 @@ The byte before an aligned address can also be part of an instruction (3b c3 = c
 ret). So a start is dropped too when the code before it runs straight into it (or ends in a call that returns) and nothing refers
 to it. Jump tables sit at the end of their function; code resumes at the next boundary after them.
 
-A start that is called, sits in a vtable or is used in code is always kept, and
+A start that is called, sits in a vtable or the start-up table, or is used in code is always kept, and
 a jump that would have to cross one is ignored (it was decoded from a jump table or data).
 """
 import bisect
@@ -41,6 +41,7 @@ from match_vftables import read_tsv  # noqa: E402
 BASE = 0x400000
 # how a function can end: ret, ret N, jmp f, jmp [vtable slot], jmp reg
 END = rb"\xc3|\xc2..|\xe9....|\xff\x25....|\xff[\x20-\x23\x26\x27\xe0-\xe7]|\xff[\x60-\x63\x65-\x67].|\xff[\xa0-\xa3\xa5-\xa7]...."
+ENDS = re.compile(rb"(?:\xc3|\xc2.\0|\xe9....)[\x90\xcc]*\Z", re.S)
 START = re.compile(rb"(?:" + END + rb")[\x90\xcc]*", re.S)
 
 def runs_on(out, x):
@@ -217,6 +218,22 @@ def unwinds(img, facts):
     return out
 
 
+def start_up(pe):
+    """Entries of the tables the C runtime calls at start and exit. The linker puts them first in .data:
+
+    0  init init ...  0   0  c_init ...  0   0  c_exit ...  0
+    """
+    s = next(s for s in pe.sections if s.Name.startswith(b".data"))
+    text, data, out, zeros = pe.sections[0], s.get_data(), [], 0
+    for (v,) in struct.iter_unpack("<I", data[:len(data) & ~3]):
+        zeros = zeros + 1 if not v else 0
+        if zeros > 3 or v and not 0 <= v - BASE - text.VirtualAddress < text.Misc_VirtualSize:
+            return out
+        if v:
+            out.append(v)
+    return out
+
+
 def load(target, workers=5, dest=None):
     pe = pefile.PE(paths.exe(target), fast_load=True)
     s = pe.sections[0]
@@ -236,7 +253,7 @@ def load(target, workers=5, dest=None):
     for m in PADDED.finditer(text):
         if (m.end(1) + lo) % 16 == 0:
             starts.add(lo + m.end(1))
-    sure = set()
+    sure = set(start_up(pe)) | {BASE + pe.OPTIONAL_HEADER.AddressOfEntryPoint}
     # every vtable target and static-init routine is a function wherever it sits
     for name, col in ((paths.features(target, "vftables"), "slots"), (paths.work(target, "dyninit.tsv"), "rva")):
         if os.path.exists(name):
@@ -274,6 +291,12 @@ def load(target, workers=5, dest=None):
                             false.update(crossed)
             # the runtime library is not aligned: add targets of real call instructions
             more = {v for f in out.values() for v in f["direct"] if lo <= v < hi} - starts
+            # and addresses it hands over (exception handlers), when they follow the end of a function
+            runtime = min((v for f in out.values() for v in f["direct"] if lo + (hi - lo) * 9 // 10 < v < hi and v % 16), default=hi)
+            given = {v + BASE for f in out.values() for v in f["refs"] if runtime <= v + BASE < hi and v % 16} - starts - resumed
+            sure |= {v for v in given if ENDS.search(text, max(0, v - lo - 24), v - lo) and
+                     not any(t <= v < tables[t] for t in tabs[max(0, bisect.bisect_right(tabs, v) - 3):bisect.bisect_right(tabs, v)])}
+            more |= sure - starts
             starts |= more
             false -= {BASE + v for f in out.values() for v in f["refs"]}
             false |= resumed & starts - set().union(*(f["direct"] for f in out.values()))

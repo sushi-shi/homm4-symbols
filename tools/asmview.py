@@ -3,7 +3,7 @@
 
 usage: asmview.py <target_id> plan [chars]        split the exe into packets (work/<target>/packets.tsv)
        asmview.py <target_id> packet N            one packet: map names in order, then release code in order
-       asmview.py <target_id> packets             write every packet to work/<target>/packets/NNN.txt
+       asmview.py <target_id> packets [K OF]      write every packet to work/<target>/packets/NNN.txt
        asmview.py <target_id> show RVA...         full asm and C of functions
        asmview.py <target_id> sym ID|REGEX...     map symbols
        asmview.py <target_id> users RVA           who calls or references an address
@@ -20,6 +20,7 @@ Verdict files are tsv: rva, verdict, map_id, also, evidence
   renamed     the code is another map symbol, given in map_id
   rejected    the proposed name is wrong and no map symbol fits for certain
   unsure      not decided; map_id is the best candidate or empty
+  new         (builds newer than the map) no map symbol exists: `name` holds a C++ declaration
   `also`      comma-separated ids of further names whose identical bodies were merged here
 """
 import bisect
@@ -44,7 +45,7 @@ import virtuals  # noqa: E402
 from match_vftables import read_tsv  # noqa: E402
 
 STR = "basic_string<char, std::char_traits<char>, std::allocator<char>>"
-VERDICTS = ("confirmed", "renamed", "rejected", "unsure")
+VERDICTS = ("confirmed", "renamed", "new", "rejected", "unsure")
 
 
 def short(d):
@@ -130,14 +131,29 @@ class View:
         p = paths.work(target, "leads.tsv")
         self.lead = {int(r["rva"], 16): r for r in read_tsv(p)} if os.path.exists(p) else {}
         # planted mistakes that test the readers (tools/READING.md)
-        p = paths.work(target, ".planted/controls.tsv")
+        p, hint = paths.work(target, ".planted/controls.tsv"), {}
         if os.path.exists(p) and "HOMM4_NO_CONTROLS" not in os.environ:
             for r in read_tsv(p):
                 x = int(r["rva"], 16)
                 self.name[x] = r["shown"]
-                self.cand[x] = [(self.cand[x][0][0], r["shown"])]
+                self.cand[x] = [(float(r.get("p") or self.cand[x][0][0]), r["shown"])]
+                self.sure.discard(x); hint[x] = int(r.get("as") or r["rva"], 16)
                 self.lead.pop(x, None)
+        self.slot_name, self.origin = {}, {}
+        p = paths.work(target, "overrides.tsv")
+        for r in read_tsv(p) if os.path.exists(p) else ():
+            self.slot_name[int(r["rva"], 16)] = f"{r['map_id'] or 'not in the map:'} {r['declaration']} ({r['votes']} votes, {r['against']} against)"
+        p = paths.maps(target, "chain-names.tsv")            # what the reader of the older build saw in the same function
+        if os.path.exists(p):
+            src = paths.target_meta(target)["names_from"]
+            seen = {r["rva"]: r["evidence"] for r in read_tsv(paths.maps(src, "asm-reviews.tsv"))}
+            self.origin = {int(r["rva"], 16): f"{src} @{r['source_rva']} ({r['p']}): {seen.get(r['source_rva'], r['source_method'])}" for r in read_tsv(p)}
+            self.origin.update({x: re.sub(r"\([\d.]+\)", f"({self.cand[x][0][0]})", self.origin[y], count=1) for x, y in hint.items()})
         self.static = {int(r["rva"], 16): r["sema"] for r in read_tsv(paths.work(target, "dyninit.tsv")) if r["role"] != "global"}
+        p = paths.work(target, "statics.tsv")                # roles found by carry.py in builds without exact static-init pairs
+        for r in read_tsv(p) if os.path.exists(p) else ():
+            self.static.setdefault(int(r["rva"], 16), r["role"])
+        self.fastcall = paths.target_meta(target).get("calling_convention", "fastcall") == "fastcall"
         self.reviewed = {}
         p = paths.maps(target, "asm-reviews.tsv")
         if os.path.exists(p):
@@ -263,6 +279,8 @@ class View:
 
     def label(self, x):
         """`?` marks a guess below p = 0.95 that nobody has read."""
+        if x in self.reviewed and self.reviewed[x]["verdict"] == "new":
+            return scoped(self.reviewed[x]["name"], "")
         if x in self.name:
             m = self.sym[self.name[x]]
             return scoped(m["demangled"], m["mangled"]) + ("" if x in self.sure else "?")
@@ -321,7 +339,8 @@ class View:
         return (f"@{x:x} size={f['size']:x} ret={f['ret']} regs={regs or '-'}" + (f" result={f['use']}" if f["use"] else "") + (f" twin={w:x}{kind}" if w else "") +
                 (f" guess={' '.join(c)}" if c else "") + (" ANCHOR" if x in self.anchor else "") +
                 (f" vtable={len(sl)}:{' '.join(sl[:12])}" if sl else "") + (f" callers={len(by)}:{' '.join(b[:60] for b in by[:4])}" if by else "") +
-                self.cleanup(x) + (f"\n  tip from another reader: {self.lead[x]['map_id'] or ''} {self.lead[x]['why']}" if x in self.lead else ""))
+                self.cleanup(x) + (f"\n  slot says {self.slot_name[x]}" if x in self.slot_name else "") +
+                (f"\n  same place in {self.origin[x]}" if x in self.origin and x not in self.reviewed else "") + (f"\n  tip from another reader: {self.lead[x]['map_id'] or ''} {self.lead[x]['why']}" if x in self.lead else ""))
 
     def cleanup(self, x):
         uw, t = self.unwinds(), ""
@@ -411,7 +430,7 @@ def plan(V, budget):
             continue                                         # zlib and comm_library have source
         part, n = [], 0                                          # a big obj spans several packets
         for x in by[o]:
-            c = 200 if V.done(x) else len("\n".join(body(V, x))) + 400
+            c = 20 if V.done(x) else len("\n".join(body(V, x))) + 1100
             if cur and size + n + c > budget * (1.0 if not part else 1.15):
                 if part:
                     cur.append((o, part[0], part[-1], len(part), n))
@@ -419,7 +438,7 @@ def plan(V, budget):
             elif part and n + c > budget:
                 rows.append(cur + [(o, part[0], part[-1], len(part), n)]); cur, size, part, n = [], 0, [], 0
             part.append(x); n += c
-        if part:
+        if part and not all(V.done(x) for x in part):
             cur.append((o, part[0], part[-1], len(part), n)); size += n
     if cur:
         rows.append(cur)
@@ -541,8 +560,15 @@ def section(V, r, rows):
             for i in [i for i in ordd[o + 1] if not V.sym[i]["mangled"].startswith("_$E")][:6] + inl[o + 1][:10]:
                 print(("  " + V.row(i))[:200] + (f" -> {at[i]:x}" if i in at else ""))
         print("## release code")
-        for x in V.rvas:
-            if a <= x <= b and V.readable(x):
+        xs = [x for x in V.rvas if a <= x <= b and V.readable(x)]
+        near = {y for k, x in enumerate(xs) if not V.done(x) for y in xs[max(0, k - 4):k + 5]}      # context of the open ones
+        skipped = 0
+        for x in xs:
+            skipped += x not in near
+            if x in near:
+                if skipped:
+                    print(f"  ... {skipped} named functions ...")
+                skipped = 0
                 if V.done(x):
                     print(f"@{x:x} DONE = {V.row(V.name[x])[:200] if x in V.name else V.lib.get(x, 'not a function')}")
                     continue
@@ -550,18 +576,18 @@ def section(V, r, rows):
                 print("\n".join(body(V, x)))
 
 
-def packets(V):
-    """Write every packet to work/<target>/packets/NNN.txt."""
+def packets(V, part=0, parts=1):
+    """Write every packet to work/<target>/packets/NNN.txt; `packets 0 4` ... `packets 3 4` share the work."""
     import contextlib
     d = os.path.dirname(paths.work(V.t, "packets/x"))
     os.makedirs(d, exist_ok=True)
     last = max(int(r["packet"]) for r in read_tsv(paths.work(V.t, "packets.tsv")))
     V.obj_cache = V.obj_of()
     V.obj_of = lambda: V.obj_cache
-    for k in range(last + 1):
+    for k in range(part, last + 1, parts):
         with open(f"{d}/{k:03}.txt", "w") as fh, contextlib.redirect_stdout(fh):
             packet(V, k)
-    print(last + 1, "packets in", d)
+    print(len(range(part, last + 1, parts)), "packets in", d)
 
 
 class Pops:
@@ -584,7 +610,7 @@ class Pops:
         if not d:
             return None, None
         vb = s["mangled"].startswith("??0") and posterior.ctor_scope(d) in self.vbases
-        return posterior.signature(d, not s["lib"], self.sizes, vb)[1::2]
+        return posterior.signature(d, self.V.fastcall and not s["lib"], self.sizes, vb)[1::2]
 
     def wrong(self, x, i):
         f = self.V.F.get(x)
@@ -609,6 +635,8 @@ def check(V, files):
                 err.append("not a function start")
             if r["verdict"] not in VERDICTS:
                 err.append(f"verdict {r['verdict']!r}")
+            if r["verdict"] == "new" and (r["map_id"] or "(" not in (r.get("name") or "")):
+                err.append("new needs a declaration in `name` and no map_id")
             if r["verdict"] in ("confirmed", "renamed") and not r["map_id"]:
                 err.append("no map_id")
             if not (r.get("evidence") or "").strip():
@@ -672,7 +700,7 @@ def main():
     elif cmd == "leftovers":
         leftovers(V)
     elif cmd == "packets":
-        packets(V)
+        packets(V, *map(int, a))
     elif cmd == "show":
         for r in a:
             x = int(r, 16)

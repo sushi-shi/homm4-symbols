@@ -48,13 +48,14 @@ def main(target, min_p=0.9):
         for r in read_tsv(p):
             if int(r["rva"], 16) not in read:
                 name[int(r["rva"], 16)] = r["shown"]
+    fastcall = paths.target_meta(target).get("calling_convention", "fastcall") == "fastcall"
     with open(paths.work(target, "decomp-names.tmp"), "w") as fh:
         fh.write("rva\tkind\tname\tconv\n")
         for rva in sorted(set(facts) | set(name) | set(lib)):
             s = syms.get(name.get(rva))
-            fast = s is not None and not s["lib"] and "__cdecl" in s["demangled"] and "..." not in s["demangled"]
+            fast = fastcall and s is not None and not s["lib"] and "__cdecl" in s["demangled"] and "..." not in s["demangled"]
             m = s["mangled"] if s else lib.get(rva, "")
-            if m.startswith("_$E"):
+            if s and m.startswith("_$E"):
                 m = f"{m}_{s['obj'].replace('.obj', '')}"
             fh.write(f"{rva:x}\tfunc\t{m}\t{'fast' if fast else ''}\n")
         for v in read_tsv(paths.features(target, "vftables")):

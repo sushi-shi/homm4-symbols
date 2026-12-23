@@ -68,6 +68,9 @@ These tiers describe heuristic evidence, not measured name precision or manual a
 | | `virtuals.py` | exe RTTI + map → virtual methods identified by override pattern, `work/<t>/virtuals.tsv` |
 | | `carry.py` | both of the above → `maps/<t>/chain-names.tsv` |
 | read | `facts.py` | exe → size, `ret N`, register arguments, calls and references of every function, `work/<t>/facts.pkl` |
+| | `carry.py` | chained function pairs + names of a build that was read → names of another build, `maps/<t>/chain-names.tsv` |
+| | `overrides.py` | class layouts + known names → names of overrides by table slot, new classes included, `work/<t>/overrides.tsv` |
+| | `plant.py` | proven names, some swapped, that measure how carefully the readers check |
 | | `libmatch.py` | COFF archives + exe → statically linked library functions, `work/<t>/libs.tsv` |
 | | `posterior.py` + `fb.c` | all of the above + accepted readings → a probability for every name, `work/<t>/{posterior,inline}.tsv` |
 | | `ghidra/DecompileAll.java` + `decomp_names.py` | Ghidra C of every function with the names known so far, `work/<t>/all.c` |
@@ -102,6 +105,19 @@ tools/pipeline.sh cht-1.x       # everything else; ends with maps/cht-1.x/ and w
 There is no system Python. `tools/py` runs one from the nix store, offline.
 If the current nixpkgs expression no longer resolves to cached packages, `HOMM4_PYTHON`
 can select an existing Nix Python executable with its dependencies supplied by `PYTHONPATH`.
+
+### Names carried from a build that was read (Complete)
+
+```sh
+tools/py tools/facts.py complete-3.0
+tools/py tools/carry.py complete-3.0 chs-1.1 CHAIN_DIR chs,us22,cmp chs,ru,us22,cmp chs,cht,us22,cmp chs,cht,cmp chs,us22,pl30,cmp
+tools/py tools/overrides.py complete-3.0          # prints how often it is right for functions with a known name
+```
+
+`chain.py` pairs two builds at a time by equal code with masked addresses. `carry.py` follows several routes of such pairs
+from the read build to the target and drops every pair whose masked parts disagree: a vtable of another class (RTTI),
+other texts, other callees. All 632 deleting destructors that can be judged by their vtable then have the right class;
+before that step 14 of 635 were swapped with a class of equal code. The remaining functions are read, as below.
 
 ### Retail assembly comparison (Complete)
 

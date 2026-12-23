@@ -5,7 +5,7 @@ code. The matcher (`posterior.py`) only proposes. A wrong name is worse than no 
 
 ## What you have
 
-`work/chs-1.1/packets/NNN.txt` holds whole source files (objs). For each obj:
+`work/<target>/packets/NNN.txt` holds whole source files (objs). For each obj:
 
 1. the map's ordinary functions, in source order: `id debug-size/relocations name -> current guess`
 2. the map's inline functions first emitted in that obj, in their own order
@@ -114,17 +114,45 @@ neighbours in the same obj.
   expression slots are 2 to 6 in the same order, 7 get_type, 8 read, 9 read_from_map, 10 write.
 - `read` takes 4-byte enums and a version; `read_from_map` reads 1-byte or short fields and calls other `*_from_map` functions.
 
+## Builds newer than the map (`complete-3.0`)
+
+Complete has the two expansions: about four in five functions still have a map symbol, the rest are new.
+
+- **Calling convention.** Free functions are `__cdecl` here: all arguments on the stack, `ret 0`, the caller pops.
+  Only `this` is in ECX. (`regs=c` on a free function then means a static function or a wrong name.)
+- Only functions that need reading are printed, with their neighbours. `... N named functions ...` stands for the rest.
+- `guess=id(0.60)` or `(0.80)`: the function that stands in the same place between known calls, table slots or
+  start-up entries. `same place in chs-1.1 @rva (p): ...` is what a reader saw in that function of the older
+  build. Check that **this** code does it. The body may have grown: the same function with an expansion's
+  additions keeps its name (say what was added). A different function in the same place is `renamed`, `new` or `rejected`.
+- `slot says ... (n votes, m against)`: the method whose table slot this function fills, from the named functions
+  in the same slot of related classes. With two votes or more and none against it was
+  right in 1,197 of 1,201 tests; the other four are small bodies merged with an unrelated function. Its class comes
+  from the exe's own type data. Take it, but look at the body.
+- **Classes changed.** If the exe's own class (in `vtable=`) differs from the class in the map symbol, the exe is
+  right: `new` with the class the exe gives (`t_script_action<52>::write`), not the map symbol.
+- **`new`**: no map symbol exists. Write a full declaration in `name`, in the style of the code base (`snake_case`,
+  classes `t_...`): `virtual void __thiscall t_quest_window::on_idle(void)`, `bool __cdecl is_expansion_active(int)`.
+  The class: from the vtable, from the type a caller passes in ECX, or from the constructor. A file-static helper
+  is `static ...`. Unknown parameter types: `int`, `void *`. `evidence` then begins with one of
+    - `proven:`     the name follows from the exe: table slot, RTTI class of a constructor or destructor, a
+                    library template with its type, a text that names it
+    - `described:`  you chose the name for what the code does
+  Search the map first (`sym REGEX`): most small functions of an old class are old. Two different functions never get the same declaration.
+- Do not invent when the purpose is unclear: `unsure`, with what the code does in the evidence.
+
 ## Verdicts
 
-Write tab-separated `work/chs-1.1/verdicts/2/NNN.tsv` (NNN = packet number, three digits), header line
+Write tab-separated `work/<target>/verdicts/2/NNN.tsv` (NNN = packet number, three digits), header line
 
-    rva	verdict	map_id	also	evidence
+    rva	verdict	map_id	also	evidence            (complete-3.0:  rva	verdict	map_id	also	name	evidence)
 
 one row for **every** release function printed in the packet that is not marked DONE:
 
 - `confirmed`  the code does what the proposed guess says
 - `renamed`    the code is another map symbol (or had no guess): `map_id` says which
 - `rejected`   the guess is wrong and you cannot prove another symbol; leave `map_id` empty
+- `new`        (newer builds) no map symbol: `name` holds the declaration, `map_id` stays empty
 - `unsure`     not decided; `map_id` = best candidate or empty
 - A piece of another function, or data, is `rejected` with an empty `map_id` and evidence that
   begins `not a function start:` and names the function it belongs to.
@@ -137,5 +165,5 @@ Templates (`std::vector<T>`, `t_counted_ptr<T>`): the operation is usually clear
 is not. Confirm only when something fixes the type (element size with callers, destructor called,
 vtable). Otherwise `unsure` with the operation in the evidence.
 
-When done run `tools/py tools/asmview.py chs-1.1 check work/chs-1.1/verdicts/2/NNN.tsv` and resolve
+When done run `tools/py tools/asmview.py <target> check work/<target>/verdicts/2/NNN.tsv` and resolve
 every line it prints (a `hint:` line only needs a second look): by re-reading the code, never by deleting the evidence or bending a verdict.

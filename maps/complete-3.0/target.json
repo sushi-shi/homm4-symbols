@@ -4,6 +4,8 @@
   "sha256": "2eb82f32ab744ad7c272e32a950adcef3f20d8ab27572023f1084fd6519f61f2",
   "version": "Complete 3.0, English; PE resource version 3.0WoW",
   "image_base": "0x400000",
+  "calling_convention": "cdecl",
+  "names_from": "chs-1.1",
   "address_tag": "COMPLETE_3",
   "source": "cht-1.x",
   "mapping_scope": "checked map RTTI/vftables and certified virtual functions (A), reviewed CHT retail function transfers (B/C), remaining unreviewed function proposals (D; not a best guess)",

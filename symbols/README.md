@@ -8,7 +8,7 @@ The leaked debug map and what `tools/` mines from it. Target-independent.
 | `symbols.tsv` | Every public and static symbol; `id` = map line number |
 | `objs.tsv` | Translation units in `.text` link order |
 | `segments.tsv` | Section contributions |
-| `fixups_per_func.tsv` | Absolute-address fixups per function |
+| `fixups_per_func.tsv` | Relative fixups (calls, jumps to other functions) per function |
 | `dyninit.tsv` | `_$E` static-init routines with owner-based names |
 | `compgen.tsv` | Short names for other compiler-generated symbols |
 
@@ -34,7 +34,8 @@ Measured with VC6 (SP3) on generated programs, `/Od /GZ`, and checked on this ma
 
 ## Not used yet
 
-- `FIXUPS` lists every relocation of the debug build, calls included. With the size this checks reconstructed source compiled
+- `FIXUPS` lists every relative relocation of the debug build: calls and jumps to other functions, no addresses of data.
+  With the size this checks reconstructed source compiled
   with `/Od /GZ`, also for functions that the release expanded everywhere.
 - Global variables in definition order with their sizes (`.data`, `.bss`, `.rdata`), function-local statics with their scope.
 - `??_R1` names hold the offset of a base class, `C:\work\game\...` strings the original file paths, `_$E` numbers a counter

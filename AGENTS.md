@@ -54,10 +54,11 @@ Planned: typed `this`-calls (an ECX=`this` call inside `C::m` must reach a metho
   a 2.2GS exe, likely the CHS Gathering Storm disc from a non-NWC shop (`C:\work\game`;
   NWC uses `C:\Work\…`). The debug exe and PDB were never found.
 - Format: segments, "Publics by Value", "Static symbols" (not globally sorted), `FIXUPS:` lines
-  (start rva + 32-bit deltas, no targets). They hold **every relocation site, calls included**, not
-  only absolute addresses: VC6 `/Od /GZ` output of the STL templates reproduces 241 of 300 map
-  functions with the same size and all the same site offsets (76 when calls are left out). A source
-  candidate built `/Od /GZ` can therefore be checked against the map. Row:
+  (start rva + 32-bit deltas, no targets). They hold **only the relative sites**: calls, and jumps to other
+  functions. Addresses of variables, texts, vtables and handed-over functions are missing (all 2,123
+  25-byte `atexit` stubs, two calls and one address, count 2). Of 270 STL functions that VC6 `/Od /GZ`
+  builds at the map's size, 268 have the same relative sites. A source candidate built `/Od /GZ` can
+  therefore be checked against the map. Row:
   `SSSS:OOOOOOOO name VA [f] [i] [lib:]obj`; always use the VA column. No sizes: `symbols.tsv`
   sizes are gaps, i.e. upper bounds.
 - 71,988 symbols, 585 game TUs in alphabetical link order. Functions: 9,469 plain, 32,923 inline,

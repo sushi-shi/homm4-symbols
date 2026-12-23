@@ -766,13 +766,14 @@ class Image:
 
 
 def find_xcu(im):
-    """_initterm(__xc_a, __xc_z): the largest `push z; push a; call` table in .data."""
+    """_initterm(__xc_a, __xc_z): the largest table of code addresses in .data given to a call as `push z; push a`."""
     tlo, thi = im.secs[".text"]
     dlo, dhi = im.secs[".data"]
     best = None
     for mm in re.finditer(rb"\x68(....)\x68(....)\xe8", im.rd(tlo, thi - tlo), re.S):
         z, a = struct.unpack("<I", mm[1])[0], struct.unpack("<I", mm[2])[0]
-        if dlo <= a < z < dhi and z - a <= 0x10000 and (best is None or z - a > best[1] - best[0]):
+        if dlo <= a < z < dhi and z - a <= 0x10000 and (best is None or z - a > best[1] - best[0]) and \
+                all(not v or tlo <= v < thi for v in struct.unpack(f"<{(z - a) // 4}I", im.rd(a, (z - a) // 4 * 4))):
             best = (a, z)
     return best
 
