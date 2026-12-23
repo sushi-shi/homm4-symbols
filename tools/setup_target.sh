@@ -11,8 +11,8 @@ SCAN_END=$(tools/py -c 'import sys; sys.path.insert(0, "tools"); import paths; m
 mkdir -p work/bin work/ghidra "work/$T"
 [ -x work/bin/nw ] || nix shell --offline nixpkgs#gcc -c gcc -O2 -o work/bin/nw tools/nw.c -lm
 export GHIDRA_HEADLESS_MAXMEM=6G
-ghidra-analyzeHeadless work/ghidra homm4/"$T" -import "$EXE" -overwrite -loader PeLoader \
+ghidra-analyzeHeadless work/ghidra "homm4_$T/$T" -import "$EXE" -overwrite -loader PeLoader \
   -analysisTimeoutPerFile 7200 > "work/$T/ghidra-import.log" 2>&1
-ghidra-analyzeHeadless work/ghidra homm4/"$T" -process heroes4.exe -scriptPath tools/ghidra \
+ghidra-analyzeHeadless work/ghidra "homm4_$T/$T" -process heroes4.exe -scriptPath tools/ghidra \
   -postScript PaddedFunctionStarts.java "$SCAN_END" > "work/$T/ghidra-padded.log" 2>&1
 grep -h 'candidates' "work/$T/ghidra-padded.log"

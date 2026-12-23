@@ -1,0 +1,7 @@
+{
+  "id": "ru-1.0",
+  "exe": "binaries/ru-1.0/heroes4.exe",
+  "sha256": "fc3446f3abdb0f9f79e86440e462f5476c9e8d68b9891348f5316d093d182712",
+  "version": "Russian 1.0 retail, PE linked 2002-03-07",
+  "image_base": "0x400000"
+}

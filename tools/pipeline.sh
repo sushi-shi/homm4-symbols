@@ -5,7 +5,7 @@ set -euo pipefail
 cd "$(dirname "$0")/.."
 T=${1:?target id}
 export GHIDRA_HEADLESS_MAXMEM=6G
-GH="ghidra-analyzeHeadless work/ghidra homm4/$T -process heroes4.exe -noanalysis -readOnly -scriptPath tools/ghidra"
+GH="ghidra-analyzeHeadless work/ghidra homm4_$T/$T -process heroes4.exe -noanalysis -readOnly -scriptPath tools/ghidra"
 
 SOURCE=$(tools/py -c 'import sys; sys.path.insert(0, "tools"); import paths; print(paths.target_meta(sys.argv[1]).get("source", "map"))' "$T")
 if [ "$SOURCE" != map ]; then
@@ -33,7 +33,7 @@ tools/py tools/mine_fixups.py
 # 2. facts about the target exe -> work/<target>/features/
 tools/py tools/name_dyninit.py          # static-init roles (symbols/dyninit.tsv, work/<target>/dyninit.tsv); reads the exe
 tools/py tools/dyninit_join.py "$T" --rvas > "work/$T/dyninit_rvas.txt"
-ghidra-analyzeHeadless work/ghidra homm4/"$T" -process heroes4.exe -scriptPath tools/ghidra \
+ghidra-analyzeHeadless work/ghidra "homm4_$T/$T" -process heroes4.exe -scriptPath tools/ghidra \
   -postScript CreateFunctionsAt.java "$PWD/work/$T/dyninit_rvas.txt" > "work/$T/ghidra-dyninit.log" 2>&1
 grep -h 'created' "work/$T/ghidra-dyninit.log"
 $GH -postScript ExportFeatures.java "$PWD/work/$T/features" > "work/$T/ghidra-export.log" 2>&1

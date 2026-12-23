@@ -21,6 +21,33 @@ def read_tsv(path):
         return list(csv.DictReader(f, delimiter="\t"))
 
 
+def constructors(target, facts, img):
+    """Functions that only look like static-init routines: ordinary constructors of globals.
+
+    A `_$E` routine has no `this`, takes no argument and has at most one caller.
+    """
+    import capstone
+    md = capstone.Cs(capstone.CS_ARCH_X86, capstone.CS_MODE_32)
+    called = collections.Counter(c for f in facts.values() for c in set(f["calls"]))
+
+    def uses_this(x):
+        for _, _, op, ar in md.disasm_lite(img[x:x + min(160, facts[x]["size"])], x):
+            d, _, s = ar.partition(", ")
+            if op == "push" and d == "ecx":                  # makes room on the stack
+                continue
+            if op in ("call", "ret", "jmp") or op.startswith("rep") or (op, ar) in (("xor", "ecx, ecx"), ("or", "ecx, 0xffffffff")):
+                return False
+            if "ecx" in s or "[ecx" in d:
+                return True
+            if d == "ecx":
+                return op not in ("mov", "lea", "movzx", "movsx", "pop")
+        return False
+
+    rows = {int(r["rva"], 16): r["role"] for r in read_tsv(paths.work(target, "dyninit.tsv")) if r["role"] != "global"}
+    return {x for x, role in rows.items() if x in facts and
+            (facts[x]["ret"] > 0 or called[x] > 1 or role == "ctor" and uses_this(x))}
+
+
 def join(target):
     """-> list of dict(map_id, rva, kind, role, name, conf)"""
     tpath = paths.work(target, "dyninit.tsv")

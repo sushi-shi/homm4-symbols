@@ -82,8 +82,10 @@ import paths  # noqa: E402
 
 MINED = paths.SYMBOLS
 SYMS = paths.symbols("symbols.tsv")
-CHT_EXE = paths.exe("cht-1.x")
-CHT_OUT = os.path.dirname(paths.work("cht-1.x", "dyninit.tsv"))
+# `--target ID` pairs another 1.x build; only the cht-1.x run writes the map-side tables
+TARGET = sys.argv[sys.argv.index("--target") + 1] if "--target" in sys.argv else "cht-1.x"
+CHT_EXE = paths.exe(TARGET)
+CHT_OUT = os.path.dirname(paths.work(TARGET, "dyninit.tsv"))
 
 E_RE = re.compile(r"^_\$E(\d+)$")
 TSUFFIX_RE = re.compile(r"@\$([DE])$")                     # ?member@scope@@$D / $E
@@ -1097,7 +1099,9 @@ def main():
     dyn = name_map(rows, objs, snames)
     cht = release_rows(rel, dyn, info, objs, snames) if rel else None
 
-    with open(os.path.join(MINED, "dyninit.tsv"), "w") as f:
+    side = MINED if TARGET == "cht-1.x" else CHT_OUT + "/map-side"
+    os.makedirs(side, exist_ok=True)
+    with open(os.path.join(side, "dyninit.tsv"), "w") as f:
         f.write("id\tva\tsize\tlib\tobj\tmangled\trole\tkind\tgroup\txcu_pred\towner_mangled\t"
                 "owner\tsema\tconf\tevidence\n")
         for d in sorted(dyn, key=lambda d: (d["r"]["va"], d["r"]["id"])):
@@ -1108,7 +1112,7 @@ def main():
                     f"{d['conf']}\t{d['ev']}\n")
 
     ncg = collections.Counter()
-    with open(os.path.join(MINED, "compgen.tsv"), "w") as f:
+    with open(os.path.join(side, "compgen.tsv"), "w") as f:
         f.write("id\tva\tsize\tkind\tlib\tobj\tfamily\tmangled\tsema\n")
         for r in rows:
             cg = compgen_name(r)

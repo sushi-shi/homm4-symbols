@@ -1,0 +1,7 @@
+{
+  "id": "us-2.2",
+  "exe": "binaries/us-2.2/heroes4.exe",
+  "sha256": "1deb844ce08a40373bf35a68cf03ac434062bd4dc5f083326bbdbf8a740370dd",
+  "version": "English 2.2 retail, PE linked 2002-10-09",
+  "image_base": "0x400000"
+}
