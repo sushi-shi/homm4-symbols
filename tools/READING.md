@@ -105,7 +105,7 @@ neighbours in the same obj.
 - **Base before derived.** A deleting destructor can come before the destructor it calls, and
   exception classes or base destructors before their map position. Order is only a hint for
   inlines; the body decides.
-- `~map` or `~_Tree`? When the whole destructor is expanded (sizes 0xea to 0xf3), a call of `d66b0` means `~map`; without it
+- `~map` or `~_Tree`? When the whole destructor is expanded (sizes 0xea to 0xf3), a call of `d66b0` (chs-1.1) means `~map`; without it
   (0xde, 0xe7) it is `~_Tree`. The target of an exit stub (`mov ecx, X; jmp`) of a static map is always `~map`.
   The 0x6c-byte form fits both: go by the position among the inline functions of the obj.
 - `map::find` holds the iterator it returns in ECX, `_Tree::find` in EDX (both pairs seen so far).

@@ -42,6 +42,7 @@ import sys
 
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 import dyninit_join  # noqa: E402
+from dyninit_join import FUNC_ROLES  # noqa: E402
 import paths  # noqa: E402
 import rtti_join  # noqa: E402
 
@@ -132,6 +133,40 @@ def finish(target, rows):
         from vftable_functions import main as recover
         recover(target, [dict(r, rva=f'{rva:x}') for rva, r in rows.items()])
     write_names(target, apply_reviews(target, rows))
+
+
+def by_text(target, source):
+    """Start-up routines of both builds that mention the same text; a text of one variable is a safe key, its number is not.
+
+      source  adventure_frame#30  "game_menu"              target  #26  "quit"         (new)
+              adventure_frame#31  "system_menu"                    #27  "game_menu"    = #30 there
+    -> pairs to add, and {rva: text} here, {map id: text} there to refuse names that were given by number
+    """
+    key = {}
+    for t in (source, target):
+        slots, text = collections.defaultdict(lambda: collections.defaultdict(list)), {}
+        for r in read_tsv(paths.work(t, "dyninit.tsv")):
+            slots[r["slot"]][r["role"]].append(int(r["rva"], 16))
+            text[r["slot"]] = text.get(r["slot"]) or r["hint"]
+        key[t] = slots, text
+    was = {(r["kind"], int(r["rva"], 16)): r for r in read_tsv(paths.maps(source, "names.tsv"))}
+    kind = lambda role: "data" if role == "global" else "func"
+    here = {x: key[target][1][s] for s, q in key[target][0].items() for xs in q.values() for x in xs}
+    there = {was[kind(role), x]["map_id"]: key[source][1][s] for s, q in key[source][0].items()
+             for role, xs in q.items() for x in xs if (kind(role), x) in was}
+    only = {}
+    for t, (_, text) in key.items():
+        count = collections.Counter(text.values())
+        only[t] = {v: s for s, v in text.items() if v and count[v] == 1}
+    pairs = []
+    for v in only[source].keys() & only[target].keys():
+        a, b = key[source][0][only[source][v]], key[target][0][only[target][v]]
+        for role in sorted(FUNC_ROLES & a.keys() & b.keys()):
+            r = was.get(("func", a[role][0]))
+            if len(a[role]) == len(b[role]) == 1 and r and r["map_id"]:
+                pairs.append(dict(map_id=r["map_id"], rva=b[role][0], role=role, conf=max(r["tier"], "B"), text=v,
+                                  name="" if r["demangled"] else r["name"]))
+    return pairs, here, there
 
 
 def built_globals(target, source, rows):
@@ -240,9 +275,17 @@ def read_names(target, add, rows, syms):
         else:
             plain(x, r["name"], tier, "carried", note)
     source = paths.target_meta(target).get("names_from")
+    said, here, there = by_text(target, source) if source else ([], {}, {})
+    for d in said:
+        if d["rva"] not in rows:
+            add(d["rva"], size(d["rva"]), "func", d["conf"], d["map_id"], "dyninit-text", f"mentions {d['text']}", name=d["name"])
     built = built_globals(target, source, rows) if source else None
+    other = {}                                               # named by its number, but it says something else
     for d in dyninit_join.join(target) + (built or []):
         x = d["rva"]
+        if d["kind"] == "func" and here.get(x, "") != there.get(d["map_id"], ""):
+            other[x] = "$" + d["role"]
+            continue
         if x not in rows and not (source and d["kind"] == "data" and "from" not in d):
             add(x, size(x) if d["kind"] == "func" else "", d["kind"], d["conf"], d["map_id"], f"dyninit-{d['role']}",
                 d.get("from") or f"owner-conf-{d['conf']}", name=d["name"])
@@ -268,6 +311,17 @@ def read_names(target, add, rows, syms):
     for x, m in V.name.items():                      # exit routines and what the matcher proved without a reader
         if x not in rows and x in V.sure and x in V.anchor:
             add(x, size(x), "func", "B", m, "anchor", V.anchor[x])
+    # `mov eax, [ecx]; jmp [eax + n]` calls slot n of any class: the body is the name
+    calls = {int(m[1]): i for i, q in syms.items() if (m := re.search(r"`vcall'\{(\d+)", q["demangled"] or ""))}
+    for x in V.F:
+        b = V.img[x:x + 8]
+        if b[:4] in (b"\x8b\x01\xff\x60", b"\x8b\x01\xff\xa0"):
+            n = b[4] if b[3] == 0x60 else int.from_bytes(b[4:8], "little")
+            rows.pop(x, None)
+            if n in calls:
+                add(x, size(x), "func", "A", calls[n], "thunk", f"jumps to table offset {n:#x}")
+            else:
+                plain(x, f"[thunk]: __thiscall `vcall'{{{n}, {{flat}}}}", "A", "thunk", f"jumps to table offset {n:#x}")
     # `sub ecx, n; jmp f` is the adjustor thunk of f; the map names some of them
     thunks = {}
     for i, q in syms.items():
@@ -276,6 +330,8 @@ def read_names(target, add, rows, syms):
             thunks[re.sub(r"\[thunk\]:|`adjustor\{\d+\}'| ", "", q["demangled"]), int(m[1])] = i
     for x in sorted(V.F):
         y = virtuals.follow_thunk(V.img, x)
+        if y != x and x in rows and rows[x]["method"] == "carried" and "[thunk]" not in rows[x]["demangled"]:
+            rows.pop(x)                                      # the name of an ordinary function
         if y != x and y in rows and x not in rows:
             b = V.img[x:x + 6]
             n = b[2] if b[:2] == b"\x83\xe9" else int.from_bytes(b[2:6], "little") if b[:2] == b"\x81\xe9" else 0
@@ -287,7 +343,8 @@ def read_names(target, add, rows, syms):
                       f"adjusts this by {n:#x} and jumps to {y:x}" if n else f"jumps to {y:x}")
     for x in V.F:                                    # start-up and exit routines without a map partner: role and owner only
         if x not in rows and x in V.static:
-            plain(x, V.static[x], "C", "dyninit-role", "start-up or exit routine; no single map symbol fits")
+            plain(x, other.get(x) or V.static[x], "C", "dyninit-role",
+                  f"mentions {here[x]}" if x in other and here[x] else "start-up or exit routine; no single map symbol fits")
     place_template_statics(rows, syms)
     left = [x for x in V.F if x not in rows]
     no = {int(r["rva"], 16) for r in reviews if r["verdict"] == "rejected"}

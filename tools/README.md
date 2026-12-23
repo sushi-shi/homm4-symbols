@@ -120,7 +120,11 @@ other texts, other callees, other instructions. (`e11` and `e30` are the campaig
 the game's files.) What readers of the target decided stands and places its neighbours. All 632 deleting destructors that can be judged by their vtable then have the right class;
 before that step 14 of 635 were swapped with a class of equal code. The remaining functions are read, as below.
 
-A global takes its name from the start-up function that builds it (`emit_map.py`, `built_globals`).
+A start-up function takes its name from the text it mentions, when only one in each build does (`by_text`): against 2,467
+names carried by code this was never wrong, while counting them file by file was wrong 221 times, because Complete added
+some in between. A global takes its name from the start-up function that builds it (`built_globals`), and a start-up
+function for template statics from the file it stands behind, since files are linked in alphabetical order
+(`place_template_statics`).
 
 ### Retail assembly comparison (Complete), the older method
 
