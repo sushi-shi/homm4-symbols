@@ -93,10 +93,29 @@ def scoped(dem, mangled):
     return q.replace("`scalar deleting dtor'", "~deleting").replace("`vector deleting dtor'", "~deleting")[:80]
 
 
+def cached(name, inputs, make):
+    """The value of make(), kept in work/cache until one of the input files changes. Readers call this tool all the time."""
+    p = os.path.join(paths.ROOT, "work/cache", name + ".pkl")
+    key = [(f, os.stat(f).st_mtime_ns, os.stat(f).st_size) for f in inputs]
+    try:
+        with open(p, "rb") as f:
+            if pickle.load(f) == key:
+                return pickle.load(f)
+    except (OSError, EOFError, pickle.PickleError):
+        pass
+    value = make()
+    os.makedirs(os.path.dirname(p), exist_ok=True)
+    with open(f"{p}.{os.getpid()}", "wb") as f:
+        pickle.dump(key, f); pickle.dump(value, f, pickle.HIGHEST_PROTOCOL)
+    os.replace(f.name, p)
+    return value
+
+
 class View:
     def __init__(self, target):
         self.t = target
-        items, syms = align.load_map()
+        tables = [paths.symbols(f) for f in sorted(os.listdir(paths.SYMBOLS)) if f.endswith(".tsv")]
+        items, syms = cached("map", tables + [align.__file__, sig.__file__], align.load_map)
         self.sym = {s["id"]: s for s in syms}
         self.items = [i for i in items if i["cat"] != "thunk"]
         self.cat = {i["id"]: i["cat"] for i in items}
@@ -266,15 +285,20 @@ class View:
 
     def code(self):
         if not hasattr(self, "_c"):
-            self._c, cur = {}, None
             src = paths.work(self.t, "all.c")
-            for line in open(src, errors="replace") if os.path.exists(src) else ():
-                if line.startswith("//// "):
-                    cur = int(line[5:], 16)
-                    self._c[cur] = []
-                elif line.strip():
-                    self._c[cur].append(line.rstrip("\n"))
+            self._c = cached(f"c-{self.t}", [src], lambda: self.read_code(src)) if os.path.exists(src) else {}
         return self._c
+
+    @staticmethod
+    def read_code(src):
+        out, cur = {}, None
+        for line in open(src, errors="replace"):
+            if line.startswith("//// "):
+                cur = int(line[5:], 16)
+                out[cur] = []
+            elif line.strip():
+                out[cur].append(line.rstrip("\n"))
+        return out
 
     def readable(self, x):
         """Static-init routines are named exactly and thunks take the name of their target."""
