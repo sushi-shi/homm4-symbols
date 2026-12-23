@@ -24,6 +24,6 @@ a scratch folder `read-NNN/` outside the repository (NNN = your first packet). D
 do not commit, do not use the network, do not start other agents, keep commands light: the machine
 is shared.
 
-Final message, at most 25 lines: per packet the counts of confirmed, renamed, rejected and unsure;
+Final message, at most 25 lines: per packet the counts of each verdict;
 wrong guesses that share a cause the matcher could learn; wrong names you noticed outside your
 packets, as `rva: id, why`; anything in the packets that misled you.

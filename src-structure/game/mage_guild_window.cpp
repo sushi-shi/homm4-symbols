@@ -1,7 +1,7 @@
 // mage_guild_window.cpp — generated source carcass, not a buildable reconstruction.
 // Source [A]: anonymous-namespace source tag: C:\work\game\mage_guild_window.cpp
 // Target: chs-1.1; sha256=749411d9854988cbdf6e4a6d3d9b67fe9bb517cf95c32840e6eb6957bb7f3c18
-// Accounted 155/254 (A:103 B:22 C:30); unaccounted 99; skipped std 45.
+// Accounted 154/254 (A:103 B:22 C:29); unaccounted 100; skipped std 45.
 // Debug signatures; arg_N names are synthetic. Bodies and initial values are unavailable.
 // map:N identifies ../symbols.tsv map_id (full signatures, evidence, and address provenance).
 // VA_CHS_1_1/DATA_CHS_1_1: absolute VAs; confidence: A/B/C. Pointer-chain evidence uses RVAs.
@@ -35,16 +35,16 @@ VA_CHS_1_1_COMPGEN(UNACCOUNTED, UNKNOWN_SIZE, STATIC_ATEXIT, "mage_guild_window#
 VA_CHS_1_1_COMPGEN(0x006f87a0, 0xa, STATIC_DTOR, "mage_guild_window#2")
 
 // confidence:C; dyninit-init; owner-conf-C; map:64740; name:C (dyninit; see ledger)
-VA_CHS_1_1_COMPGEN(0x006f87b0, 0x11, STATIC_INIT_DISPATCH, k_frame_bitmaps)
+VA_CHS_1_1_COMPGEN(0x006f87b0, 0x11, STATIC_INIT_DISPATCH, "mage_guild_window#3")
 
 // confidence:C; dyninit-ctor; owner-conf-C; map:64741; name:C (dyninit; see ledger)
-VA_CHS_1_1_COMPGEN(0x006f87d0, 0xd8, STATIC_CTOR, k_frame_bitmaps)
+VA_CHS_1_1_COMPGEN(0x006f87d0, 0xd8, STATIC_CTOR, "mage_guild_window#3")
 
 // name:C; dyninit; see ledger; map:64742
-VA_CHS_1_1_COMPGEN(UNACCOUNTED, UNKNOWN_SIZE, STATIC_ATEXIT, k_frame_bitmaps)
+VA_CHS_1_1_COMPGEN(UNACCOUNTED, UNKNOWN_SIZE, STATIC_ATEXIT, "mage_guild_window#3")
 
 // confidence:C; dyninit-dtor; owner-conf-C; map:64743; name:C (dyninit; see ledger)
-VA_CHS_1_1_COMPGEN(0x006f88b0, 0xa, STATIC_DTOR, k_frame_bitmaps)
+VA_CHS_1_1_COMPGEN(0x006f88b0, 0xa, STATIC_DTOR, "mage_guild_window#3")
 
 // confidence:C; dyninit-init; owner-conf-C; map:64744; name:C (dyninit; see ledger)
 VA_CHS_1_1_COMPGEN(0x006f88c0, 0x11, STATIC_INIT_DISPATCH, "mage_guild_window#4")
@@ -1119,8 +1119,8 @@ t_external_string k_text_cost; // Initial value unavailable.
 DATA_CHS_1_1(0x00a08318)
 t_pointer_cache<t_font> k_script_font; // Initial value unavailable.
 
-// confidence:C; dyninit-global; owner-conf-C; map:60269
-DATA_CHS_1_1(0x00a08308)
+// name:A; map symbol; map:60269
+DATA_CHS_1_1(UNACCOUNTED)
 t_bitmap_group_cache const k_frame_bitmaps; // Initial value unavailable.
 
 // confidence:B; dyninit-global; owner-conf-B; map:60270

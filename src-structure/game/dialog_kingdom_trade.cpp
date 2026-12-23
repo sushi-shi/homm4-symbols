@@ -1,7 +1,7 @@
 // dialog_kingdom_trade.cpp — generated source carcass, not a buildable reconstruction.
 // Source [B]: inferred .cpp basename from map object; extension not recorded
 // Target: chs-1.1; sha256=749411d9854988cbdf6e4a6d3d9b67fe9bb517cf95c32840e6eb6957bb7f3c18
-// Accounted 52/81 (A:38 B:6 C:8); unaccounted 29; skipped std 16.
+// Accounted 52/81 (A:38 B:10 C:4); unaccounted 29; skipped std 16.
 // Debug signatures; arg_N names are synthetic. Bodies and initial values are unavailable.
 // map:N identifies ../symbols.tsv map_id (full signatures, evidence, and address provenance).
 // VA_CHS_1_1/DATA_CHS_1_1: absolute VAs; confidence: A/B/C. Pointer-chain evidence uses RVAs.
@@ -16,16 +16,16 @@ VA_CHS_1_1_COMPGEN(0x0067eff0, 0x15, STATIC_INIT_DISPATCH, "dialog_kingdom_trade
 // name:C; dyninit; see ledger; map:65905
 VA_CHS_1_1_COMPGEN(UNACCOUNTED, UNKNOWN_SIZE, STATIC_CTOR, "dialog_kingdom_trade#1")
 
-// confidence:C; dyninit-init; owner-conf-C; map:65906; name:C (dyninit; see ledger)
+// confidence:B; dyninit-init; owner-conf-B; map:65906; name:B (dyninit; see ledger)
 VA_CHS_1_1_COMPGEN(0x0067f010, 0x11, STATIC_INIT_DISPATCH, k_kingdom_trade_bitmaps)
 
-// confidence:C; dyninit-ctor; owner-conf-C; map:65907; name:C (dyninit; see ledger)
+// confidence:B; dyninit-ctor; owner-conf-B; map:65907; name:B (dyninit; see ledger)
 VA_CHS_1_1_COMPGEN(0x0067f030, 0xd8, STATIC_CTOR, k_kingdom_trade_bitmaps)
 
-// name:C; dyninit; see ledger; map:65908
+// name:B; dyninit; see ledger; map:65908
 VA_CHS_1_1_COMPGEN(UNACCOUNTED, UNKNOWN_SIZE, STATIC_ATEXIT, k_kingdom_trade_bitmaps)
 
-// confidence:C; dyninit-dtor; owner-conf-C; map:65909; name:C (dyninit; see ledger)
+// confidence:B; dyninit-dtor; owner-conf-B; map:65909; name:B (dyninit; see ledger)
 VA_CHS_1_1_COMPGEN(0x0067f110, 0xa, STATIC_DTOR, k_kingdom_trade_bitmaps)
 
 // confidence:C; dyninit-init; owner-conf-C; map:65910; name:C (dyninit; see ledger)
@@ -402,6 +402,6 @@ DATA_CHS_1_1_COMPGEN(0x009bbb18, "t_bound_handler_2<t_dialog_kingdom_trade, t_sc
 
 // === .bss (1 symbols) ===
 
-// confidence:C; dyninit-global; owner-conf-C; map:60210
+// confidence:B; dyninit-global; owner-conf-B; map:60210
 DATA_CHS_1_1(0x00a03fe8)
 t_bitmap_group_cache k_kingdom_trade_bitmaps; // Initial value unavailable.

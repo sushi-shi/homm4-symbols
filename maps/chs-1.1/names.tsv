@@ -3458,8 +3458,8 @@ ff40	d3	func	A	?reconstruct_from_map@t_abstract_script_action@@SA?AV?$t_counted_
 97e50	a	func	C	adventure_frame#22$dtor		dyninit-dtor	owner-conf-C	69978	004ef84b	adventure_frame.obj		
 97e60	1b	func	C	adventure_frame#23$init		dyninit-init	owner-conf-C	69979	004ef861	adventure_frame.obj		
 97e80	a	func	C	adventure_frame#23$dtor		dyninit-dtor	owner-conf-C	69982	004ef8ab	adventure_frame.obj		
-97e90	1b	func	C	k_text_marketplace$init		dyninit-init	owner-conf-C	69983	004ef8c1	adventure_frame.obj		
-97eb0	a	func	C	k_text_marketplace$dtor		dyninit-dtor	owner-conf-C	69986	004ef90b	adventure_frame.obj		
+97e90	1b	func	C	adventure_frame#24$init		dyninit-init	owner-conf-C	69983	004ef8c1	adventure_frame.obj		
+97eb0	a	func	C	adventure_frame#24$dtor		dyninit-dtor	owner-conf-C	69986	004ef90b	adventure_frame.obj		
 97ec0	1b	func	C	adventure_frame#25$init		dyninit-init	owner-conf-C	69987	004ef921	adventure_frame.obj		
 97ee0	a	func	C	adventure_frame#25$dtor		dyninit-dtor	owner-conf-C	69990	004ef96b	adventure_frame.obj		
 97ef0	1b	func	C	adventure_frame#26$init		dyninit-init	owner-conf-C	69991	004ef981	adventure_frame.obj		
@@ -3542,9 +3542,9 @@ ff40	d3	func	A	?reconstruct_from_map@t_abstract_script_action@@SA?AV?$t_counted_
 998e0	11	func	C	adventure_frame#53$init		dyninit-init	owner-conf-C	70099	004f0c6d	adventure_frame.obj		
 99900	d2	func	C	adventure_frame#53$ctor		dyninit-ctor	owner-conf-C	70100	004f0c83	adventure_frame.obj		
 999e0	a	func	C	adventure_frame#53$dtor		dyninit-dtor	owner-conf-C	70102	004f0d18	adventure_frame.obj		
-999f0	11	func	C	g_quit_dialog$init		dyninit-init	owner-conf-C	70103	004f0d2e	adventure_frame.obj		
-99a10	d2	func	C	g_quit_dialog$ctor		dyninit-ctor	owner-conf-C	70104	004f0d44	adventure_frame.obj		
-99af0	a	func	C	g_quit_dialog$dtor		dyninit-dtor	owner-conf-C	70106	004f0dd9	adventure_frame.obj		
+999f0	11	func	C	adventure_frame#54$init		dyninit-init	owner-conf-C	70103	004f0d2e	adventure_frame.obj		
+99a10	d2	func	C	adventure_frame#54$ctor		dyninit-ctor	owner-conf-C	70104	004f0d44	adventure_frame.obj		
+99af0	a	func	C	adventure_frame#54$dtor		dyninit-dtor	owner-conf-C	70106	004f0dd9	adventure_frame.obj		
 99b00	11	func	C	adventure_frame#55$init		dyninit-init	owner-conf-C	70107	004f0def	adventure_frame.obj		
 99b20	d2	func	C	adventure_frame#55$ctor		dyninit-ctor	owner-conf-C	70108	004f0e05	adventure_frame.obj		
 99c00	a	func	C	adventure_frame#55$dtor		dyninit-dtor	owner-conf-C	70110	004f0e9a	adventure_frame.obj		
@@ -6422,13 +6422,13 @@ ffe60	412	func	A	?erase@?$_Tree@V?$t_counted_ptr@Vt_combat_creature@@@@V1@U_Kfn@
 146370	11	func	B	k_text_experience$init		dyninit-init	owner-conf-B	69337	005f68ee	basic_dialog.obj		
 146390	d2	func	B	k_text_experience$ctor		dyninit-ctor	owner-conf-B	69338	005f6904	basic_dialog.obj		
 146470	a	func	B	k_text_experience$dtor		dyninit-dtor	owner-conf-B	69340	005f6999	basic_dialog.obj		
-146480	11	func	C	k_stat_icons_82$init		dyninit-init	owner-conf-C	69341	005f69af	basic_dialog.obj		
-1464a0	d8	func	C	k_stat_icons_82$ctor		dyninit-ctor	owner-conf-C	69342	005f69c5	basic_dialog.obj		
-146580	a	func	C	k_stat_icons_82$dtor		dyninit-dtor	owner-conf-C	69344	005f6a61	basic_dialog.obj		
+146480	11	func	B	k_stat_icons_82$init		dyninit-init	owner-conf-B	69341	005f69af	basic_dialog.obj		
+1464a0	d8	func	B	k_stat_icons_82$ctor		dyninit-ctor	owner-conf-B	69342	005f69c5	basic_dialog.obj		
+146580	a	func	B	k_stat_icons_82$dtor		dyninit-dtor	owner-conf-B	69344	005f6a61	basic_dialog.obj		
 146590	f7	func	A	?add_experience@t_basic_dialog@@QAEXH@Z	public: void __thiscall t_basic_dialog::add_experience(int)	read	calls add_statistic with the icon "experience" and k_text_experience; one int argument	15804	005f6a77	basic_dialog.obj		
-146690	11	func	C	k_stat_icons_44$init		dyninit-init	owner-conf-C	69345	005f6b0a	basic_dialog.obj		
-1466b0	d8	func	C	k_stat_icons_44$ctor		dyninit-ctor	owner-conf-C	69346	005f6b20	basic_dialog.obj		
-146790	a	func	C	k_stat_icons_44$dtor		dyninit-dtor	owner-conf-C	69348	005f6bbc	basic_dialog.obj		
+146690	11	func	B	k_stat_icons_44$init		dyninit-init	owner-conf-B	69345	005f6b0a	basic_dialog.obj		
+1466b0	d8	func	B	k_stat_icons_44$ctor		dyninit-ctor	owner-conf-B	69346	005f6b20	basic_dialog.obj		
+146790	a	func	B	k_stat_icons_44$dtor		dyninit-dtor	owner-conf-B	69348	005f6bbc	basic_dialog.obj		
 1467a0	669	func	A	?add_experience@t_basic_dialog@@QAEXHPAVt_hero@@@Z	public: void __thiscall t_basic_dialog::add_experience(int, class t_hero *)	read	builds a portrait window for the hero (creature ring "drag_border", "portrait" frame) and shows it with the experience text; ret 8	15805	005f6bd2	basic_dialog.obj		
 146e10	241	func	A	?add_experience_icon@t_basic_dialog@@QAEXXZ	public: void __thiscall t_basic_dialog::add_experience_icon(void)	read	shows the "experience" icon of k_stat_icons_82 with an empty text through add_display_window; no arguments	15806	005f7259	basic_dialog.obj		
 147060	11	func	B	k_text_speed$init		dyninit-init	owner-conf-B	69349	005f73ef	basic_dialog.obj		
@@ -7565,9 +7565,9 @@ ffe60	412	func	A	?erase@?$_Tree@V?$t_counted_ptr@Vt_combat_creature@@@@V1@U_Kfn@
 1819e0	11	func	B	k_center_box$init		dyninit-init	owner-conf-B	68925	0064d3c2	blacksmith_window.obj		
 181a00	d8	func	B	k_center_box$ctor		dyninit-ctor	owner-conf-B	68926	0064d3d8	blacksmith_window.obj		
 181ae0	a	func	B	k_center_box$dtor		dyninit-dtor	owner-conf-B	68928	0064d474	blacksmith_window.obj		
-181af0	11	func	C	k_blacksmith_background_bitmaps$init		dyninit-init	owner-conf-C	68929	0064d48a	blacksmith_window.obj		
-181b10	d8	func	C	k_blacksmith_background_bitmaps$ctor		dyninit-ctor	owner-conf-C	68930	0064d4a0	blacksmith_window.obj		
-181bf0	a	func	C	k_blacksmith_background_bitmaps$dtor		dyninit-dtor	owner-conf-C	68932	0064d53c	blacksmith_window.obj		
+181af0	11	func	C	blacksmith_window#8$init		dyninit-init	owner-conf-C	68929	0064d48a	blacksmith_window.obj		
+181b10	d8	func	C	blacksmith_window#8$ctor		dyninit-ctor	owner-conf-C	68930	0064d4a0	blacksmith_window.obj		
+181bf0	a	func	C	blacksmith_window#8$dtor		dyninit-dtor	owner-conf-C	68932	0064d53c	blacksmith_window.obj		
 181c00	11	func	C	blacksmith_window#9$init		dyninit-init	owner-conf-C	68933	0064d552	blacksmith_window.obj		
 181c20	3ce	func	C	blacksmith_window#9$ctor		dyninit-ctor	owner-conf-C	68934	0064d568	blacksmith_window.obj		
 181ff0	14	func	C	blacksmith_window#9$dtor		dyninit-dtor	owner-conf-C	68936	0064d781	blacksmith_window.obj		
@@ -8059,9 +8059,9 @@ ffe60	412	func	A	?erase@?$_Tree@V?$t_counted_ptr@Vt_combat_creature@@@@V1@U_Kfn@
 1996c0	d2	func	C	can_cast#61$ctor		dyninit-ctor	owner-conf-C	68740	0066938b	can_cast.obj		
 1997a0	a	func	C	can_cast#61$dtor		dyninit-dtor	owner-conf-C	68742	00669420	can_cast.obj		
 1997b0	53e	func	A	?replace_spell_keywords@@YA?AV?$basic_string@DU?$char_traits@D@std@@V?$allocator@D@2@@std@@ABV12@ABVt_combat_creature@@W4t_spell@@PBV3@@Z	class std::basic_string<char, struct std::char_traits<char>, class std::allocator<char>> __cdecl replace_spell_keywords(class std::basic_string<char, struct std::char_traits<char>, class std::allocator<char>> const &, class t_combat_creature const &, enum t_spell, class t_combat_creature const *)	read	builds a t_keyword_replacer with "%the_caster", "%the_casters", "%spell_name" and target keywords; string returned through ECX, ret 12	18956	00669436	can_cast.obj		
-199cf0	11	func	C	k_text_cannot_see$init		dyninit-init	owner-conf-C	68743	006697f0	can_cast.obj		
-199d10	d2	func	C	k_text_cannot_see$ctor		dyninit-ctor	owner-conf-C	68744	00669806	can_cast.obj		
-199df0	a	func	C	k_text_cannot_see$dtor		dyninit-dtor	owner-conf-C	68746	0066989b	can_cast.obj		
+199cf0	11	func	C	can_cast#62$init		dyninit-init	owner-conf-C	68743	006697f0	can_cast.obj		
+199d10	d2	func	C	can_cast#62$ctor		dyninit-ctor	owner-conf-C	68744	00669806	can_cast.obj		
+199df0	a	func	C	can_cast#62$dtor		dyninit-dtor	owner-conf-C	68746	0066989b	can_cast.obj		
 199e00	195	func	A	?check_line_of_sight@@YA_NABVt_combat_creature@@W4t_spell@@0PAV?$basic_string@DU?$char_traits@D@std@@V?$allocator@D@2@@std@@@Z	bool __cdecl check_line_of_sight(class t_combat_creature const &, enum t_spell, class t_combat_creature const &, class std::basic_string<char, struct std::char_traits<char>, class std::allocator<char>> *)	read	spell flag 0x80000 and t_battlefield::can_see(caster, target), text k_text_cannot_see, replace_spell_keywords; called from another obj, so not the static can_see	18957	006698b1	can_cast.obj		
 199fa0	11	func	C	k_text_cannot_see_cell$init		dyninit-init	owner-conf-C	68748	006699e2	can_cast.obj		
 199fc0	d2	func	C	k_text_cannot_see_cell$ctor		dyninit-ctor	owner-conf-C	68749	006699f8	can_cast.obj		
@@ -8482,7 +8482,7 @@ ffe60	412	func	A	?erase@?$_Tree@V?$t_counted_ptr@Vt_combat_creature@@@@V1@U_Kfn@
 1af9d0	38	func	A	?contains@t_screen_rect@@QBE_NABU1@@Z	public: bool __thiscall t_screen_rect::contains(struct t_screen_rect const &) const	read	this->left <= p.left, this->right >= p.right, this->top <= p.top, this->bottom >= p.bottom, thiscall with ret 4 and bool result, called on a t_screen_rect by t_dialog_box::mouse_move	16329	00618910	battlefield.obj		
 1afa10	281	func	A	?intersect@t_clip_list@@QAEXABUt_screen_rect@@@Z	public: void __thiscall t_clip_list::intersect(struct t_screen_rect const &)	read	argument is one rect: clips every node to it, gives empty ones back to the free list and recomputes the extent	19434	00680e61	clip_list.obj		
 1afca0	378	func	A	?intersect@t_clip_list@@QAEXABV1@@Z	public: void __thiscall t_clip_list::intersect(class t_clip_list const &)	read	argument is a clip list: compares extents, falls back to operator= or intersect(rect), else builds a new list from all pairwise overlaps, assigns it and calls merge_rectangles and update_extent	19435	0068100e	clip_list.obj		
-1b0020	2f0	func	A	?intersection_cached@@YAXAAVt_clip_list@@0ABUt_screen_rect@@@Z	void __cdecl intersection_cached(class t_clip_list &, class t_clip_list &, struct t_screen_rect const &)	read	result in ECX, clip list in EDX, rect on the stack: copies the list if the rect covers it, else clips each node into a local clip list with nodes from the source's rect_list_cache at +0x10	19437	0068145d	clip_list.obj		
+1b0020	2f0	func	A	?intersection@@YA?AVt_clip_list@@ABV1@ABUt_screen_rect@@@Z	class t_clip_list __cdecl intersection(class t_clip_list const &, struct t_screen_rect const &)	read	returns a t_clip_list by value: copy-constructs into the address in ECX, which the caller 332f30 passes unconstructed and destroys later; intersection_cached (19437) would assign to an existing list	19436	006812d2	clip_list.obj		
 1b0310	2a	func	A	??0?$list@Ut_screen_rect@@V?$allocator@Ut_screen_rect@@@std@@@std@@QAE@ABV?$allocator@Ut_screen_rect@@@1@@Z	public: __thiscall std::list<struct t_screen_rect, class std::allocator<struct t_screen_rect>>::list<struct t_screen_rect, class std::allocator<struct t_screen_rect>>(class std::allocator<struct t_screen_rect> const &)	read	copies the allocator byte to +0, allocates a 0x18-byte node linked to itself, size 0 at +8: list constructor from an allocator, used for the rect list in intersection_cached	17968	0063d290	bink_window.obj		
 1b0340	b8	func	A	?resize@?$list@Ut_screen_rect@@V?$allocator@Ut_screen_rect@@@std@@@std@@QAEXIUt_screen_rect@@@Z	public: void __thiscall std::list<struct t_screen_rect, class std::allocator<struct t_screen_rect>>::resize(unsigned int, struct t_screen_rect)	read	ret 0x14 = count plus a rect by value: appends copies of the rect at the end while size < n, else unlinks and frees the last node until size == n; called with 5000 on the free list	19454	00681ba0	clip_list.obj		
 1b0400	60	func	A	?push_back@?$list@Ut_screen_rect@@V?$allocator@Ut_screen_rect@@@std@@@std@@QAEXABUt_screen_rect@@@Z	public: void __thiscall std::list<struct t_screen_rect, class std::allocator<struct t_screen_rect>>::push_back(struct t_screen_rect const &)	read	allocates a 0x18 node before the head node of the list, copies the 16-byte rect into it, increments the size; one argument, no result: push_back	17994	0063e2a0	bink_wrapper.obj		
@@ -9754,9 +9754,9 @@ ffe60	412	func	A	?erase@?$_Tree@V?$t_counted_ptr@Vt_combat_creature@@@@V1@U_Kfn@
 1eb850	149	func	A	?ai_weight@t_spell_dispel@?%C:\work\game\combat_spell_single_target.cpp3120931090@@UBENABVt_combat_creature@@@Z	public: virtual double __thiscall ?%C:\work\game\combat_spell_single_target.cpp3120931090::t_spell_dispel::ai_weight(class t_combat_creature const &) const	read	slot 2 of t_spell_dispel: lists all of the target's spells except those with flag 0x400000 and returns get_cancel_value of the list	21729	006dbd8d	combat_spell_single_target.obj		
 1eb9a0	1c	func	B	k_dragon_strength_registration$init		dyninit-init	owner-conf-B	67455	006dbeca	combat_spell_single_target.obj		
 1eb9c0	1c	func	B	k_giant_strength_registration$init		dyninit-init	owner-conf-B	67457	006dbef3	combat_spell_single_target.obj		
-1eb9e0	1c	func	C	k_holy_armor_registration$init		dyninit-init	owner-conf-C	67459	006dbf1c	combat_spell_single_target.obj		
-1eba00	1c	func	C	k_toughness_registration$init		dyninit-init	owner-conf-C	67461	006dbf45	combat_spell_single_target.obj		
-1eba20	1f	func	C	k_stoneskin_registration$init		dyninit-init	owner-conf-C	67463	006dbf6e	combat_spell_single_target.obj		
+1eb9e0	1c	func	C	combat_spell_single_target#26$init		dyninit-init	owner-conf-C	67459	006dbf1c	combat_spell_single_target.obj		
+1eba00	1c	func	C	combat_spell_single_target#27$init		dyninit-init	owner-conf-C	67461	006dbf45	combat_spell_single_target.obj		
+1eba20	1f	func	C	combat_spell_single_target#28$init		dyninit-init	owner-conf-C	67463	006dbf6e	combat_spell_single_target.obj		
 1eba40	1c4	func	A	?ai_weight@t_strength_spell@?%C:\work\game\combat_spell_single_target.cpp3120931090@@UBENABVt_combat_creature@@@Z	public: virtual double __thiscall ?%C:\work\game\combat_spell_single_target.cpp3120931090::t_strength_spell::ai_weight(class t_combat_creature const &) const	read	slot 2 shared by the dragon strength, giant strength and toughness vftables: damage increase by the double at +0x40 plus defense increase by the double at +0x48	21731	006dbf9a	combat_spell_single_target.obj		
 1ebc10	1fd	func	A	?get_cancel_weight@t_strength_spell@?%C:\work\game\combat_spell_single_target.cpp3120931090@@UBENABVt_combat_creature@@@Z	public: virtual double __thiscall ?%C:\work\game\combat_spell_single_target.cpp3120931090::t_strength_spell::get_cancel_weight(class t_combat_creature const &) const	read	slot 11 shared by the dragon strength, giant strength and toughness vftables: damage decrease by x - x/(1 + the double at +0x40) plus defense decrease by +0x48	21732	006dc10e	combat_spell_single_target.obj		
 1ebe10	1f	func	B	k_weakness_registration$init		dyninit-init	owner-conf-B	67465	006dc2f2	combat_spell_single_target.obj		
@@ -9771,8 +9771,8 @@ ffe60	412	func	A	?erase@?$_Tree@V?$t_counted_ptr@Vt_combat_creature@@@@V1@U_Kfn@
 1ec6d0	ac	func	A	?get_cancel_weight@t_powered_blessing@?%C:\work\game\combat_spell_single_target.cpp3120931090@@UBENABVt_combat_creature@@@Z	public: virtual double __thiscall ?%C:\work\game\combat_spell_single_target.cpp3120931090::t_powered_blessing::get_cancel_weight(class t_combat_creature const &) const	read	slot 11 shared by the fire aura, guardian angel, retribution, self target and regeneration vftables: get_value with the power stored at +0xdc of the target's spell entry	21739	006dcf6e	combat_spell_single_target.obj		
 1ec780	1c	func	B	k_fire_aura_registration$init		dyninit-init	owner-conf-B	67471	006dd092	combat_spell_single_target.obj		
 1ec7a0	304	func	A	?get_value@t_spell_fire_aura@?%C:\work\game\combat_spell_single_target.cpp3120931090@@MBENABVt_combat_creature@@H@Z	protected: virtual double __thiscall ?%C:\work\game\combat_spell_single_target.cpp3120931090::t_spell_fire_aura::get_value(class t_combat_creature const &, int) const	read	slot 16 of t_spell_fire_aura, two arguments: modify_spell_damage of the power as spell 0x26 against enemies without spell 0x89, scaled by get_ai_melee_reduction	21740	006dd0bb	combat_spell_single_target.obj		
-1ecab0	1c	func	C	k_snake_strike_registration$init		dyninit-init	owner-conf-C	67473	006dd567	combat_spell_single_target.obj		
-1ecad0	1f	func	C	k_first_strike_registration$init		dyninit-init	owner-conf-C	67475	006dd590	combat_spell_single_target.obj		
+1ecab0	1c	func	C	combat_spell_single_target#33$init		dyninit-init	owner-conf-C	67473	006dd567	combat_spell_single_target.obj		
+1ecad0	1f	func	C	combat_spell_single_target#34$init		dyninit-init	owner-conf-C	67475	006dd590	combat_spell_single_target.obj		
 1ecaf0	35	func	A	?ai_weight@t_spell_first_strike@?%C:\work\game\combat_spell_single_target.cpp3120931090@@UBENABVt_combat_creature@@@Z	public: virtual double __thiscall ?%C:\work\game\combat_spell_single_target.cpp3120931090::t_spell_first_strike::ai_weight(class t_combat_creature const &) const	read	slot 2 of t_spell_first_strike: 0 when the target has ability 0x17, else get_value 1ecb80	21741	006dd5bc	combat_spell_single_target.obj		
 1ecb30	41	func	A	?get_cancel_weight@t_spell_first_strike@?%C:\work\game\combat_spell_single_target.cpp3120931090@@UBENABVt_combat_creature@@@Z	public: virtual double __thiscall ?%C:\work\game\combat_spell_single_target.cpp3120931090::t_spell_first_strike::get_cancel_weight(class t_combat_creature const &) const	read	slot 11 of t_spell_first_strike: get_value 1ecb80, negated when the target is on the caster's side	21742	006dd619	combat_spell_single_target.obj		
 1ecb80	449	func	A	?get_value@t_spell_first_strike@?%C:\work\game\combat_spell_single_target.cpp3120931090@@IBENABVt_combat_creature@@@Z	protected: double __thiscall ?%C:\work\game\combat_spell_single_target.cpp3120931090::t_spell_first_strike::get_value(class t_combat_creature const &) const	read	called by both t_spell_first_strike weights: 0 when the target has ability 0x18 or can_shoot, else walks enemies with ability 0x17 tests and get_melee_exchange_effect for the value difference	21743	006dd6a7	combat_spell_single_target.obj		
@@ -9797,21 +9797,21 @@ ffe60	412	func	A	?erase@?$_Tree@V?$t_counted_ptr@Vt_combat_creature@@@@V1@U_Kfn@
 1edd30	11f	func	A	?get_cancel_weight@t_spell_sorrow@?%C:\work\game\combat_spell_single_target.cpp3120931090@@UBENABVt_combat_creature@@@Z	public: virtual double __thiscall ?%C:\work\game\combat_spell_single_target.cpp3120931090::t_spell_sorrow::get_cancel_weight(class t_combat_creature const &) const	read	slot 11 of t_spell_sorrow: get_morale_without_spells, get_damage_increase_ai_value by (morale + 10), sign chosen by comparing sides	21756	006deb34	combat_spell_single_target.obj		
 1ede50	1f	func	B	k_disrupting_ray_registration$init		dyninit-init	owner-conf-B	67489	006dece2	combat_spell_single_target.obj		
 1ede70	37	func	A	?get_value@t_spell_disrupting_ray@?%C:\work\game\combat_spell_single_target.cpp3120931090@@UBENABVt_combat_creature@@@Z	public: virtual double __thiscall ?%C:\work\game\combat_spell_single_target.cpp3120931090::t_spell_disrupting_ray::get_value(class t_combat_creature const &) const	read	slot 16 of t_spell_disrupting_ray, one creature argument: adds two get_defense_decrease_ai_value(0.25) results, ranged and melee	21757	006ded0e	combat_spell_single_target.obj		
-1edeb0	1c	func	C	k_immortality_registration$init		dyninit-init	owner-conf-C	67491	006ded66	combat_spell_single_target.obj		
-1eded0	1c	func	C	k_guardian_angel_registration$init		dyninit-init	owner-conf-C	67493	006ded8f	combat_spell_single_target.obj		
+1edeb0	1c	func	C	combat_spell_single_target#42$init		dyninit-init	owner-conf-C	67491	006ded66	combat_spell_single_target.obj		
+1eded0	1c	func	C	combat_spell_single_target#43$init		dyninit-init	owner-conf-C	67493	006ded8f	combat_spell_single_target.obj		
 1edef0	42	func	A	?ai_weight@t_spell_guardian_angel@?%C:\work\game\combat_spell_single_target.cpp3120931090@@UBENABVt_combat_creature@@@Z	public: virtual double __thiscall ?%C:\work\game\combat_spell_single_target.cpp3120931090::t_spell_guardian_angel::ai_weight(class t_combat_creature const &) const	read	slot 2 of t_spell_guardian_angel: returns 0 when the creature already has the spell at this+0x34, else calls the base ai_weight 1ec600	21758	006dedb8	combat_spell_single_target.obj		
 1edf40	141	func	A	?cast_on@t_spell_guardian_angel@?%C:\work\game\combat_spell_single_target.cpp3120931090@@UAE_NV?$t_counted_ptr@Vt_combat_creature@@@@0H_N@Z	public: virtual bool __thiscall ?%C:\work\game\combat_spell_single_target.cpp3120931090::t_spell_guardian_angel::cast_on(class t_counted_ptr<class t_combat_creature>, class t_counted_ptr<class t_combat_creature>, int, bool)	read	slot 6 of t_spell_guardian_angel: calls t_combat_spell_single_target::cast_on, then for spell 0x74 calls slot 0xe0 of the target's creature stack with (0x35, 1)	21759	006dee34	combat_spell_single_target.obj		
 1ee090	166	func	A	?get_value@t_spell_guardian_angel@?%C:\work\game\combat_spell_single_target.cpp3120931090@@MBENABVt_combat_creature@@H@Z	protected: virtual double __thiscall ?%C:\work\game\combat_spell_single_target.cpp3120931090::t_spell_guardian_angel::get_value(class t_combat_creature const &, int) const	read	slot 16 of t_spell_guardian_angel with ret 8: min(get_approximate_losses, int argument) * hit points * value per hit, scaled by the 0.2..3.0 combat value ratio	21760	006def5b	combat_spell_single_target.obj		
-1ee200	1c	func	C	k_haste_registration$init		dyninit-init	owner-conf-C	67495	006df092	combat_spell_single_target.obj		
-1ee220	1c	func	C	k_nature_haste_registration$init		dyninit-init	owner-conf-C	67497	006df0bb	combat_spell_single_target.obj		
-1ee240	1f	func	C	k_order_slow_registration$init		dyninit-init	owner-conf-C	67499	006df0e4	combat_spell_single_target.obj		
-1ee260	1c	func	C	k_slow_registration$init		dyninit-init	owner-conf-C	67501	006df110	combat_spell_single_target.obj		
+1ee200	1c	func	C	combat_spell_single_target#44$init		dyninit-init	owner-conf-C	67495	006df092	combat_spell_single_target.obj		
+1ee220	1c	func	C	combat_spell_single_target#45$init		dyninit-init	owner-conf-C	67497	006df0bb	combat_spell_single_target.obj		
+1ee240	1f	func	C	combat_spell_single_target#46$init		dyninit-init	owner-conf-C	67499	006df0e4	combat_spell_single_target.obj		
+1ee260	1c	func	C	combat_spell_single_target#47$init		dyninit-init	owner-conf-C	67501	006df110	combat_spell_single_target.obj		
 1ee280	140	func	A	?ai_weight@t_spell_haste@?%C:\work\game\combat_spell_single_target.cpp3120931090@@UBENABVt_combat_creature@@@Z	public: virtual double __thiscall ?%C:\work\game\combat_spell_single_target.cpp3120931090::t_spell_haste::ai_weight(class t_combat_creature const &) const	read	slot 2 of t_spell_haste: 0 if the target has 0x37 or 0x68, adds 3 speed and 900 move through get_ai_speed_value and get_ai_move_value	21761	006df139	combat_spell_single_target.obj		
 1ee3c0	a4	func	A	?get_cancel_weight@t_spell_haste@?%C:\work\game\combat_spell_single_target.cpp3120931090@@UBENABVt_combat_creature@@@Z	public: virtual double __thiscall ?%C:\work\game\combat_spell_single_target.cpp3120931090::t_spell_haste::get_cancel_weight(class t_combat_creature const &) const	read	slot 11 of t_spell_haste: get_ai_speed_value(-3) plus get_ai_move_value(-900), sign chosen by side	21762	006df36d	combat_spell_single_target.obj		
 1ee470	1b2	func	A	?ai_weight@t_spell_slow@?%C:\work\game\combat_spell_single_target.cpp3120931090@@UBENABVt_combat_creature@@@Z	public: virtual double __thiscall ?%C:\work\game\combat_spell_single_target.cpp3120931090::t_spell_slow::ai_weight(class t_combat_creature const &) const	read	slot 2 of t_spell_slow: 0 for own side or 0x8d/0x69, values the loss of half speed and half move times get_spell_chance * -0.01	21763	006df473	combat_spell_single_target.obj		
 1ee630	bd	func	A	?get_cancel_weight@t_spell_slow@?%C:\work\game\combat_spell_single_target.cpp3120931090@@UBENABVt_combat_creature@@@Z	public: virtual double __thiscall ?%C:\work\game\combat_spell_single_target.cpp3120931090::t_spell_slow::get_cancel_weight(class t_combat_creature const &) const	read	slot 11 of t_spell_slow: values giving back the current speed (slot 0x54) and move (slot 0x18), sign chosen by side	21764	006df782	combat_spell_single_target.obj		
-1ee6f0	1c	func	C	k_short_hypnotize_registration$init		dyninit-init	owner-conf-C	67503	006df8c2	combat_spell_single_target.obj		
-1ee710	1f	func	C	k_hypnotize_registration$init		dyninit-init	owner-conf-C	67505	006df8eb	combat_spell_single_target.obj		
+1ee6f0	1c	func	C	combat_spell_single_target#48$init		dyninit-init	owner-conf-C	67503	006df8c2	combat_spell_single_target.obj		
+1ee710	1f	func	C	combat_spell_single_target#49$init		dyninit-init	owner-conf-C	67505	006df8eb	combat_spell_single_target.obj		
 1ee730	176	func	A	?ai_weight@t_spell_hypnotize@?%C:\work\game\combat_spell_single_target.cpp3120931090@@UBENABVt_combat_creature@@@Z	public: virtual double __thiscall ?%C:\work\game\combat_spell_single_target.cpp3120931090::t_spell_hypnotize::ai_weight(class t_combat_creature const &) const	read	slot 2 of t_spell_hypnotize: get_spell_chance * get_ai_value_per_action * combat value ratio * 0.06	21765	006df917	combat_spell_single_target.obj		
 1ee8b0	7c	func	A	?get_cancel_weight@t_spell_hypnotize@?%C:\work\game\combat_spell_single_target.cpp3120931090@@UBENABVt_combat_creature@@@Z	public: virtual double __thiscall ?%C:\work\game\combat_spell_single_target.cpp3120931090::t_spell_hypnotize::get_cancel_weight(class t_combat_creature const &) const	read	slot 11 of t_spell_hypnotize: twice the remaining duration byte (creature + spell*0xc + 0xd9) times get_ai_value_per_action, sign by side	21766	006dfa27	combat_spell_single_target.obj		
 1ee930	21	func	C	combat_spell_single_target#50$init		dyninit-init	owner-conf-C	67507	006dfb03	combat_spell_single_target.obj		
@@ -9887,9 +9887,9 @@ ffe60	412	func	A	?erase@?$_Tree@V?$t_counted_ptr@Vt_combat_creature@@@@V1@U_Kfn@
 1f2410	11	func	C	k_text_spells_town_blocked_by_enemy$init		dyninit-init	owner-conf-C	67547	006e38d4	combat_spell_single_target.obj		
 1f2430	d2	func	C	k_text_spells_town_blocked_by_enemy$ctor		dyninit-ctor	owner-conf-C	67548	006e38ea	combat_spell_single_target.obj		
 1f2510	a	func	C	k_text_spells_town_blocked_by_enemy$dtor		dyninit-dtor	owner-conf-C	67550	006e397f	combat_spell_single_target.obj		
-1f2520	11	func	C	k_text_spells_town_blocked$init		dyninit-init	owner-conf-C	67551	006e3995	combat_spell_single_target.obj		
-1f2540	d2	func	C	k_text_spells_town_blocked$ctor		dyninit-ctor	owner-conf-C	67552	006e39ab	combat_spell_single_target.obj		
-1f2620	a	func	C	k_text_spells_town_blocked$dtor		dyninit-dtor	owner-conf-C	67554	006e3a40	combat_spell_single_target.obj		
+1f2520	11	func	B	k_text_spells_town_blocked$init		dyninit-init	owner-conf-B	67551	006e3995	combat_spell_single_target.obj		
+1f2540	d2	func	B	k_text_spells_town_blocked$ctor		dyninit-ctor	owner-conf-B	67552	006e39ab	combat_spell_single_target.obj		
+1f2620	a	func	B	k_text_spells_town_blocked$dtor		dyninit-dtor	owner-conf-B	67554	006e3a40	combat_spell_single_target.obj		
 1f2630	3a9	func	A	?begin_casting@t_town_gate@?%C:\work\game\combat_spell_single_target.cpp3120931090@@UAE_NXZ	public: virtual bool __thiscall ?%C:\work\game\combat_spell_single_target.cpp3120931090::t_town_gate::begin_casting(void)	read	slot 3 of t_town_gate: find_nearest_town, else ok_dialog with k_text_spells_no_town, _town_blocked or _town_blocked_by_enemy	21822	006e3a56	combat_spell_single_target.obj		
 1f29e0	205	func	A	?execute@t_town_gate@?%C:\work\game\combat_spell_single_target.cpp3120931090@@UAEXAAVt_combat_creature@@@Z	public: virtual void __thiscall ?%C:\work\game\combat_spell_single_target.cpp3120931090::t_town_gate::execute(class t_combat_creature &)	read	slot 8 of t_town_gate: pay_cost, play_sound, then start_animation and fade_out for every living creature of the caster's side	21823	006e3e52	combat_spell_single_target.obj		
 1f2bf0	1c	func	C	combat_spell_single_target#71$init		dyninit-init	owner-conf-C	67555	006e40c0	combat_spell_single_target.obj		
@@ -11315,9 +11315,9 @@ ffe60	412	func	A	?erase@?$_Tree@V?$t_counted_ptr@Vt_combat_creature@@@@V1@U_Kfn@
 242a00	11	func	C	dialog_campaign#5$init		dyninit-init	owner-conf-C	66686	007447f3	dialog_campaign.obj		
 242a20	d8	func	C	dialog_campaign#5$ctor		dyninit-ctor	owner-conf-C	66687	00744809	dialog_campaign.obj		
 242b00	a	func	C	dialog_campaign#5$dtor		dyninit-dtor	owner-conf-C	66689	007448a5	dialog_campaign.obj		
-242b10	11	func	C	k_text_guards_move$init		dyninit-init	owner-conf-C	66690	007448bb	dialog_campaign.obj		
-242b30	d2	func	C	k_text_guards_move$ctor		dyninit-ctor	owner-conf-C	66691	007448d1	dialog_campaign.obj		
-242c10	a	func	C	k_text_guards_move$dtor		dyninit-dtor	owner-conf-C	66693	00744966	dialog_campaign.obj		
+242b10	11	func	C	dialog_campaign#6$init		dyninit-init	owner-conf-C	66690	007448bb	dialog_campaign.obj		
+242b30	d2	func	C	dialog_campaign#6$ctor		dyninit-ctor	owner-conf-C	66691	007448d1	dialog_campaign.obj		
+242c10	a	func	C	dialog_campaign#6$dtor		dyninit-dtor	owner-conf-C	66693	00744966	dialog_campaign.obj		
 242c20	11	func	C	k_text_guards_dont_move$init		dyninit-init	owner-conf-C	66694	0074497c	dialog_campaign.obj		
 242c40	d2	func	C	k_text_guards_dont_move$ctor		dyninit-ctor	owner-conf-C	66695	00744992	dialog_campaign.obj		
 242d20	a	func	C	k_text_guards_dont_move$dtor		dyninit-dtor	owner-conf-C	66697	00744a27	dialog_campaign.obj		
@@ -12262,9 +12262,9 @@ ffe60	412	func	A	?erase@?$_Tree@V?$t_counted_ptr@Vt_combat_creature@@@@V1@U_Kfn@
 27efd0	8	func	A	??_G?$t_bound_handler_1@Vt_mage_guild_window@@PAVt_button@@@@UAEPAXI@Z$adjustor0x8		thunk	adjusts this by 0x8 and jumps to 2fe110					
 27efe0	8	func	A	??_G?$t_bound_handler_2@Vt_kingdom_overview_window@@PAVt_scrollbar@@H@@UAEPAXI@Z$adjustor0x8		thunk	adjusts this by 0x8 and jumps to 2f4de0					
 27eff0	15	func	C	dialog_kingdom_trade#1$init		dyninit-init	owner-conf-C	65904	00789290	dialog_kingdom_trade.obj		
-27f010	11	func	C	k_kingdom_trade_bitmaps$init		dyninit-init	owner-conf-C	65906	007892bb	dialog_kingdom_trade.obj		
-27f030	d8	func	C	k_kingdom_trade_bitmaps$ctor		dyninit-ctor	owner-conf-C	65907	007892d1	dialog_kingdom_trade.obj		
-27f110	a	func	C	k_kingdom_trade_bitmaps$dtor		dyninit-dtor	owner-conf-C	65909	0078936d	dialog_kingdom_trade.obj		
+27f010	11	func	B	k_kingdom_trade_bitmaps$init		dyninit-init	owner-conf-B	65906	007892bb	dialog_kingdom_trade.obj		
+27f030	d8	func	B	k_kingdom_trade_bitmaps$ctor		dyninit-ctor	owner-conf-B	65907	007892d1	dialog_kingdom_trade.obj		
+27f110	a	func	B	k_kingdom_trade_bitmaps$dtor		dyninit-dtor	owner-conf-B	65909	0078936d	dialog_kingdom_trade.obj		
 27f120	11	func	C	dialog_kingdom_trade#3$init		dyninit-init	owner-conf-C	65910	00789383	dialog_kingdom_trade.obj		
 27f140	d2	func	C	dialog_kingdom_trade#3$ctor		dyninit-ctor	owner-conf-C	65911	00789399	dialog_kingdom_trade.obj		
 27f220	a	func	C	dialog_kingdom_trade#3$dtor		dyninit-dtor	owner-conf-C	65913	0078942e	dialog_kingdom_trade.obj		
@@ -12626,9 +12626,9 @@ ffe60	412	func	A	?erase@?$_Tree@V?$t_counted_ptr@Vt_combat_creature@@@@V1@U_Kfn@
 298060	8	func	A	??_G?$t_bound_handler_1@Vt_mage_guild_window@@PAVt_button@@@@UAEPAXI@Z$adjustor0x8		thunk	adjusts this by 0x8 and jumps to 2fe110					
 298070	8	func	A	??_G?$t_bound_handler_2@Vt_kingdom_overview_window@@PAVt_scrollbar@@H@@UAEPAXI@Z$adjustor0x8		thunk	adjusts this by 0x8 and jumps to 2f4de0					
 298080	b	func	A	??_Gt_mini_map_marker_window@@UAEPAXI@Z$adjustor0xc8		thunk	adjusts this by 0xc8 and jumps to 295e20					
-298090	11	func	C	k_large_material_bitmaps$init		dyninit-init	owner-conf-C	65605	007a7dc0	dialog_tree_of_knowledge.obj		
-2980b0	d8	func	C	k_large_material_bitmaps$ctor		dyninit-ctor	owner-conf-C	65606	007a7dd6	dialog_tree_of_knowledge.obj		
-298190	a	func	C	k_large_material_bitmaps$dtor		dyninit-dtor	owner-conf-C	65608	007a7e72	dialog_tree_of_knowledge.obj		
+298090	11	func	C	dialog_tree_of_knowledge#1$init		dyninit-init	owner-conf-C	65605	007a7dc0	dialog_tree_of_knowledge.obj		
+2980b0	d8	func	C	dialog_tree_of_knowledge#1$ctor		dyninit-ctor	owner-conf-C	65606	007a7dd6	dialog_tree_of_knowledge.obj		
+298190	a	func	C	dialog_tree_of_knowledge#1$dtor		dyninit-dtor	owner-conf-C	65608	007a7e72	dialog_tree_of_knowledge.obj		
 2981a0	11	func	C	dialog_tree_of_knowledge#2$init		dyninit-init	owner-conf-C	65609	007a7e88	dialog_tree_of_knowledge.obj		
 2981c0	d8	func	C	dialog_tree_of_knowledge#2$ctor		dyninit-ctor	owner-conf-C	65610	007a7e9e	dialog_tree_of_knowledge.obj		
 2982a0	a	func	C	dialog_tree_of_knowledge#2$dtor		dyninit-dtor	owner-conf-C	65612	007a7f3a	dialog_tree_of_knowledge.obj		
@@ -13403,9 +13403,9 @@ ffe60	412	func	A	?erase@?$_Tree@V?$t_counted_ptr@Vt_combat_creature@@@@V1@U_Kfn@
 2c7500	d2	func	C	hero#5$ctor		dyninit-ctor	owner-conf-C	65274	007df752	hero.obj		
 2c75e0	a	func	C	hero#5$dtor		dyninit-dtor	owner-conf-C	65276	007df7e7	hero.obj		
 2c75f0	5b1	func	A	?update_class@t_hero@@QAE_N_N@Z	public: bool __thiscall t_hero::update_class(bool)	read	get_best_class of the skills, sets +0x5e0 and the class ability when the weight is higher, optionally shows the hero_new_class_text dialog	26918	007df7fd	hero.obj		
-2c7bb0	11	func	C	k_max_level_reached$init		dyninit-init	owner-conf-C	65277	007dfd95	hero.obj		
-2c7bd0	d2	func	C	k_max_level_reached$ctor		dyninit-ctor	owner-conf-C	65278	007dfdab	hero.obj		
-2c7cb0	a	func	C	k_max_level_reached$dtor		dyninit-dtor	owner-conf-C	65280	007dfe40	hero.obj		
+2c7bb0	11	func	C	hero#6$init		dyninit-init	owner-conf-C	65277	007dfd95	hero.obj		
+2c7bd0	d2	func	C	hero#6$ctor		dyninit-ctor	owner-conf-C	65278	007dfdab	hero.obj		
+2c7cb0	a	func	C	hero#6$dtor		dyninit-dtor	owner-conf-C	65280	007dfe40	hero.obj		
 2c7cc0	11	func	C	k_max_level_reached_title$init		dyninit-init	owner-conf-C	65281	007dfe56	hero.obj		
 2c7ce0	d2	func	C	k_max_level_reached_title$ctor		dyninit-ctor	owner-conf-C	65282	007dfe6c	hero.obj		
 2c7dc0	a	func	C	k_max_level_reached_title$dtor		dyninit-dtor	owner-conf-C	65284	007dff01	hero.obj		
@@ -14043,15 +14043,15 @@ ffe60	412	func	A	?erase@?$_Tree@V?$t_counted_ptr@Vt_combat_creature@@@@V1@U_Kfn@
 2eaa50	11	func	B	k_kingdom_overview_layout_bitmaps$init		dyninit-init	owner-conf-B	64867	0080b2fc	kingdom_overview_window.obj		
 2eaa70	d8	func	B	k_kingdom_overview_layout_bitmaps$ctor		dyninit-ctor	owner-conf-B	64868	0080b312	kingdom_overview_window.obj		
 2eab50	a	func	B	k_kingdom_overview_layout_bitmaps$dtor		dyninit-dtor	owner-conf-B	64870	0080b3ae	kingdom_overview_window.obj		
-2eab60	11	func	B	k_kingdom_overview_army_list_bitmaps$init		dyninit-init	owner-conf-B	64871	0080b3c4	kingdom_overview_window.obj		
-2eab80	d8	func	B	k_kingdom_overview_army_list_bitmaps$ctor		dyninit-ctor	owner-conf-B	64872	0080b3da	kingdom_overview_window.obj		
-2eac60	a	func	B	k_kingdom_overview_army_list_bitmaps$dtor		dyninit-dtor	owner-conf-B	64874	0080b476	kingdom_overview_window.obj		
-2eac70	11	func	B	k_kingdom_overview_hero_list_bitmaps$init		dyninit-init	owner-conf-B	64875	0080b48c	kingdom_overview_window.obj		
-2eac90	d8	func	B	k_kingdom_overview_hero_list_bitmaps$ctor		dyninit-ctor	owner-conf-B	64876	0080b4a2	kingdom_overview_window.obj		
-2ead70	a	func	B	k_kingdom_overview_hero_list_bitmaps$dtor		dyninit-dtor	owner-conf-B	64878	0080b53e	kingdom_overview_window.obj		
-2ead80	11	func	B	k_kingdom_overview_town_list_bitmaps$init		dyninit-init	owner-conf-B	64879	0080b554	kingdom_overview_window.obj		
-2eada0	d8	func	B	k_kingdom_overview_town_list_bitmaps$ctor		dyninit-ctor	owner-conf-B	64880	0080b56a	kingdom_overview_window.obj		
-2eae80	a	func	B	k_kingdom_overview_town_list_bitmaps$dtor		dyninit-dtor	owner-conf-B	64882	0080b606	kingdom_overview_window.obj		
+2eab60	11	func	C	kingdom_overview_window#4$init		dyninit-init	owner-conf-C	64871	0080b3c4	kingdom_overview_window.obj		
+2eab80	d8	func	C	kingdom_overview_window#4$ctor		dyninit-ctor	owner-conf-C	64872	0080b3da	kingdom_overview_window.obj		
+2eac60	a	func	C	kingdom_overview_window#4$dtor		dyninit-dtor	owner-conf-C	64874	0080b476	kingdom_overview_window.obj		
+2eac70	11	func	C	kingdom_overview_window#5$init		dyninit-init	owner-conf-C	64875	0080b48c	kingdom_overview_window.obj		
+2eac90	d8	func	C	kingdom_overview_window#5$ctor		dyninit-ctor	owner-conf-C	64876	0080b4a2	kingdom_overview_window.obj		
+2ead70	a	func	C	kingdom_overview_window#5$dtor		dyninit-dtor	owner-conf-C	64878	0080b53e	kingdom_overview_window.obj		
+2ead80	11	func	C	kingdom_overview_window#6$init		dyninit-init	owner-conf-C	64879	0080b554	kingdom_overview_window.obj		
+2eada0	d8	func	C	kingdom_overview_window#6$ctor		dyninit-ctor	owner-conf-C	64880	0080b56a	kingdom_overview_window.obj		
+2eae80	a	func	C	kingdom_overview_window#6$dtor		dyninit-dtor	owner-conf-C	64882	0080b606	kingdom_overview_window.obj		
 2eae90	11	func	C	kingdom_overview_window#7$init		dyninit-init	owner-conf-C	64883	0080b61c	kingdom_overview_window.obj		
 2eaeb0	d2	func	C	kingdom_overview_window#7$ctor		dyninit-ctor	owner-conf-C	64884	0080b632	kingdom_overview_window.obj		
 2eaf90	a	func	C	kingdom_overview_window#7$dtor		dyninit-dtor	owner-conf-C	64886	0080b6c7	kingdom_overview_window.obj		
@@ -14284,9 +14284,9 @@ ffe60	412	func	A	?erase@?$_Tree@V?$t_counted_ptr@Vt_combat_creature@@@@V1@U_Kfn@
 2f8770	a	func	C	mage_guild_window#1$dtor		dyninit-dtor	owner-conf-C	64735	0081b915	mage_guild_window.obj		
 2f8780	16	func	C	mage_guild_window#2$init		dyninit-init	owner-conf-C	64736	0081b92b	mage_guild_window.obj		
 2f87a0	a	func	C	mage_guild_window#2$dtor		dyninit-dtor	owner-conf-C	64739	0081b970	mage_guild_window.obj		
-2f87b0	11	func	C	k_frame_bitmaps$init		dyninit-init	owner-conf-C	64740	0081b986	mage_guild_window.obj		
-2f87d0	d8	func	C	k_frame_bitmaps$ctor		dyninit-ctor	owner-conf-C	64741	0081b99c	mage_guild_window.obj		
-2f88b0	a	func	C	k_frame_bitmaps$dtor		dyninit-dtor	owner-conf-C	64743	0081ba38	mage_guild_window.obj		
+2f87b0	11	func	C	mage_guild_window#3$init		dyninit-init	owner-conf-C	64740	0081b986	mage_guild_window.obj		
+2f87d0	d8	func	C	mage_guild_window#3$ctor		dyninit-ctor	owner-conf-C	64741	0081b99c	mage_guild_window.obj		
+2f88b0	a	func	C	mage_guild_window#3$dtor		dyninit-dtor	owner-conf-C	64743	0081ba38	mage_guild_window.obj		
 2f88c0	11	func	C	mage_guild_window#4$init		dyninit-init	owner-conf-C	64744	0081ba4e	mage_guild_window.obj		
 2f88e0	d8	func	C	mage_guild_window#4$ctor		dyninit-ctor	owner-conf-C	64745	0081ba64	mage_guild_window.obj		
 2f89c0	a	func	C	mage_guild_window#4$dtor		dyninit-dtor	owner-conf-C	64747	0081bb00	mage_guild_window.obj		
@@ -15451,12 +15451,12 @@ ffe60	412	func	A	?erase@?$_Tree@V?$t_counted_ptr@Vt_combat_creature@@@@V1@U_Kfn@
 3345b0	a	func	B	_$E17		anchor	exit routine	64242	0086cec0	missile_type.obj		
 3345c0	ae	func	A	?is_parabolic@@YA_NW4t_missile_type@@@Z	bool __cdecl is_parabolic(enum t_missile_type)	read	fills a bool table at a0901c once with true for the types 1, 2, 4, 8, 0x10 to 0x14 and returns the byte for the missile type in ECX; called by launch_missile	30324	0086ced6	missile_type.obj		
 334670	20	func	B	missile_type$tinit		dyninit-tinit	owner-conf-B	64243	0086cf8e	missile_type.obj		
-334690	11	func	C	k_morale_icons_34$init		dyninit-init	owner-conf-C	64219	0086d090	morale_icon_window.obj		
-3346b0	d8	func	C	k_morale_icons_34$ctor		dyninit-ctor	owner-conf-C	64220	0086d0a6	morale_icon_window.obj		
-334790	a	func	C	k_morale_icons_34$dtor		dyninit-dtor	owner-conf-C	64222	0086d142	morale_icon_window.obj		
-3347a0	11	func	C	k_morale_icons_44$init		dyninit-init	owner-conf-C	64223	0086d158	morale_icon_window.obj		
-3347c0	d8	func	C	k_morale_icons_44$ctor		dyninit-ctor	owner-conf-C	64224	0086d16e	morale_icon_window.obj		
-3348a0	a	func	C	k_morale_icons_44$dtor		dyninit-dtor	owner-conf-C	64226	0086d20a	morale_icon_window.obj		
+334690	11	func	B	k_morale_icons_44$init		dyninit-init	owner-conf-B	64219	0086d090	morale_icon_window.obj		
+3346b0	d8	func	B	k_morale_icons_44$ctor		dyninit-ctor	owner-conf-B	64220	0086d0a6	morale_icon_window.obj		
+334790	a	func	B	k_morale_icons_44$dtor		dyninit-dtor	owner-conf-B	64222	0086d142	morale_icon_window.obj		
+3347a0	11	func	B	k_morale_icons_34$init		dyninit-init	owner-conf-B	64223	0086d158	morale_icon_window.obj		
+3347c0	d8	func	B	k_morale_icons_34$ctor		dyninit-ctor	owner-conf-B	64224	0086d16e	morale_icon_window.obj		
+3348a0	a	func	B	k_morale_icons_34$dtor		dyninit-dtor	owner-conf-B	64226	0086d20a	morale_icon_window.obj		
 3348b0	11	func	C	morale_icon_window#3$init		dyninit-init	owner-conf-C	64227	0086d220	morale_icon_window.obj		
 3348d0	d2	func	C	morale_icon_window#3$ctor		dyninit-ctor	owner-conf-C	64228	0086d236	morale_icon_window.obj		
 3349b0	a	func	C	morale_icon_window#3$dtor		dyninit-dtor	owner-conf-C	64230	0086d2cb	morale_icon_window.obj		
@@ -15622,9 +15622,9 @@ ffe60	412	func	A	?erase@?$_Tree@V?$t_counted_ptr@Vt_combat_creature@@@@V1@U_Kfn@
 33b510	d2	func	B	k_text_parent_folder$ctor		dyninit-ctor	owner-conf-B	64101	00875dad	new_map_dialog.obj		
 33b5f0	a	func	B	k_text_parent_folder$dtor		dyninit-dtor	owner-conf-B	64103	00875e42	new_map_dialog.obj		
 33b600	858	func	A	?set@t_new_map_item@@QAEXABVt_new_map_file_info@@@Z	public: void __thiscall t_new_map_item::set(class t_new_map_file_info const &)	read	fills the item's text windows from the file info: folder name in brackets when there is no header, else name, counts and icons of the map header	30531	00875e58	new_map_dialog.obj		
-33be60	11	func	C	k_text_cancel$init		dyninit-init	owner-conf-C	64104	008766f3	new_map_dialog.obj		
-33be80	d2	func	C	k_text_cancel$ctor		dyninit-ctor	owner-conf-C	64105	00876709	new_map_dialog.obj		
-33bf60	a	func	C	k_text_cancel$dtor		dyninit-dtor	owner-conf-C	64107	0087679e	new_map_dialog.obj		
+33be60	11	func	C	new_map_dialog#6$init		dyninit-init	owner-conf-C	64104	008766f3	new_map_dialog.obj		
+33be80	d2	func	C	new_map_dialog#6$ctor		dyninit-ctor	owner-conf-C	64105	00876709	new_map_dialog.obj		
+33bf60	a	func	C	new_map_dialog#6$dtor		dyninit-dtor	owner-conf-C	64107	0087679e	new_map_dialog.obj		
 33bf70	11	func	B	k_text_next$init		dyninit-init	owner-conf-B	64108	008767b4	new_map_dialog.obj		
 33bf90	d2	func	B	k_text_next$ctor		dyninit-ctor	owner-conf-B	64109	008767ca	new_map_dialog.obj		
 33c070	a	func	B	k_text_next$dtor		dyninit-dtor	owner-conf-B	64111	0087685f	new_map_dialog.obj		
@@ -15634,9 +15634,9 @@ ffe60	412	func	A	?erase@?$_Tree@V?$t_counted_ptr@Vt_combat_creature@@@@V1@U_Kfn@
 33c190	11	func	C	new_map_dialog#9$init		dyninit-init	owner-conf-C	64116	00876936	new_map_dialog.obj		
 33c1b0	d2	func	C	new_map_dialog#9$ctor		dyninit-ctor	owner-conf-C	64117	0087694c	new_map_dialog.obj		
 33c290	a	func	C	new_map_dialog#9$dtor		dyninit-dtor	owner-conf-C	64119	008769e1	new_map_dialog.obj		
-33c2a0	11	func	C	k_text_cancel_help$init		dyninit-init	owner-conf-C	64120	008769f7	new_map_dialog.obj		
-33c2c0	d2	func	C	k_text_cancel_help$ctor		dyninit-ctor	owner-conf-C	64121	00876a0d	new_map_dialog.obj		
-33c3a0	a	func	C	k_text_cancel_help$dtor		dyninit-dtor	owner-conf-C	64123	00876aa2	new_map_dialog.obj		
+33c2a0	11	func	C	new_map_dialog#10$init		dyninit-init	owner-conf-C	64120	008769f7	new_map_dialog.obj		
+33c2c0	d2	func	C	new_map_dialog#10$ctor		dyninit-ctor	owner-conf-C	64121	00876a0d	new_map_dialog.obj		
+33c3a0	a	func	C	new_map_dialog#10$dtor		dyninit-dtor	owner-conf-C	64123	00876aa2	new_map_dialog.obj		
 33c3b0	895	func	A	??0t_new_map_dialog@@QAE@PAVt_window@@_N@Z	public: __thiscall t_new_map_dialog::t_new_map_dialog(class t_window *, bool)	read	t_window base, stores vftable t_new_map_dialog, loads "file_open" layers, creates the buttons, calls create_controls and init	30534	00876ab8	new_map_dialog.obj		
 33cc50	1e	func	B	??_Et_new_map_dialog@@UAEPAXI@Z	public: virtual void * __thiscall t_new_map_dialog::`vector deleting dtor'(unsigned int)	anchor	virtual	30565	0087ac50	new_map_dialog.obj		
 33cc70	310	func	A	??1t_new_map_dialog@@UAE@XZ	public: virtual __thiscall t_new_map_dialog::~t_new_map_dialog(void)	read	called by the deleting destructor 33cc50: destroys the item vector at +0x14c, the file vector at +0x120 and the remaining windows down to ~t_window	30566	0087ac90	new_map_dialog.obj		
@@ -15762,9 +15762,9 @@ ffe60	412	func	A	?erase@?$_Tree@V?$t_counted_ptr@Vt_combat_creature@@@@V1@U_Kfn@
 348010	11	func	C	new_map_options_dialog#2$init		dyninit-init	owner-conf-C	63960	008825a8	new_map_options_dialog.obj		
 348030	d8	func	C	new_map_options_dialog#2$ctor		dyninit-ctor	owner-conf-C	63961	008825be	new_map_options_dialog.obj		
 348110	a	func	C	new_map_options_dialog#2$dtor		dyninit-dtor	owner-conf-C	63963	0088265a	new_map_options_dialog.obj		
-348120	11	func	C	k_text_back_button$init		dyninit-init	owner-conf-C	63964	00882670	new_map_options_dialog.obj		
-348140	d2	func	C	k_text_back_button$ctor		dyninit-ctor	owner-conf-C	63965	00882686	new_map_options_dialog.obj		
-348220	a	func	C	k_text_back_button$dtor		dyninit-dtor	owner-conf-C	63967	0088271b	new_map_options_dialog.obj		
+348120	11	func	C	new_map_options_dialog#3$init		dyninit-init	owner-conf-C	63964	00882670	new_map_options_dialog.obj		
+348140	d2	func	C	new_map_options_dialog#3$ctor		dyninit-ctor	owner-conf-C	63965	00882686	new_map_options_dialog.obj		
+348220	a	func	C	new_map_options_dialog#3$dtor		dyninit-dtor	owner-conf-C	63967	0088271b	new_map_options_dialog.obj		
 348230	11	func	C	new_map_options_dialog#4$init		dyninit-init	owner-conf-C	63968	00882731	new_map_options_dialog.obj		
 348250	d2	func	C	new_map_options_dialog#4$ctor		dyninit-ctor	owner-conf-C	63969	00882747	new_map_options_dialog.obj		
 348330	a	func	C	new_map_options_dialog#4$dtor		dyninit-dtor	owner-conf-C	63971	008827dc	new_map_options_dialog.obj		
@@ -15806,9 +15806,9 @@ ffe60	412	func	A	?erase@?$_Tree@V?$t_counted_ptr@Vt_combat_creature@@@@V1@U_Kfn@
 348fd0	11	func	C	new_map_options_dialog#17$init		dyninit-init	owner-conf-C	64020	00883143	new_map_options_dialog.obj		
 348ff0	d8	func	C	new_map_options_dialog#17$ctor		dyninit-ctor	owner-conf-C	64021	00883159	new_map_options_dialog.obj		
 3490d0	a	func	C	new_map_options_dialog#17$dtor		dyninit-dtor	owner-conf-C	64023	008831f5	new_map_options_dialog.obj		
-3490e0	11	func	C	k_text_computer_player$init		dyninit-init	owner-conf-C	64024	0088320b	new_map_options_dialog.obj		
-349100	d2	func	C	k_text_computer_player$ctor		dyninit-ctor	owner-conf-C	64025	00883221	new_map_options_dialog.obj		
-3491e0	a	func	C	k_text_computer_player$dtor		dyninit-dtor	owner-conf-C	64027	008832b6	new_map_options_dialog.obj		
+3490e0	11	func	C	new_map_options_dialog#18$init		dyninit-init	owner-conf-C	64024	0088320b	new_map_options_dialog.obj		
+349100	d2	func	C	new_map_options_dialog#18$ctor		dyninit-ctor	owner-conf-C	64025	00883221	new_map_options_dialog.obj		
+3491e0	a	func	C	new_map_options_dialog#18$dtor		dyninit-dtor	owner-conf-C	64027	008832b6	new_map_options_dialog.obj		
 3491f0	11	func	B	k_text_begin$init		dyninit-init	owner-conf-B	64028	008832cc	new_map_options_dialog.obj		
 349210	d2	func	B	k_text_begin$ctor		dyninit-ctor	owner-conf-B	64029	008832e2	new_map_options_dialog.obj		
 3492f0	a	func	B	k_text_begin$dtor		dyninit-dtor	owner-conf-B	64031	00883377	new_map_options_dialog.obj		
@@ -15827,9 +15827,9 @@ ffe60	412	func	A	?erase@?$_Tree@V?$t_counted_ptr@Vt_combat_creature@@@@V1@U_Kfn@
 34a7b0	d2	func	C	new_map_options_dialog#21$ctor		dyninit-ctor	owner-conf-C	64037	00884789	new_map_options_dialog.obj		
 34a890	a	func	C	new_map_options_dialog#21$dtor		dyninit-dtor	owner-conf-C	64039	0088481e	new_map_options_dialog.obj		
 34a8a0	261	func	A	?set_alignment@t_new_map_options_dialog@@AAEXHW4t_town_type@@@Z	private: void __thiscall t_new_map_options_dialog::set_alignment(int, enum t_town_type)	read	stores the town type at setup +0x18, shows frame "random" or the alignment keyword and sets the help text to the alignment name	30811	00884834	new_map_options_dialog.obj		
-34ab10	11	func	C	k_difficulty_help$init		dyninit-init	owner-conf-C	64040	0088498f	new_map_options_dialog.obj		
-34ab30	2ad	func	C	k_difficulty_help$ctor		dyninit-ctor	owner-conf-C	64041	008849a5	new_map_options_dialog.obj		
-34ade0	14	func	C	k_difficulty_help$dtor		dyninit-dtor	owner-conf-C	64043	00884b0b	new_map_options_dialog.obj		
+34ab10	11	func	C	new_map_options_dialog#22$init		dyninit-init	owner-conf-C	64040	0088498f	new_map_options_dialog.obj		
+34ab30	2ad	func	C	new_map_options_dialog#22$ctor		dyninit-ctor	owner-conf-C	64041	008849a5	new_map_options_dialog.obj		
+34ade0	14	func	C	new_map_options_dialog#22$dtor		dyninit-dtor	owner-conf-C	64043	00884b0b	new_map_options_dialog.obj		
 34ae00	11	func	C	new_map_options_dialog#23$init		dyninit-init	owner-conf-C	64044	00884b2a	new_map_options_dialog.obj		
 34ae20	2ad	func	C	new_map_options_dialog#23$ctor		dyninit-ctor	owner-conf-C	64045	00884b40	new_map_options_dialog.obj		
 34b0d0	14	func	C	new_map_options_dialog#23$dtor		dyninit-dtor	owner-conf-C	64047	00884ca6	new_map_options_dialog.obj		
@@ -19365,51 +19365,51 @@ ffe60	412	func	A	?erase@?$_Tree@V?$t_counted_ptr@Vt_combat_creature@@@@V1@U_Kfn@
 3ec3d0	20	func	B	standard_campaign_id$tinit		dyninit-tinit	owner-conf-B	62451	0096e117	standard_campaign_id.obj		
 3ec3f0	89	func	C	standard_fonts#1$init		dyninit-init	owner-conf-C	62384	0096e170	standard_fonts.obj		
 3ec480	45	func	C	standard_fonts#1$dtor		dyninit-dtor	owner-conf-C	62387	0096e1cb	standard_fonts.obj		
-3ec4d0	11	func	C	g_font_22$init		dyninit-init	owner-conf-C	62388	0096e1e1	standard_fonts.obj		
-3ec4f0	122	func	C	g_font_22$ctor		dyninit-ctor	owner-conf-C	62389	0096e1f7	standard_fonts.obj		
-3ec620	a	func	C	g_font_22$dtor		dyninit-dtor	owner-conf-C	62391	0096e28c	standard_fonts.obj		
-3ec630	11	func	C	g_font_16$init		dyninit-init	owner-conf-C	62392	0096e2a2	standard_fonts.obj		
-3ec650	122	func	C	g_font_16$ctor		dyninit-ctor	owner-conf-C	62393	0096e2b8	standard_fonts.obj		
-3ec780	a	func	C	g_font_16$dtor		dyninit-dtor	owner-conf-C	62395	0096e34d	standard_fonts.obj		
-3ec790	11	func	C	g_font_30$init		dyninit-init	owner-conf-C	62396	0096e363	standard_fonts.obj		
-3ec7b0	e1	func	C	g_font_30$ctor		dyninit-ctor	owner-conf-C	62397	0096e379	standard_fonts.obj		
-3ec8a0	a	func	C	g_font_30$dtor		dyninit-dtor	owner-conf-C	62399	0096e41f	standard_fonts.obj		
-3ec8b0	11	func	C	g_font_24$init		dyninit-init	owner-conf-C	62400	0096e435	standard_fonts.obj		
-3ec8d0	e1	func	C	g_font_24$ctor		dyninit-ctor	owner-conf-C	62401	0096e44b	standard_fonts.obj		
-3ec9c0	a	func	C	g_font_24$dtor		dyninit-dtor	owner-conf-C	62403	0096e4f1	standard_fonts.obj		
-3ec9d0	11	func	C	g_font_18$init		dyninit-init	owner-conf-C	62404	0096e507	standard_fonts.obj		
-3ec9f0	e1	func	C	g_font_18$ctor		dyninit-ctor	owner-conf-C	62405	0096e51d	standard_fonts.obj		
-3ecae0	a	func	C	g_font_18$dtor		dyninit-dtor	owner-conf-C	62407	0096e5c3	standard_fonts.obj		
-3ecaf0	11	func	C	g_font_32$init		dyninit-init	owner-conf-C	62408	0096e5d9	standard_fonts.obj		
-3ecb10	e1	func	C	g_font_32$ctor		dyninit-ctor	owner-conf-C	62409	0096e5ef	standard_fonts.obj		
-3ecc00	a	func	C	g_font_32$dtor		dyninit-dtor	owner-conf-C	62411	0096e695	standard_fonts.obj		
-3ecc10	11	func	C	g_font_26$init		dyninit-init	owner-conf-C	62412	0096e6ab	standard_fonts.obj		
-3ecc30	e1	func	C	g_font_26$ctor		dyninit-ctor	owner-conf-C	62413	0096e6c1	standard_fonts.obj		
-3ecd20	a	func	C	g_font_26$dtor		dyninit-dtor	owner-conf-C	62415	0096e767	standard_fonts.obj		
-3ecd30	11	func	C	g_font_34$init		dyninit-init	owner-conf-C	62416	0096e77d	standard_fonts.obj		
-3ecd50	e1	func	C	g_font_34$ctor		dyninit-ctor	owner-conf-C	62417	0096e793	standard_fonts.obj		
-3ece40	a	func	C	g_font_34$dtor		dyninit-dtor	owner-conf-C	62419	0096e839	standard_fonts.obj		
-3ece50	11	func	C	g_font_28$init		dyninit-init	owner-conf-C	62420	0096e84f	standard_fonts.obj		
-3ece70	e1	func	C	g_font_28$ctor		dyninit-ctor	owner-conf-C	62421	0096e865	standard_fonts.obj		
-3ecf60	a	func	C	g_font_28$dtor		dyninit-dtor	owner-conf-C	62423	0096e90b	standard_fonts.obj		
-3ecf70	11	func	C	g_font_11$init		dyninit-init	owner-conf-C	62424	0096e921	standard_fonts.obj		
-3ecf90	e1	func	C	g_font_11$ctor		dyninit-ctor	owner-conf-C	62425	0096e937	standard_fonts.obj		
-3ed080	a	func	C	g_font_11$dtor		dyninit-dtor	owner-conf-C	62427	0096e9dd	standard_fonts.obj		
-3ed090	11	func	C	g_font_12$init		dyninit-init	owner-conf-C	62428	0096e9f3	standard_fonts.obj		
-3ed0b0	e1	func	C	g_font_12$ctor		dyninit-ctor	owner-conf-C	62429	0096ea09	standard_fonts.obj		
-3ed1a0	a	func	C	g_font_12$dtor		dyninit-dtor	owner-conf-C	62431	0096eaaf	standard_fonts.obj		
-3ed1b0	11	func	C	g_font_20$init		dyninit-init	owner-conf-C	62432	0096eac5	standard_fonts.obj		
-3ed1d0	e1	func	C	g_font_20$ctor		dyninit-ctor	owner-conf-C	62433	0096eadb	standard_fonts.obj		
-3ed2c0	a	func	C	g_font_20$dtor		dyninit-dtor	owner-conf-C	62435	0096eb81	standard_fonts.obj		
-3ed2d0	11	func	C	g_font_14$init		dyninit-init	owner-conf-C	62436	0096eb97	standard_fonts.obj		
-3ed2f0	e1	func	C	g_font_14$ctor		dyninit-ctor	owner-conf-C	62437	0096ebad	standard_fonts.obj		
-3ed3e0	a	func	C	g_font_14$dtor		dyninit-dtor	owner-conf-C	62439	0096ec53	standard_fonts.obj		
-3ed3f0	11	func	C	g_font_36$init		dyninit-init	owner-conf-C	62440	0096ec69	standard_fonts.obj		
-3ed410	e1	func	C	g_font_36$ctor		dyninit-ctor	owner-conf-C	62441	0096ec7f	standard_fonts.obj		
-3ed500	a	func	C	g_font_36$dtor		dyninit-dtor	owner-conf-C	62443	0096ed25	standard_fonts.obj		
-3ed510	11	func	C	g_font_9$init		dyninit-init	owner-conf-C	62444	0096ed3b	standard_fonts.obj		
-3ed530	e1	func	C	g_font_9$ctor		dyninit-ctor	owner-conf-C	62445	0096ed51	standard_fonts.obj		
-3ed620	a	func	C	g_font_9$dtor		dyninit-dtor	owner-conf-C	62447	0096edf7	standard_fonts.obj		
+3ec4d0	11	func	C	standard_fonts#2$init		dyninit-init	owner-conf-C	62388	0096e1e1	standard_fonts.obj		
+3ec4f0	122	func	C	standard_fonts#2$ctor		dyninit-ctor	owner-conf-C	62389	0096e1f7	standard_fonts.obj		
+3ec620	a	func	C	standard_fonts#2$dtor		dyninit-dtor	owner-conf-C	62391	0096e28c	standard_fonts.obj		
+3ec630	11	func	C	standard_fonts#3$init		dyninit-init	owner-conf-C	62392	0096e2a2	standard_fonts.obj		
+3ec650	122	func	C	standard_fonts#3$ctor		dyninit-ctor	owner-conf-C	62393	0096e2b8	standard_fonts.obj		
+3ec780	a	func	C	standard_fonts#3$dtor		dyninit-dtor	owner-conf-C	62395	0096e34d	standard_fonts.obj		
+3ec790	11	func	C	standard_fonts#4$init		dyninit-init	owner-conf-C	62396	0096e363	standard_fonts.obj		
+3ec7b0	e1	func	C	standard_fonts#4$ctor		dyninit-ctor	owner-conf-C	62397	0096e379	standard_fonts.obj		
+3ec8a0	a	func	C	standard_fonts#4$dtor		dyninit-dtor	owner-conf-C	62399	0096e41f	standard_fonts.obj		
+3ec8b0	11	func	C	standard_fonts#5$init		dyninit-init	owner-conf-C	62400	0096e435	standard_fonts.obj		
+3ec8d0	e1	func	C	standard_fonts#5$ctor		dyninit-ctor	owner-conf-C	62401	0096e44b	standard_fonts.obj		
+3ec9c0	a	func	C	standard_fonts#5$dtor		dyninit-dtor	owner-conf-C	62403	0096e4f1	standard_fonts.obj		
+3ec9d0	11	func	B	g_font_16$init		dyninit-init	owner-conf-B	62404	0096e507	standard_fonts.obj		
+3ec9f0	e1	func	B	g_font_16$ctor		dyninit-ctor	owner-conf-B	62405	0096e51d	standard_fonts.obj		
+3ecae0	a	func	B	g_font_16$dtor		dyninit-dtor	owner-conf-B	62407	0096e5c3	standard_fonts.obj		
+3ecaf0	11	func	B	g_font_18$init		dyninit-init	owner-conf-B	62408	0096e5d9	standard_fonts.obj		
+3ecb10	e1	func	B	g_font_18$ctor		dyninit-ctor	owner-conf-B	62409	0096e5ef	standard_fonts.obj		
+3ecc00	a	func	B	g_font_18$dtor		dyninit-dtor	owner-conf-B	62411	0096e695	standard_fonts.obj		
+3ecc10	11	func	B	g_font_20$init		dyninit-init	owner-conf-B	62412	0096e6ab	standard_fonts.obj		
+3ecc30	e1	func	B	g_font_20$ctor		dyninit-ctor	owner-conf-B	62413	0096e6c1	standard_fonts.obj		
+3ecd20	a	func	B	g_font_20$dtor		dyninit-dtor	owner-conf-B	62415	0096e767	standard_fonts.obj		
+3ecd30	11	func	B	g_font_22$init		dyninit-init	owner-conf-B	62416	0096e77d	standard_fonts.obj		
+3ecd50	e1	func	B	g_font_22$ctor		dyninit-ctor	owner-conf-B	62417	0096e793	standard_fonts.obj		
+3ece40	a	func	B	g_font_22$dtor		dyninit-dtor	owner-conf-B	62419	0096e839	standard_fonts.obj		
+3ece50	11	func	B	g_font_24$init		dyninit-init	owner-conf-B	62420	0096e84f	standard_fonts.obj		
+3ece70	e1	func	B	g_font_24$ctor		dyninit-ctor	owner-conf-B	62421	0096e865	standard_fonts.obj		
+3ecf60	a	func	B	g_font_24$dtor		dyninit-dtor	owner-conf-B	62423	0096e90b	standard_fonts.obj		
+3ecf70	11	func	B	g_font_26$init		dyninit-init	owner-conf-B	62424	0096e921	standard_fonts.obj		
+3ecf90	e1	func	B	g_font_26$ctor		dyninit-ctor	owner-conf-B	62425	0096e937	standard_fonts.obj		
+3ed080	a	func	B	g_font_26$dtor		dyninit-dtor	owner-conf-B	62427	0096e9dd	standard_fonts.obj		
+3ed090	11	func	B	g_font_28$init		dyninit-init	owner-conf-B	62428	0096e9f3	standard_fonts.obj		
+3ed0b0	e1	func	B	g_font_28$ctor		dyninit-ctor	owner-conf-B	62429	0096ea09	standard_fonts.obj		
+3ed1a0	a	func	B	g_font_28$dtor		dyninit-dtor	owner-conf-B	62431	0096eaaf	standard_fonts.obj		
+3ed1b0	11	func	B	g_font_30$init		dyninit-init	owner-conf-B	62432	0096eac5	standard_fonts.obj		
+3ed1d0	e1	func	B	g_font_30$ctor		dyninit-ctor	owner-conf-B	62433	0096eadb	standard_fonts.obj		
+3ed2c0	a	func	B	g_font_30$dtor		dyninit-dtor	owner-conf-B	62435	0096eb81	standard_fonts.obj		
+3ed2d0	11	func	B	g_font_32$init		dyninit-init	owner-conf-B	62436	0096eb97	standard_fonts.obj		
+3ed2f0	e1	func	B	g_font_32$ctor		dyninit-ctor	owner-conf-B	62437	0096ebad	standard_fonts.obj		
+3ed3e0	a	func	B	g_font_32$dtor		dyninit-dtor	owner-conf-B	62439	0096ec53	standard_fonts.obj		
+3ed3f0	11	func	B	g_font_34$init		dyninit-init	owner-conf-B	62440	0096ec69	standard_fonts.obj		
+3ed410	e1	func	B	g_font_34$ctor		dyninit-ctor	owner-conf-B	62441	0096ec7f	standard_fonts.obj		
+3ed500	a	func	B	g_font_34$dtor		dyninit-dtor	owner-conf-B	62443	0096ed25	standard_fonts.obj		
+3ed510	11	func	B	g_font_36$init		dyninit-init	owner-conf-B	62444	0096ed3b	standard_fonts.obj		
+3ed530	e1	func	B	g_font_36$ctor		dyninit-ctor	owner-conf-B	62445	0096ed51	standard_fonts.obj		
+3ed620	a	func	B	g_font_36$dtor		dyninit-dtor	owner-conf-B	62447	0096edf7	standard_fonts.obj		
 3ed630	60	func	A	?get_font@@YA?AV?$t_cached_ptr@Vt_font@@@@H@Z	class t_cached_ptr<class t_font> __cdecl get_font(int)	read	binary search of a 14 entry table of font sizes for the int, steps back if the found size is larger, returns that font from its cache	38332	0096ee0d	standard_fonts.obj		
 3ed690	20	func	C	standard_fonts$tinit		dyninit-tinit	owner-conf-C	62448	0096ee9d	standard_fonts.obj		
 3ed6b0	15	func	C	stationary_adventure_object#3$init		dyninit-init	owner-conf-C	62376	0096f1a6	stationary_adventure_object.obj		
@@ -20344,12 +20344,12 @@ ffe60	412	func	A	?erase@?$_Tree@V?$t_counted_ptr@Vt_combat_creature@@@@V1@U_Kfn@
 418ff0	11	func	B	g_small_town_list_bitmaps$init		dyninit-init	owner-conf-B	61671	009a4e2b	town_list_window.obj		
 419010	d8	func	B	g_small_town_list_bitmaps$ctor		dyninit-ctor	owner-conf-B	61672	009a4e41	town_list_window.obj		
 4190f0	a	func	B	g_small_town_list_bitmaps$dtor		dyninit-dtor	owner-conf-B	61674	009a4edd	town_list_window.obj		
-419100	11	func	C	g_town_marker$init		dyninit-init	owner-conf-C	61675	009a4ef3	town_list_window.obj		
-419120	138	func	C	g_town_marker$ctor		dyninit-ctor	owner-conf-C	61676	009a4f09	town_list_window.obj		
-419260	a	func	C	g_town_marker$dtor		dyninit-dtor	owner-conf-C	61678	009a4fa3	town_list_window.obj		
-419270	11	func	C	g_town_list_bitmaps$init		dyninit-init	owner-conf-C	61679	009a4fb9	town_list_window.obj		
-419290	d8	func	C	g_town_list_bitmaps$ctor		dyninit-ctor	owner-conf-C	61680	009a4fcf	town_list_window.obj		
-419370	a	func	C	g_town_list_bitmaps$dtor		dyninit-dtor	owner-conf-C	61682	009a506b	town_list_window.obj		
+419100	11	func	C	town_list_window#3$init		dyninit-init	owner-conf-C	61675	009a4ef3	town_list_window.obj		
+419120	138	func	C	town_list_window#3$ctor		dyninit-ctor	owner-conf-C	61676	009a4f09	town_list_window.obj		
+419260	a	func	C	town_list_window#3$dtor		dyninit-dtor	owner-conf-C	61678	009a4fa3	town_list_window.obj		
+419270	11	func	B	g_town_list_bitmaps$init		dyninit-init	owner-conf-B	61679	009a4fb9	town_list_window.obj		
+419290	d8	func	B	g_town_list_bitmaps$ctor		dyninit-ctor	owner-conf-B	61680	009a4fcf	town_list_window.obj		
+419370	a	func	B	g_town_list_bitmaps$dtor		dyninit-dtor	owner-conf-B	61682	009a506b	town_list_window.obj		
 419380	11	func	C	town_list_window#5$init		dyninit-init	owner-conf-C	61683	009a5081	town_list_window.obj		
 4193a0	138	func	C	town_list_window#5$ctor		dyninit-ctor	owner-conf-C	61684	009a5097	town_list_window.obj		
 4194e0	a	func	C	town_list_window#5$dtor		dyninit-dtor	owner-conf-C	61686	009a5131	town_list_window.obj		
@@ -20458,15 +20458,15 @@ ffe60	412	func	A	?erase@?$_Tree@V?$t_counted_ptr@Vt_combat_creature@@@@V1@U_Kfn@
 41fc40	11	func	B	k_buy_building_not_owner$init		dyninit-init	owner-conf-B	61375	009ad1ac	town_window.obj		
 41fc60	d2	func	B	k_buy_building_not_owner$ctor		dyninit-ctor	owner-conf-B	61376	009ad1c2	town_window.obj		
 41fd40	a	func	B	k_buy_building_not_owner$dtor		dyninit-dtor	owner-conf-B	61378	009ad257	town_window.obj		
-41fd50	11	func	C	g_interface_1024$init		dyninit-init	owner-conf-C	61379	009ad26d	town_window.obj		
-41fd70	d8	func	C	g_interface_1024$ctor		dyninit-ctor	owner-conf-C	61380	009ad283	town_window.obj		
-41fe50	a	func	C	g_interface_1024$dtor		dyninit-dtor	owner-conf-C	61382	009ad31f	town_window.obj		
-41fe60	11	func	C	g_interface_1280$init		dyninit-init	owner-conf-C	61383	009ad335	town_window.obj		
-41fe80	d8	func	C	g_interface_1280$ctor		dyninit-ctor	owner-conf-C	61384	009ad34b	town_window.obj		
-41ff60	a	func	C	g_interface_1280$dtor		dyninit-dtor	owner-conf-C	61386	009ad3e7	town_window.obj		
-41ff70	11	func	C	g_interface_800$init		dyninit-init	owner-conf-C	61387	009ad3fd	town_window.obj		
-41ff90	d8	func	C	g_interface_800$ctor		dyninit-ctor	owner-conf-C	61388	009ad413	town_window.obj		
-420070	a	func	C	g_interface_800$dtor		dyninit-dtor	owner-conf-C	61390	009ad4af	town_window.obj		
+41fd50	11	func	C	g_interface_800$init		dyninit-init	owner-conf-C	61379	009ad26d	town_window.obj		
+41fd70	d8	func	C	g_interface_800$ctor		dyninit-ctor	owner-conf-C	61380	009ad283	town_window.obj		
+41fe50	a	func	C	g_interface_800$dtor		dyninit-dtor	owner-conf-C	61382	009ad31f	town_window.obj		
+41fe60	11	func	C	g_interface_1024$init		dyninit-init	owner-conf-C	61383	009ad335	town_window.obj		
+41fe80	d8	func	C	g_interface_1024$ctor		dyninit-ctor	owner-conf-C	61384	009ad34b	town_window.obj		
+41ff60	a	func	C	g_interface_1024$dtor		dyninit-dtor	owner-conf-C	61386	009ad3e7	town_window.obj		
+41ff70	11	func	C	g_interface_1280$init		dyninit-init	owner-conf-C	61387	009ad3fd	town_window.obj		
+41ff90	d8	func	C	g_interface_1280$ctor		dyninit-ctor	owner-conf-C	61388	009ad413	town_window.obj		
+420070	a	func	C	g_interface_1280$dtor		dyninit-dtor	owner-conf-C	61390	009ad4af	town_window.obj		
 420080	11	func	C	town_window#11$init		dyninit-init	owner-conf-C	61391	009ad4c5	town_window.obj		
 4200a0	d2	func	C	town_window#11$ctor		dyninit-ctor	owner-conf-C	61392	009ad4db	town_window.obj		
 420180	a	func	C	town_window#11$dtor		dyninit-dtor	owner-conf-C	61394	009ad570	town_window.obj		
@@ -21773,22 +21773,22 @@ ffe60	412	func	A	?erase@?$_Tree@V?$t_counted_ptr@Vt_combat_creature@@@@V1@U_Kfn@
 465a17	c	func	B	std::cin$atexit		dyninit-atexit	owner-conf-B	72008	00a138a0	iostream.obj		
 465a23	a	func	B	std::cin$dtor		dyninit-dtor	owner-conf-B	72009	00a138c0	iostream.obj		
 465a2d	15	func	A	??_D?$basic_istream@DU?$char_traits@D@std@@@std@@QAEXXZ	public: void __thiscall std::basic_istream<char, struct std::char_traits<char>>::`vbase dtor'(void)	read	adjusts to the virtual base at +8, stores the basic_istream<char> vftable (inlined destructor) and jumps to ~basic_ios<char>; called by the exit routine of cin and by the deleting destructor 465e04	25970	007c1460	external_string.obj		
-465a42	a	func	C	std::clog$init		dyninit-init	owner-conf-C	72010	00a138d0	iostream.obj		
-465a4c	f	func	C	std::clog$ctor		dyninit-ctor	owner-conf-C	72011	00a138e0	iostream.obj		
-465a5b	c	func	C	std::clog$atexit		dyninit-atexit	owner-conf-C	72012	00a13900	iostream.obj		
-465a67	1f	func	C	std::clog$dtor		dyninit-dtor	owner-conf-C	72013	00a13920	iostream.obj		
+465a42	a	func	C	iostream#4$init		dyninit-init	owner-conf-C	72010	00a138d0	iostream.obj		
+465a4c	f	func	C	iostream#4$ctor		dyninit-ctor	owner-conf-C	72011	00a138e0	iostream.obj		
+465a5b	c	func	C	iostream#4$atexit		dyninit-atexit	owner-conf-C	72012	00a13900	iostream.obj		
+465a67	1f	func	C	iostream#4$dtor		dyninit-dtor	owner-conf-C	72013	00a13920	iostream.obj		
 465a86	a	func	C	iostream#5$init		dyninit-init	owner-conf-C	72014	00a13930	iostream.obj		
 465a90	d	func	C	iostream#5$ctor		dyninit-ctor	owner-conf-C	72015	00a13940	iostream.obj		
 465a9d	c	func	C	iostream#5$atexit		dyninit-atexit	owner-conf-C	72016	00a13960	iostream.obj		
 465aa9	a	func	C	iostream#5$dtor		dyninit-dtor	owner-conf-C	72017	00a13980	iostream.obj		
-465ab3	a	func	C	std::cout$init		dyninit-init	owner-conf-C	72018	00a13990	iostream.obj		
-465abd	f	func	C	std::cout$ctor		dyninit-ctor	owner-conf-C	72019	00a139a0	iostream.obj		
-465acc	c	func	C	std::cout$atexit		dyninit-atexit	owner-conf-C	72020	00a139c0	iostream.obj		
-465ad8	a	func	C	std::cout$dtor		dyninit-dtor	owner-conf-C	72021	00a139e0	iostream.obj		
-465ae2	a	func	C	std::cerr$init		dyninit-init	owner-conf-C	72022	00a139f0	iostream.obj		
-465aec	f	func	C	std::cerr$ctor		dyninit-ctor	owner-conf-C	72023	00a13a00	iostream.obj		
-465afb	c	func	C	std::cerr$atexit		dyninit-atexit	owner-conf-C	72024	00a13a20	iostream.obj		
-465b07	a	func	C	std::cerr$dtor		dyninit-dtor	owner-conf-C	72025	00a13a40	iostream.obj		
+465ab3	a	func	C	iostream#6$init		dyninit-init	owner-conf-C	72018	00a13990	iostream.obj		
+465abd	f	func	C	iostream#6$ctor		dyninit-ctor	owner-conf-C	72019	00a139a0	iostream.obj		
+465acc	c	func	C	iostream#6$atexit		dyninit-atexit	owner-conf-C	72020	00a139c0	iostream.obj		
+465ad8	a	func	C	iostream#6$dtor		dyninit-dtor	owner-conf-C	72021	00a139e0	iostream.obj		
+465ae2	a	func	C	iostream#7$init		dyninit-init	owner-conf-C	72022	00a139f0	iostream.obj		
+465aec	f	func	C	iostream#7$ctor		dyninit-ctor	owner-conf-C	72023	00a13a00	iostream.obj		
+465afb	c	func	C	iostream#7$atexit		dyninit-atexit	owner-conf-C	72024	00a13a20	iostream.obj		
+465b07	a	func	C	iostream#7$dtor		dyninit-dtor	owner-conf-C	72025	00a13a40	iostream.obj		
 465b11	17f	func	A	??0Init@ios_base@std@@QAE@XZ	public: __thiscall std::ios_base::Init::Init(void)	library-bytes	LIBCPMT.LIB iostream.obj	41675	00a13a50	iostream.obj		
 465c90	43	func	A	??1Init@ios_base@std@@QAE@XZ	public: __thiscall std::ios_base::Init::~Init(void)	read	under _Lockit decrements the count 9daaa4 and at zero flushes clog, cout and cerr (a1d248, a1d370, a1d1b8); target of the exit routines of all static ios_base::Init objects	41677	00a13d70	iostream.obj		
 465cd3	5f	func	A	??0?$basic_ostream@DU?$char_traits@D@std@@@std@@QAE@W4_Uninitialized@1@@Z	public: __thiscall std::basic_ostream<char, struct std::char_traits<char>>::basic_ostream<char, struct std::char_traits<char>>(enum std::_Uninitialized)	read	builds the virtual base basic_ios<char> at +4 when the flag is set, stores the basic_ostream<char> vftable and calls only ios_base::_Addstd; constructs cout, cerr and clog with (0, 1)	41678	00a13de0	iostream.obj		
@@ -21808,10 +21808,10 @@ ffe60	412	func	A	?erase@?$_Tree@V?$t_counted_ptr@Vt_combat_creature@@@@V1@U_Kfn@
 465f26	a	func	C	wiostrea#3$ctor		dyninit-ctor	owner-conf-C	71968	00a140d0	wiostrea.obj		
 465f30	c	func	C	wiostrea#3$atexit		dyninit-atexit	owner-conf-C	71969	00a140f0	wiostrea.obj		
 465f3c	a	func	C	wiostrea#3$dtor		dyninit-dtor	owner-conf-C	71970	00a14110	wiostrea.obj		
-465f46	a	func	C	std::wcout$init		dyninit-init	owner-conf-C	71971	00a14120	wiostrea.obj		
-465f50	d	func	C	std::wcout$ctor		dyninit-ctor	owner-conf-C	71972	00a14130	wiostrea.obj		
-465f5d	c	func	C	std::wcout$atexit		dyninit-atexit	owner-conf-C	71973	00a14150	wiostrea.obj		
-465f69	a	func	C	std::wcout$dtor		dyninit-dtor	owner-conf-C	71974	00a14170	wiostrea.obj		
+465f46	a	func	C	wiostrea#4$init		dyninit-init	owner-conf-C	71971	00a14120	wiostrea.obj		
+465f50	d	func	C	wiostrea#4$ctor		dyninit-ctor	owner-conf-C	71972	00a14130	wiostrea.obj		
+465f5d	c	func	C	wiostrea#4$atexit		dyninit-atexit	owner-conf-C	71973	00a14150	wiostrea.obj		
+465f69	a	func	C	wiostrea#4$dtor		dyninit-dtor	owner-conf-C	71974	00a14170	wiostrea.obj		
 465f73	a	func	C	wiostrea#5$init		dyninit-init	owner-conf-C	71975	00a14180	wiostrea.obj		
 465f7d	d	func	C	wiostrea#5$ctor		dyninit-ctor	owner-conf-C	71976	00a14190	wiostrea.obj		
 465f8a	c	func	C	wiostrea#5$atexit		dyninit-atexit	owner-conf-C	71977	00a141b0	wiostrea.obj		
@@ -21825,15 +21825,15 @@ ffe60	412	func	A	?erase@?$_Tree@V?$t_counted_ptr@Vt_combat_creature@@@@V1@U_Kfn@
 465fe6	c	func	B	std::wcin$atexit		dyninit-atexit	owner-conf-B	71985	00a142a0	wiostrea.obj		
 465ff2	a	func	B	std::wcin$dtor		dyninit-dtor	owner-conf-B	71986	00a142c0	wiostrea.obj		
 465ffc	15	func	A	??_D?$basic_istream@GU?$char_traits@G@std@@@std@@QAEXXZ	public: void __thiscall std::basic_istream<unsigned short, struct std::char_traits<unsigned short>>::`vbase dtor'(void)	read	adjusts to the virtual base at +8, stores the basic_istream<ushort> vftable and jumps to ~basic_ios<ushort> 46638a; called by the exit routine of wcin and by 466bb1	41683	00a14240	wiostrea.obj		
-466011	a	func	C	std::wcerr$init		dyninit-init	owner-conf-C	71987	00a14300	wiostrea.obj		
-46601b	f	func	C	std::wcerr$ctor		dyninit-ctor	owner-conf-C	71988	00a14310	wiostrea.obj		
-46602a	c	func	C	std::wcerr$atexit		dyninit-atexit	owner-conf-C	71989	00a14330	wiostrea.obj		
-466036	a	func	C	std::wcerr$dtor		dyninit-dtor	owner-conf-C	71990	00a14350	wiostrea.obj		
+466011	a	func	C	wiostrea#8$init		dyninit-init	owner-conf-C	71987	00a14300	wiostrea.obj		
+46601b	f	func	C	wiostrea#8$ctor		dyninit-ctor	owner-conf-C	71988	00a14310	wiostrea.obj		
+46602a	c	func	C	wiostrea#8$atexit		dyninit-atexit	owner-conf-C	71989	00a14330	wiostrea.obj		
+466036	a	func	C	wiostrea#8$dtor		dyninit-dtor	owner-conf-C	71990	00a14350	wiostrea.obj		
 466040	15	func	A	??_D?$basic_ostream@GU?$char_traits@G@std@@@std@@QAEXXZ	public: void __thiscall std::basic_ostream<unsigned short, struct std::char_traits<unsigned short>>::`vbase dtor'(void)	read	adjusts to the virtual base at +4, stores the basic_ostream<ushort> vftable and jumps to ~basic_ios<ushort> 46638a; called by the exit routines of the three wide output streams and by 466b76	41684	00a142d0	wiostrea.obj		
-466055	a	func	C	std::wclog$init		dyninit-init	owner-conf-C	71991	00a14360	wiostrea.obj		
-46605f	f	func	C	std::wclog$ctor		dyninit-ctor	owner-conf-C	71992	00a14370	wiostrea.obj		
-46606e	c	func	C	std::wclog$atexit		dyninit-atexit	owner-conf-C	71993	00a14390	wiostrea.obj		
-46607a	a	func	C	std::wclog$dtor		dyninit-dtor	owner-conf-C	71994	00a143b0	wiostrea.obj		
+466055	a	func	C	wiostrea#9$init		dyninit-init	owner-conf-C	71991	00a14360	wiostrea.obj		
+46605f	f	func	C	wiostrea#9$ctor		dyninit-ctor	owner-conf-C	71992	00a14370	wiostrea.obj		
+46606e	c	func	C	wiostrea#9$atexit		dyninit-atexit	owner-conf-C	71993	00a14390	wiostrea.obj		
+46607a	a	func	C	wiostrea#9$dtor		dyninit-dtor	owner-conf-C	71994	00a143b0	wiostrea.obj		
 466084	a	func	C	locale0#1$init		dyninit-init	owner-conf-C	71951	00a16ab0	locale0.obj		
 46608e	f	func	C	locale0#1$ctor		dyninit-ctor	owner-conf-C	71952	00a16ac0	locale0.obj		
 46609d	c	func	C	locale0#1$atexit		dyninit-atexit	owner-conf-C	71953	00a16ae0	locale0.obj		
@@ -34754,11 +34754,9 @@ ffe60	412	func	A	?erase@?$_Tree@V?$t_counted_ptr@Vt_combat_creature@@@@V1@U_Kfn@
 5e5230		data	B	?k_registration@?%C:\work\game\adv_trading_post.cpp2027622604@@3V?$t_object_registration@Vt_adv_trading_post@@@@A	class t_object_registration<class t_adv_trading_post> ?%C:\work\game\adv_trading_post.cpp2027622604::k_registration	dyninit-global	owner-conf-B	59970	00bd07a8	adv_trading_post.obj		
 5e526c		data	B	?registration@?%C:\work\game\adv_tree_of_knowledge.cpp166307677@@3V?$t_object_registration@Vt_adv_tree_of_knowledge@@@@A	class t_object_registration<class t_adv_tree_of_knowledge> ?%C:\work\game\adv_tree_of_knowledge.cpp166307677::registration	dyninit-global	owner-conf-B	59971	00bd07f0	adv_tree_of_knowledge.obj		
 5e5280		data	B	?g_adv_whirlpool_registration@?%C:\work\game\adv_whirlpool.cpp239573938@@3V?$t_object_registration@Vt_adv_whirlpool@@@@A	class t_object_registration<class t_adv_whirlpool> ?%C:\work\game\adv_whirlpool.cpp239573938::g_adv_whirlpool_registration	dyninit-global	owner-conf-B	59972	00bd0818	adv_whirlpool.obj		
-5e5940		data	C	?g_quit_dialog@?%C:\work\game\adventure_frame.cpp860316671@@3V?$t_counted_ptr@Vt_basic_dialog@@@@A	class t_counted_ptr<class t_basic_dialog> ?%C:\work\game\adventure_frame.cpp860316671::g_quit_dialog	dyninit-global	owner-conf-C	60003	00bd1548	adventure_frame.obj		
 5e5bf8		data	B	?k_text_open_failure@@3Vt_external_string@@B	class t_external_string const k_text_open_failure	dyninit-global	owner-conf-B	60000	00bd0fd0	adventure_frame.obj		
 5e5e98		data	B	?g_underground_button@@3Vt_button_cache@@A	class t_button_cache g_underground_button	dyninit-global	owner-conf-B	60004	00bd16b8	adventure_frame.obj		
 5e5f58		data	B	?g_surface_button@@3Vt_button_cache@@A	class t_button_cache g_surface_button	dyninit-global	owner-conf-B	60005	00bd17b8	adventure_frame.obj		
-5e63d0		data	C	?k_text_marketplace@@3Vt_external_string@@B	class t_external_string const k_text_marketplace	dyninit-global	owner-conf-C	59999	00bd0f50	adventure_frame.obj		
 5e6c70		data	B	?k_text_empty_ship_name@@3Vt_external_string@@B	class t_external_string const k_text_empty_ship_name	dyninit-global	owner-conf-B	60054	00bd2798	army.obj		
 5e6dc0		data	B	?g_dismiss_button@@3Vt_button_cache@@A	class t_button_cache g_dismiss_button	dyninit-global	owner-conf-B	60057	00bd2910	army_dialog_base.obj		
 5e6e00		data	B	?g_hide_potion_button@@3Vt_bitmap_group_cache@@A	class t_bitmap_group_cache g_hide_potion_button	dyninit-global	owner-conf-B	60058	00bd2a38	army_dialog_base.obj		
@@ -34775,14 +34773,13 @@ ffe60	412	func	A	?erase@?$_Tree@V?$t_counted_ptr@Vt_combat_creature@@@@V1@U_Kfn@
 5ed6a0		data	B	?k_text_spell_points@@3Vt_external_string@@B	class t_external_string const k_text_spell_points	dyninit-global	owner-conf-B	60070	00bd93c0	basic_dialog.obj		
 5ed6d8		data	B	?k_text_experience@@3Vt_external_string@@A	class t_external_string k_text_experience	dyninit-global	owner-conf-B	60071	00bd9408	basic_dialog.obj		
 5ed720		data	B	?k_text_damage@@3Vt_external_string@@B	class t_external_string const k_text_damage	dyninit-global	owner-conf-B	60072	00bd9460	basic_dialog.obj		
-5ed738		data	C	?k_stat_icons_82@@3Vt_bitmap_group_cache@@A	class t_bitmap_group_cache k_stat_icons_82	dyninit-global	owner-conf-C	60073	00bd9480	basic_dialog.obj		
-5ed750		data	C	?k_stat_icons_44@@3Vt_bitmap_group_cache@@A	class t_bitmap_group_cache k_stat_icons_44	dyninit-global	owner-conf-C	60074	00bd9498	basic_dialog.obj		
+5ed738		data	B	?k_stat_icons_82@@3Vt_bitmap_group_cache@@A	class t_bitmap_group_cache k_stat_icons_82	dyninit-global	owner-conf-B	60073	00bd9480	basic_dialog.obj		
+5ed750		data	B	?k_stat_icons_44@@3Vt_bitmap_group_cache@@A	class t_bitmap_group_cache k_stat_icons_44	dyninit-global	owner-conf-B	60074	00bd9498	basic_dialog.obj		
 5ed758		data	B	?k_text_speed@@3Vt_external_string@@B	class t_external_string const k_text_speed	dyninit-global	owner-conf-B	60075	00bd94a0	basic_dialog.obj		
 5ed918		data	B	?k_spell_cursor@@3Vt_animation_cache@@B	class t_animation_cache const k_spell_cursor	dyninit-global	owner-conf-B	60076	00bd9640	battlefield.obj		
 5ede00		data	B	?k_registration@?%C:\work\game\beastmaster_hut.cpp2392226359@@3V?$t_object_registration@Vt_beastmaster_hut@@@@A	class t_object_registration<class t_beastmaster_hut> ?%C:\work\game\beastmaster_hut.cpp2392226359::k_registration	dyninit-global	owner-conf-B	60079	00bd9cb0	beastmaster_hut.obj		
 5ede04		data	B	?k_witch_registration@?%C:\work\game\beastmaster_hut.cpp2392226359@@3V?$t_object_registration@Vt_witch_hut@@@@A	class t_object_registration<class t_witch_hut> ?%C:\work\game\beastmaster_hut.cpp2392226359::k_witch_registration	dyninit-global	owner-conf-B	60080	00bd9cb4	beastmaster_hut.obj		
 5ede40		data	B	?k_r_arrow@@3Vt_button_cache@@A	class t_button_cache k_r_arrow	dyninit-global	owner-conf-B	60082	00bd9d08	blacksmith_window.obj		
-5ede58		data	C	?k_blacksmith_background_bitmaps@@3Vt_bitmap_group_cache@@A	class t_bitmap_group_cache k_blacksmith_background_bitmaps	dyninit-global	owner-conf-C	60083	00bd9d20	blacksmith_window.obj		
 5ede68		data	B	?k_l_arrow@@3Vt_button_cache@@A	class t_button_cache k_l_arrow	dyninit-global	owner-conf-B	60084	00bd9d30	blacksmith_window.obj		
 5ede78		data	C	?k_hotkey_buy@@3Vt_external_string@@B	class t_external_string const k_hotkey_buy	dyninit-global	owner-conf-C	60085	00bd9d40	blacksmith_window.obj		
 5edec8		data	B	?k_center_box@@3Vt_bitmap_group_cache@@A	class t_bitmap_group_cache k_center_box	dyninit-global	owner-conf-B	60087	00bd9d98	blacksmith_window.obj		
@@ -34790,7 +34787,6 @@ ffe60	412	func	A	?erase@?$_Tree@V?$t_counted_ptr@Vt_combat_creature@@@@V1@U_Kfn@
 5f23a0		data	B	?k_buy_button@@3Vt_button_cache@@B	class t_button_cache const k_buy_button	dyninit-global	owner-conf-B	60090	00bde290	buy_building_detail.obj		
 5f25d8		data	C	?k_text_cannot_see_cell@@3Vt_external_string@@B	class t_external_string const k_text_cannot_see_cell	dyninit-global	owner-conf-C	60093	00bde568	can_cast.obj		
 5f26b8		data	B	?k_text_cast_spell@@3Vt_external_string@@B	class t_external_string const k_text_cast_spell	dyninit-global	owner-conf-B	60094	00bde690	can_cast.obj		
-5f26d0		data	C	?k_text_cannot_see@@3Vt_external_string@@B	class t_external_string const k_text_cannot_see	dyninit-global	owner-conf-C	60095	00bde6b0	can_cast.obj		
 5f2920		data	B	?k_text_no_enemies@@3Vt_external_string@@B	class t_external_string const k_text_no_enemies	dyninit-global	owner-conf-B	60096	00bde9c0	can_cast.obj		
 5f2a88		data	B	?g_registration@?%C:\work\game\carryover_hero.cpp133123459@@3V?$t_object_registration@Vt_carryover_hero@@@@A	class t_object_registration<class t_carryover_hero> ?%C:\work\game\carryover_hero.cpp133123459::g_registration	dyninit-global	owner-conf-B	60097	00bdeb98	carryover_hero.obj		
 5f2b98		data	C	?k_castle_background_bitmaps@@3Vt_bitmap_group_cache@@A	class t_bitmap_group_cache k_castle_background_bitmaps	dyninit-global	owner-conf-C	60098	00bdecb0	castle_window.obj		
@@ -34798,19 +34794,14 @@ ffe60	412	func	A	?erase@?$_Tree@V?$t_counted_ptr@Vt_combat_creature@@@@V1@U_Kfn@
 5f3138		data	C	?k_map@?%C:\work\game\combat_actor_action.cpp299278615@@3V?$t_enum_map@W4t_combat_actor_action_id@@@@A	class t_enum_map<enum t_combat_actor_action_id> ?%C:\work\game\combat_actor_action.cpp299278615::k_map	dyninit-global	owner-conf-C	60100	00bdf420	combat_actor_action.obj		
 5f3690		data	C	?k_combat_header_table_resource_name@@3V?$basic_string@DU?$char_traits@D@std@@V?$allocator@D@2@@std@@B	class std::basic_string<char, struct std::char_traits<char>, class std::allocator<char>> const k_combat_header_table_resource_name	dyninit-global	owner-conf-C	60112	00bdf9d8	combat_header_table.obj		
 5f3820		data	C	?k_frequency_keyword_map@?%C:\work\game\combat_obstacle_placer.cpp27301265@@3V?$t_enum_map@W4t_frequency_type@?%C:\work\game\combat_obstacle_placer.cpp27301265@@@@A	class t_enum_map<enum ?%C:\work\game\combat_obstacle_placer.cpp27301265::t_frequency_type> ?%C:\work\game\combat_obstacle_placer.cpp27301265::k_frequency_keyword_map	dyninit-global	owner-conf-C	60120	00be2e30	combat_obstacle_placer.obj		
-5fa3e0		data	C	?k_text_spells_town_blocked_by_enemy@@3Vt_external_string@@B	class t_external_string const k_text_spells_town_blocked_by_enemy	dyninit-global	owner-conf-C	60121	00be6750	combat_spell_single_target.obj		
+5fa3e0		data	B	?k_text_spells_town_blocked_by_enemy@@3Vt_external_string@@B	class t_external_string const k_text_spells_town_blocked_by_enemy	dyninit-global	owner-conf-B	60121	00be6750	combat_spell_single_target.obj		
 5fa40c		data	B	?k_fear_registration@?%C:\work\game\combat_spell_single_target.cpp3120931090@@3V?$t_combat_spell_registration@Vt_spell_fear@?%C:\work\game\combat_spell_single_target.cpp3120931090@@@@A	class t_combat_spell_registration<class ?%C:\work\game\combat_spell_single_target.cpp3120931090::t_spell_fear> ?%C:\work\game\combat_spell_single_target.cpp3120931090::k_fear_registration	dyninit-global	owner-conf-B	60122	00be678c	combat_spell_single_target.obj		
-5fa410		data	C	?k_guardian_angel_registration@?%C:\work\game\combat_spell_single_target.cpp3120931090@@3V?$t_combat_spell_registration@Vt_spell_guardian_angel@?%C:\work\game\combat_spell_single_target.cpp3120931090@@@@A	class t_combat_spell_registration<class ?%C:\work\game\combat_spell_single_target.cpp3120931090::t_spell_guardian_angel> ?%C:\work\game\combat_spell_single_target.cpp3120931090::k_guardian_angel_registration	dyninit-global	owner-conf-C	60131	00be67dc	combat_spell_single_target.obj		
 5fa414		data	B	?k_song_of_peace_registration@?%C:\work\game\combat_spell_single_target.cpp3120931090@@3V?$t_combat_spell_registration@Vt_spell_song_of_peace@?%C:\work\game\combat_spell_single_target.cpp3120931090@@@@A	class t_combat_spell_registration<class ?%C:\work\game\combat_spell_single_target.cpp3120931090::t_spell_song_of_peace> ?%C:\work\game\combat_spell_single_target.cpp3120931090::k_song_of_peace_registration	dyninit-global	owner-conf-B	60124	00be6794	combat_spell_single_target.obj		
 5fa41c		data	B	?k_bless_registration@?%C:\work\game\combat_spell_single_target.cpp3120931090@@3V?$t_combat_spell_registration@Vt_spell_bless@?%C:\work\game\combat_spell_single_target.cpp3120931090@@@@A	class t_combat_spell_registration<class ?%C:\work\game\combat_spell_single_target.cpp3120931090::t_spell_bless> ?%C:\work\game\combat_spell_single_target.cpp3120931090::k_bless_registration	dyninit-global	owner-conf-B	60125	00be679c	combat_spell_single_target.obj		
 5fa424		data	B	?k_dispel_registration@?%C:\work\game\combat_spell_single_target.cpp3120931090@@3V?$t_combat_spell_registration@Vt_spell_dispel@?%C:\work\game\combat_spell_single_target.cpp3120931090@@@@A	class t_combat_spell_registration<class ?%C:\work\game\combat_spell_single_target.cpp3120931090::t_spell_dispel> ?%C:\work\game\combat_spell_single_target.cpp3120931090::k_dispel_registration	dyninit-global	owner-conf-B	60126	00be67a4	combat_spell_single_target.obj		
 5fa428		data	B	?k_berserk_registration@?%C:\work\game\combat_spell_single_target.cpp3120931090@@3V?$t_combat_spell_registration@Vt_spell_berserk@?%C:\work\game\combat_spell_single_target.cpp3120931090@@@@A	class t_combat_spell_registration<class ?%C:\work\game\combat_spell_single_target.cpp3120931090::t_spell_berserk> ?%C:\work\game\combat_spell_single_target.cpp3120931090::k_berserk_registration	dyninit-global	owner-conf-B	60127	00be67a8	combat_spell_single_target.obj		
 5fa44c		data	B	?k_giant_strength_registration@?%C:\work\game\combat_spell_single_target.cpp3120931090@@3V?$t_combat_spell_registration@Vt_spell_giant_strength@?%C:\work\game\combat_spell_single_target.cpp3120931090@@@@A	class t_combat_spell_registration<class ?%C:\work\game\combat_spell_single_target.cpp3120931090::t_spell_giant_strength> ?%C:\work\game\combat_spell_single_target.cpp3120931090::k_giant_strength_registration	dyninit-global	owner-conf-B	60128	00be67cc	combat_spell_single_target.obj		
 5fa454		data	B	?k_retribution_registration@?%C:\work\game\combat_spell_single_target.cpp3120931090@@3V?$t_combat_spell_registration@Vt_spell_retribution@?%C:\work\game\combat_spell_single_target.cpp3120931090@@@@A	class t_combat_spell_registration<class ?%C:\work\game\combat_spell_single_target.cpp3120931090::t_spell_retribution> ?%C:\work\game\combat_spell_single_target.cpp3120931090::k_retribution_registration	dyninit-global	owner-conf-B	60129	00be67d4	combat_spell_single_target.obj		
-5fa458		data	C	?k_haste_registration@?%C:\work\game\combat_spell_single_target.cpp3120931090@@3V?$t_combat_spell_registration@Vt_spell_haste@?%C:\work\game\combat_spell_single_target.cpp3120931090@@@@A	class t_combat_spell_registration<class ?%C:\work\game\combat_spell_single_target.cpp3120931090::t_spell_haste> ?%C:\work\game\combat_spell_single_target.cpp3120931090::k_haste_registration	dyninit-global	owner-conf-C	60130	00be67d8	combat_spell_single_target.obj		
-5fa45c		data	C	?k_immortality_registration@?%C:\work\game\combat_spell_single_target.cpp3120931090@@3V?$t_combat_spell_registration@Vt_spell_guardian_angel@?%C:\work\game\combat_spell_single_target.cpp3120931090@@@@A	class t_combat_spell_registration<class ?%C:\work\game\combat_spell_single_target.cpp3120931090::t_spell_guardian_angel> ?%C:\work\game\combat_spell_single_target.cpp3120931090::k_immortality_registration	dyninit-global	owner-conf-C	60123	00be6790	combat_spell_single_target.obj		
-5fa460		data	C	?k_first_strike_registration@?%C:\work\game\combat_spell_single_target.cpp3120931090@@3V?$t_combat_spell_registration@Vt_spell_first_strike@?%C:\work\game\combat_spell_single_target.cpp3120931090@@@@A	class t_combat_spell_registration<class ?%C:\work\game\combat_spell_single_target.cpp3120931090::t_spell_first_strike> ?%C:\work\game\combat_spell_single_target.cpp3120931090::k_first_strike_registration	dyninit-global	owner-conf-C	60142	00be6830	combat_spell_single_target.obj		
-5fa468		data	C	?k_hypnotize_registration@?%C:\work\game\combat_spell_single_target.cpp3120931090@@3V?$t_combat_spell_registration@Vt_spell_hypnotize@?%C:\work\game\combat_spell_single_target.cpp3120931090@@@@A	class t_combat_spell_registration<class ?%C:\work\game\combat_spell_single_target.cpp3120931090::t_spell_hypnotize> ?%C:\work\game\combat_spell_single_target.cpp3120931090::k_hypnotize_registration	dyninit-global	owner-conf-C	60149	00be6858	combat_spell_single_target.obj		
 5fa478		data	B	?k_cowardice_registration@?%C:\work\game\combat_spell_single_target.cpp3120931090@@3V?$t_combat_spell_registration@Vt_spell_cowardice@?%C:\work\game\combat_spell_single_target.cpp3120931090@@@@A	class t_combat_spell_registration<class ?%C:\work\game\combat_spell_single_target.cpp3120931090::t_spell_cowardice> ?%C:\work\game\combat_spell_single_target.cpp3120931090::k_cowardice_registration	dyninit-global	owner-conf-B	60134	00be67f8	combat_spell_single_target.obj		
 5fa47c		data	B	?k_bloodlust_registration@?%C:\work\game\combat_spell_single_target.cpp3120931090@@3V?$t_combat_spell_registration@Vt_spell_bloodlust@?%C:\work\game\combat_spell_single_target.cpp3120931090@@@@A	class t_combat_spell_registration<class ?%C:\work\game\combat_spell_single_target.cpp3120931090::t_spell_bloodlust> ?%C:\work\game\combat_spell_single_target.cpp3120931090::k_bloodlust_registration	dyninit-global	owner-conf-B	60135	00be67fc	combat_spell_single_target.obj		
 5fa490		data	B	?k_weakness_registration@?%C:\work\game\combat_spell_single_target.cpp3120931090@@3V?$t_combat_spell_registration@Vt_spell_weakness@?%C:\work\game\combat_spell_single_target.cpp3120931090@@@@A	class t_combat_spell_registration<class ?%C:\work\game\combat_spell_single_target.cpp3120931090::t_spell_weakness> ?%C:\work\game\combat_spell_single_target.cpp3120931090::k_weakness_registration	dyninit-global	owner-conf-B	60136	00be6810	combat_spell_single_target.obj		
@@ -34818,26 +34809,18 @@ ffe60	412	func	A	?erase@?$_Tree@V?$t_counted_ptr@Vt_combat_creature@@@@V1@U_Kfn@
 5fa498		data	B	?k_cancellation_registration@?%C:\work\game\combat_spell_single_target.cpp3120931090@@3V?$t_combat_spell_registration@Vt_spell_cancellation@?%C:\work\game\combat_spell_single_target.cpp3120931090@@@@A	class t_combat_spell_registration<class ?%C:\work\game\combat_spell_single_target.cpp3120931090::t_spell_cancellation> ?%C:\work\game\combat_spell_single_target.cpp3120931090::k_cancellation_registration	dyninit-global	owner-conf-B	60138	00be6818	combat_spell_single_target.obj		
 5fa49c		data	B	?k_flight_registration@?%C:\work\game\combat_spell_single_target.cpp3120931090@@3V?$t_combat_spell_registration@Vt_spell_flight@?%C:\work\game\combat_spell_single_target.cpp3120931090@@@@A	class t_combat_spell_registration<class ?%C:\work\game\combat_spell_single_target.cpp3120931090::t_spell_flight> ?%C:\work\game\combat_spell_single_target.cpp3120931090::k_flight_registration	dyninit-global	owner-conf-B	60139	00be681c	combat_spell_single_target.obj		
 5fa4a8		data	B	?k_forgetfulness_registration@?%C:\work\game\combat_spell_single_target.cpp3120931090@@3V?$t_combat_spell_registration@Vt_spell_forgetfulness@?%C:\work\game\combat_spell_single_target.cpp3120931090@@@@A	class t_combat_spell_registration<class ?%C:\work\game\combat_spell_single_target.cpp3120931090::t_spell_forgetfulness> ?%C:\work\game\combat_spell_single_target.cpp3120931090::k_forgetfulness_registration	dyninit-global	owner-conf-B	60140	00be6828	combat_spell_single_target.obj		
-5fa4ac		data	C	?k_slow_registration@?%C:\work\game\combat_spell_single_target.cpp3120931090@@3V?$t_combat_spell_registration@Vt_spell_slow@?%C:\work\game\combat_spell_single_target.cpp3120931090@@@@A	class t_combat_spell_registration<class ?%C:\work\game\combat_spell_single_target.cpp3120931090::t_spell_slow> ?%C:\work\game\combat_spell_single_target.cpp3120931090::k_slow_registration	dyninit-global	owner-conf-C	60148	00be6854	combat_spell_single_target.obj		
-5fa4b0		data	C	?k_snake_strike_registration@?%C:\work\game\combat_spell_single_target.cpp3120931090@@3V?$t_combat_spell_registration@Vt_spell_first_strike@?%C:\work\game\combat_spell_single_target.cpp3120931090@@@@A	class t_combat_spell_registration<class ?%C:\work\game\combat_spell_single_target.cpp3120931090::t_spell_first_strike> ?%C:\work\game\combat_spell_single_target.cpp3120931090::k_snake_strike_registration	dyninit-global	owner-conf-C	60132	00be67e0	combat_spell_single_target.obj		
-5fa4b4		data	C	?k_toughness_registration@?%C:\work\game\combat_spell_single_target.cpp3120931090@@3V?$t_combat_spell_registration@Vt_spell_toughness@?%C:\work\game\combat_spell_single_target.cpp3120931090@@@@A	class t_combat_spell_registration<class ?%C:\work\game\combat_spell_single_target.cpp3120931090::t_spell_toughness> ?%C:\work\game\combat_spell_single_target.cpp3120931090::k_toughness_registration	dyninit-global	owner-conf-C	60146	00be6844	combat_spell_single_target.obj		
 5fa4bc		data	B	?k_blind_registration@?%C:\work\game\combat_spell_single_target.cpp3120931090@@3V?$t_combat_spell_registration@Vt_spell_blind@?%C:\work\game\combat_spell_single_target.cpp3120931090@@@@A	class t_combat_spell_registration<class ?%C:\work\game\combat_spell_single_target.cpp3120931090::t_spell_blind> ?%C:\work\game\combat_spell_single_target.cpp3120931090::k_blind_registration	dyninit-global	owner-conf-B	60144	00be683c	combat_spell_single_target.obj		
 5fa4c0		data	B	?k_aging_register@?%C:\work\game\combat_spell_single_target.cpp3120931090@@3V?$t_combat_spell_registration@Vt_spell_aging@?%C:\work\game\combat_spell_single_target.cpp3120931090@@@@A	class t_combat_spell_registration<class ?%C:\work\game\combat_spell_single_target.cpp3120931090::t_spell_aging> ?%C:\work\game\combat_spell_single_target.cpp3120931090::k_aging_register	dyninit-global	owner-conf-B	60145	00be6840	combat_spell_single_target.obj		
-5fa4c4		data	C	?k_holy_armor_registration@?%C:\work\game\combat_spell_single_target.cpp3120931090@@3V?$t_combat_spell_registration@Vt_spell_toughness@?%C:\work\game\combat_spell_single_target.cpp3120931090@@@@A	class t_combat_spell_registration<class ?%C:\work\game\combat_spell_single_target.cpp3120931090::t_spell_toughness> ?%C:\work\game\combat_spell_single_target.cpp3120931090::k_holy_armor_registration	dyninit-global	owner-conf-C	60143	00be6834	combat_spell_single_target.obj		
 5fa4c8		data	B	?k_curse_registration@?%C:\work\game\combat_spell_single_target.cpp3120931090@@3V?$t_combat_spell_registration@Vt_spell_curse@?%C:\work\game\combat_spell_single_target.cpp3120931090@@@@A	class t_combat_spell_registration<class ?%C:\work\game\combat_spell_single_target.cpp3120931090::t_spell_curse> ?%C:\work\game\combat_spell_single_target.cpp3120931090::k_curse_registration	dyninit-global	owner-conf-B	60147	00be6848	combat_spell_single_target.obj		
-5fa4d4		data	C	?k_order_slow_registration@?%C:\work\game\combat_spell_single_target.cpp3120931090@@3V?$t_combat_spell_registration@Vt_spell_slow@?%C:\work\game\combat_spell_single_target.cpp3120931090@@@@A	class t_combat_spell_registration<class ?%C:\work\game\combat_spell_single_target.cpp3120931090::t_spell_slow> ?%C:\work\game\combat_spell_single_target.cpp3120931090::k_order_slow_registration	dyninit-global	owner-conf-C	60141	00be682c	combat_spell_single_target.obj		
-5fa4d8		data	C	?k_short_hypnotize_registration@?%C:\work\game\combat_spell_single_target.cpp3120931090@@3V?$t_combat_spell_registration@Vt_spell_hypnotize@?%C:\work\game\combat_spell_single_target.cpp3120931090@@@@A	class t_combat_spell_registration<class ?%C:\work\game\combat_spell_single_target.cpp3120931090::t_spell_hypnotize> ?%C:\work\game\combat_spell_single_target.cpp3120931090::k_short_hypnotize_registration	dyninit-global	owner-conf-C	60133	00be67e8	combat_spell_single_target.obj		
 5fa4dc		data	B	?k_dragon_strength_registration@?%C:\work\game\combat_spell_single_target.cpp3120931090@@3V?$t_combat_spell_registration@Vt_spell_dragon_strength@?%C:\work\game\combat_spell_single_target.cpp3120931090@@@@A	class t_combat_spell_registration<class ?%C:\work\game\combat_spell_single_target.cpp3120931090::t_spell_dragon_strength> ?%C:\work\game\combat_spell_single_target.cpp3120931090::k_dragon_strength_registration	dyninit-global	owner-conf-B	60150	00be685c	combat_spell_single_target.obj		
 5fa4e0		data	B	?k_freezing_attack_registration@?%C:\work\game\combat_spell_single_target.cpp3120931090@@3V?$t_combat_spell_registration@Vt_spell_freezing_attack@?%C:\work\game\combat_spell_single_target.cpp3120931090@@@@A	class t_combat_spell_registration<class ?%C:\work\game\combat_spell_single_target.cpp3120931090::t_spell_freezing_attack> ?%C:\work\game\combat_spell_single_target.cpp3120931090::k_freezing_attack_registration	dyninit-global	owner-conf-B	60151	00be6860	combat_spell_single_target.obj		
-5fa4e4		data	C	?k_stoneskin_registration@?%C:\work\game\combat_spell_single_target.cpp3120931090@@3V?$t_combat_spell_registration@Vt_spell_toughness@?%C:\work\game\combat_spell_single_target.cpp3120931090@@@@A	class t_combat_spell_registration<class ?%C:\work\game\combat_spell_single_target.cpp3120931090::t_spell_toughness> ?%C:\work\game\combat_spell_single_target.cpp3120931090::k_stoneskin_registration	dyninit-global	owner-conf-C	60152	00be6864	combat_spell_single_target.obj		
 5fa508		data	B	?k_anti_magic_register@?%C:\work\game\combat_spell_single_target.cpp3120931090@@3V?$t_combat_spell_registration@Vt_spell_anti_magic@?%C:\work\game\combat_spell_single_target.cpp3120931090@@@@A	class t_combat_spell_registration<class ?%C:\work\game\combat_spell_single_target.cpp3120931090::t_spell_anti_magic> ?%C:\work\game\combat_spell_single_target.cpp3120931090::k_anti_magic_register	dyninit-global	owner-conf-B	60153	00be6888	combat_spell_single_target.obj		
 5fa50c		data	B	?k_disrupting_ray_registration@?%C:\work\game\combat_spell_single_target.cpp3120931090@@3V?$t_combat_spell_registration@Vt_spell_disrupting_ray@?%C:\work\game\combat_spell_single_target.cpp3120931090@@@@A	class t_combat_spell_registration<class ?%C:\work\game\combat_spell_single_target.cpp3120931090::t_spell_disrupting_ray> ?%C:\work\game\combat_spell_single_target.cpp3120931090::k_disrupting_ray_registration	dyninit-global	owner-conf-B	60154	00be688c	combat_spell_single_target.obj		
-5fa510		data	C	?k_nature_haste_registration@?%C:\work\game\combat_spell_single_target.cpp3120931090@@3V?$t_combat_spell_registration@Vt_spell_haste@?%C:\work\game\combat_spell_single_target.cpp3120931090@@@@A	class t_combat_spell_registration<class ?%C:\work\game\combat_spell_single_target.cpp3120931090::t_spell_haste> ?%C:\work\game\combat_spell_single_target.cpp3120931090::k_nature_haste_registration	dyninit-global	owner-conf-C	60155	00be6890	combat_spell_single_target.obj		
 5fa518		data	B	?k_blur_registration@?%C:\work\game\combat_spell_single_target.cpp3120931090@@3V?$t_combat_spell_registration@Vt_spell_blur@?%C:\work\game\combat_spell_single_target.cpp3120931090@@@@A	class t_combat_spell_registration<class ?%C:\work\game\combat_spell_single_target.cpp3120931090::t_spell_blur> ?%C:\work\game\combat_spell_single_target.cpp3120931090::k_blur_registration	dyninit-global	owner-conf-B	60156	00be6898	combat_spell_single_target.obj		
 5fa51c		data	B	?k_misfortune_registration@?%C:\work\game\combat_spell_single_target.cpp3120931090@@3V?$t_combat_spell_registration@Vt_spell_misfortune@?%C:\work\game\combat_spell_single_target.cpp3120931090@@@@A	class t_combat_spell_registration<class ?%C:\work\game\combat_spell_single_target.cpp3120931090::t_spell_misfortune> ?%C:\work\game\combat_spell_single_target.cpp3120931090::k_misfortune_registration	dyninit-global	owner-conf-B	60157	00be689c	combat_spell_single_target.obj		
 5fa520		data	B	?k_fire_aura_registration@?%C:\work\game\combat_spell_single_target.cpp3120931090@@3V?$t_combat_spell_registration@Vt_spell_fire_aura@?%C:\work\game\combat_spell_single_target.cpp3120931090@@@@A	class t_combat_spell_registration<class ?%C:\work\game\combat_spell_single_target.cpp3120931090::t_spell_fire_aura> ?%C:\work\game\combat_spell_single_target.cpp3120931090::k_fire_aura_registration	dyninit-global	owner-conf-B	60158	00be68a0	combat_spell_single_target.obj		
 5fa530		data	B	?k_text_spells_no_town@@3Vt_external_string@@B	class t_external_string const k_text_spells_no_town	dyninit-global	owner-conf-B	60159	00be68a8	combat_spell_single_target.obj		
-5fa548		data	C	?k_text_spells_town_blocked@@3Vt_external_string@@B	class t_external_string const k_text_spells_town_blocked	dyninit-global	owner-conf-C	60160	00be68c8	combat_spell_single_target.obj		
+5fa548		data	B	?k_text_spells_town_blocked@@3Vt_external_string@@B	class t_external_string const k_text_spells_town_blocked	dyninit-global	owner-conf-B	60160	00be68c8	combat_spell_single_target.obj		
 5fb848		data	B	?g_creature_rings@@3Vt_bitmap_group_cache@@A	class t_bitmap_group_cache g_creature_rings	dyninit-global	owner-conf-B	60184	00be7cc0	creature_array_window.obj		
 5fb880		data	B	?g_divide_cursor@@3Vt_bitmap_group_cache@@A	class t_bitmap_group_cache g_divide_cursor	dyninit-global	owner-conf-B	60185	00be7d08	creature_array_window.obj		
 5fb89c		data	B	?registration@?%C:\work\game\creature_bank.cpp67679585@@3V?$t_object_registration@Vt_creature_bank@@@@A	class t_object_registration<class t_creature_bank> ?%C:\work\game\creature_bank.cpp67679585::registration	dyninit-global	owner-conf-B	60186	00be8bf8	creature_bank.obj		
@@ -34852,24 +34835,21 @@ ffe60	412	func	A	?erase@?$_Tree@V?$t_counted_ptr@Vt_combat_creature@@@@V1@U_Kfn@
 603018		data	B	?k_altars_bitmaps@@3Vt_bitmap_group_cache@@A	class t_bitmap_group_cache k_altars_bitmaps	dyninit-global	owner-conf-B	60199	00bef698	dialog_altar.obj		
 603040		data	B	?k_learn_button@@3Vt_button_cache@@B	class t_button_cache const k_learn_button	dyninit-global	owner-conf-B	60200	00bef6d0	dialog_beastmaster.obj		
 603070		data	B	?k_close_button@@3Vt_button_cache@@B	class t_button_cache const k_close_button	dyninit-global	owner-conf-B	60201	00bef708	dialog_beastmaster.obj		
-6031d8		data	C	?k_text_guards_move@@3Vt_external_string@@B	class t_external_string const k_text_guards_move	dyninit-global	owner-conf-C	60202	00bef8d8	dialog_campaign.obj		
 6031f8		data	C	?k_text_guards_dont_move@@3Vt_external_string@@B	class t_external_string const k_text_guards_dont_move	dyninit-global	owner-conf-C	60203	00bef900	dialog_campaign.obj		
 603a50		data	B	?k_choose_lord_title@@3Vt_external_string@@B	class t_external_string const k_choose_lord_title	dyninit-global	owner-conf-B	60205	00bf0478	dialog_choose_lord.obj		
 603e60		data	B	?k_text_read_failed@@3Vt_external_string@@B	class t_external_string const k_text_read_failed	dyninit-global	owner-conf-B	60206	00bf0a30	dialog_file.obj		
 603ef0		data	B	?k_garrison_bitmaps@@3Vt_bitmap_group_cache@@A	class t_bitmap_group_cache k_garrison_bitmaps	dyninit-global	owner-conf-B	60207	00bf0b10	dialog_garrison.obj		
 603f10		data	C	?g_layout_cache@?%C:\work\game\dialog_high_score.cpp2998016424@@3Vt_bitmap_group_cache@@A	class t_bitmap_group_cache ?%C:\work\game\dialog_high_score.cpp2998016424::g_layout_cache	dyninit-global	owner-conf-C	60208	00bf0b40	dialog_high_score.obj		
 603f18		data	B	?g_difficulty_icons@?%C:\work\game\dialog_high_score.cpp2998016424@@3Vt_bitmap_group_cache@@A	class t_bitmap_group_cache ?%C:\work\game\dialog_high_score.cpp2998016424::g_difficulty_icons	dyninit-global	owner-conf-B	60209	00bf0b48	dialog_high_score.obj		
-603fe8		data	C	?k_kingdom_trade_bitmaps@@3Vt_bitmap_group_cache@@A	class t_bitmap_group_cache k_kingdom_trade_bitmaps	dyninit-global	owner-conf-C	60210	00bf0c60	dialog_kingdom_trade.obj		
+603fe8		data	B	?k_kingdom_trade_bitmaps@@3Vt_bitmap_group_cache@@A	class t_bitmap_group_cache k_kingdom_trade_bitmaps	dyninit-global	owner-conf-B	60210	00bf0c60	dialog_kingdom_trade.obj		
 604060		data	B	?k_mana_vortex_bitmaps@@3Vt_bitmap_group_cache@@A	class t_bitmap_group_cache k_mana_vortex_bitmaps	dyninit-global	owner-conf-B	60211	00bf0d20	dialog_mana_vortex.obj		
 604070		data	B	?k_marketplace_bitmaps@@3Vt_bitmap_group_cache@@A	class t_bitmap_group_cache k_marketplace_bitmaps	dyninit-global	owner-conf-B	60212	00bf0d48	dialog_marketplace.obj		
 604538		data	B	?k_teleporter_bitmaps@?%C:\work\game\dialog_teleporter_entrance.cpp168441472@@3Vt_bitmap_group_cache@@A	class t_bitmap_group_cache ?%C:\work\game\dialog_teleporter_entrance.cpp168441472::k_teleporter_bitmaps	dyninit-global	owner-conf-B	60213	00bf1418	dialog_teleporter_entrance.obj		
 604540		data	B	?k_teleporter_icons@?%C:\work\game\dialog_teleporter_entrance.cpp168441472@@3Vt_bitmap_group_cache@@A	class t_bitmap_group_cache ?%C:\work\game\dialog_teleporter_entrance.cpp168441472::k_teleporter_icons	dyninit-global	owner-conf-B	60214	00bf1420	dialog_teleporter_entrance.obj		
-604570		data	C	?k_large_material_bitmaps@@3Vt_bitmap_group_cache@@B	class t_bitmap_group_cache const k_large_material_bitmaps	dyninit-global	owner-conf-C	60215	00bf1460	dialog_tree_of_knowledge.obj		
 6048a8		data	C	?g_layout_cache@?%C:\work\game\dialog_view_world.cpp2665922054@@3Vt_bitmap_group_cache@@A	class t_bitmap_group_cache ?%C:\work\game\dialog_view_world.cpp2665922054::g_layout_cache	dyninit-global	owner-conf-C	60216	00bf14a8	dialog_view_world.obj		
 6048b0		data	C	?g_zoom_button_cache@?%C:\work\game\dialog_view_world.cpp2665922054@@3Vt_bitmap_group_cache@@A	class t_bitmap_group_cache ?%C:\work\game\dialog_view_world.cpp2665922054::g_zoom_button_cache	dyninit-global	owner-conf-C	60217	00bf14b0	dialog_view_world.obj		
 6049d8		data	B	?g_pixel_mask_viewer@?%C:\work\game\draw_adventure_tile.cpp1655614343@@3Vt_local_pixel_mask_viewer@1@A	class ?%C:\work\game\draw_adventure_tile.cpp1655614343::t_local_pixel_mask_viewer ?%C:\work\game\draw_adventure_tile.cpp1655614343::g_pixel_mask_viewer	dyninit-global	owner-conf-B	60227	00bf18d8	draw_adventure_tile.obj		
 605174		data	B	?g_gateway_registration@?%C:\work\game\gateway.cpp2645719698@@3V?$t_object_registration@Vt_gateway@@@@A	class t_object_registration<class t_gateway> ?%C:\work\game\gateway.cpp2645719698::g_gateway_registration	dyninit-global	owner-conf-B	60231	00bf20d8	gateway.obj		
-605300		data	C	?k_max_level_reached@@3Vt_external_string@@B	class t_external_string const k_max_level_reached	dyninit-global	owner-conf-C	60233	00bf22e0	hero.obj		
 605328		data	C	?k_max_level_reached_title@@3Vt_external_string@@B	class t_external_string const k_max_level_reached_title	dyninit-global	owner-conf-C	60235	00bf2310	hero.obj		
 607b18		data	B	?g_sample_cursor@@3Vt_animation_cache@@A	class t_animation_cache g_sample_cursor	dyninit-global	owner-conf-B	60244	00bf4b30	heroes4.obj		
 607ba8		data	C	?k_text_cinematic_sound_track@@3Vt_external_string@@B	class t_external_string const k_text_cinematic_sound_track	dyninit-global	owner-conf-C	60246	00bf4be0	heroes4.obj		
@@ -34879,14 +34859,10 @@ ffe60	412	func	A	?erase@?$_Tree@V?$t_counted_ptr@Vt_combat_creature@@@@V1@U_Kfn@
 607bf0		data	B	?g_ok_button@@3Vt_button_cache@@A	class t_button_cache g_ok_button	dyninit-global	owner-conf-B	60250	00bf4c30	heroes4.obj		
 6080b8		data	B	?k_text_and@@3Vt_external_string@@B	class t_external_string const k_text_and	dyninit-global	owner-conf-B	60259	00bf52a8	keyword_replacer.obj		
 608100		data	B	?k_text_day@@3Vt_external_string@@B	class t_external_string const k_text_day	dyninit-global	owner-conf-B	60260	00bf5300	kingdom_overview_window.obj		
-608138		data	B	?k_kingdom_overview_hero_list_bitmaps@?%C:\work\game\kingdom_overview_window.cpp2681117587@@3Vt_bitmap_group_cache@@A	class t_bitmap_group_cache ?%C:\work\game\kingdom_overview_window.cpp2681117587::k_kingdom_overview_hero_list_bitmaps	dyninit-global	owner-conf-B	60261	00bf5340	kingdom_overview_window.obj		
-608188		data	B	?k_kingdom_overview_town_list_bitmaps@?%C:\work\game\kingdom_overview_window.cpp2681117587@@3Vt_bitmap_group_cache@@A	class t_bitmap_group_cache ?%C:\work\game\kingdom_overview_window.cpp2681117587::k_kingdom_overview_town_list_bitmaps	dyninit-global	owner-conf-B	60262	00bf53a8	kingdom_overview_window.obj		
 608190		data	B	?k_kingdom_overview_layout_bitmaps@?%C:\work\game\kingdom_overview_window.cpp2681117587@@3Vt_bitmap_group_cache@@A	class t_bitmap_group_cache ?%C:\work\game\kingdom_overview_window.cpp2681117587::k_kingdom_overview_layout_bitmaps	dyninit-global	owner-conf-B	60263	00bf53b0	kingdom_overview_window.obj		
-6081b0		data	B	?k_kingdom_overview_army_list_bitmaps@?%C:\work\game\kingdom_overview_window.cpp2681117587@@3Vt_bitmap_group_cache@@A	class t_bitmap_group_cache ?%C:\work\game\kingdom_overview_window.cpp2681117587::k_kingdom_overview_army_list_bitmaps	dyninit-global	owner-conf-B	60264	00bf53d8	kingdom_overview_window.obj		
 6081f0		data	B	?g_lighthouse_registration@?%C:\work\game\lighthouse.cpp2781622112@@3V?$t_object_registration@Vt_lighthouse@@@@A	class t_object_registration<class t_lighthouse> ?%C:\work\game\lighthouse.cpp2781622112::g_lighthouse_registration	dyninit-global	owner-conf-B	60265	00bf5468	lighthouse.obj		
 6082b8		data	B	?k_text_hero_list@@3Vt_external_string@@A	class t_external_string k_text_hero_list	dyninit-global	owner-conf-B	60266	00bf5548	mage_guild_window.obj		
 6082e0		data	B	?k_text_cost@@3Vt_external_string@@A	class t_external_string k_text_cost	dyninit-global	owner-conf-B	60267	00bf5578	mage_guild_window.obj		
-608308		data	C	?k_frame_bitmaps@@3Vt_bitmap_group_cache@@B	class t_bitmap_group_cache const k_frame_bitmaps	dyninit-global	owner-conf-C	60269	00bf5680	mage_guild_window.obj		
 608318		data	B	?k_script_font@@3V?$t_pointer_cache@Vt_font@@@@A	class t_pointer_cache<class t_font> k_script_font	dyninit-global	owner-conf-B	60268	00bf55b8	mage_guild_window.obj		
 6083d8		data	B	?k_spellbook_index_button@@3Vt_button_cache@@A	class t_button_cache k_spellbook_index_button	dyninit-global	owner-conf-B	60270	00bf5688	mage_guild_window.obj		
 608420		data	B	?k_war_university_registration@?%C:\work\game\magic_university.cpp1969215296@@3V?$t_object_registration@Vt_war_college@@@@A	class t_object_registration<class t_war_college> ?%C:\work\game\magic_university.cpp1969215296::k_war_university_registration	dyninit-global	owner-conf-B	60271	00bf56f8	magic_university.obj		
@@ -34900,19 +34876,14 @@ ffe60	412	func	A	?erase@?$_Tree@V?$t_counted_ptr@Vt_combat_creature@@@@V1@U_Kfn@
 608948		data	C	?g_memory_window@?%C:\work\game\memory_window.cpp327032181@@3V?$t_counted_ptr@Vt_memory_window@?%C:\work\game\memory_window.cpp327032181@@@@A	class t_counted_ptr<class ?%C:\work\game\memory_window.cpp327032181::t_memory_window> ?%C:\work\game\memory_window.cpp327032181::g_memory_window	dyninit-global	owner-conf-C	60285	00bf5e00	memory_window.obj		
 608f50		data	B	?k_vein_registration@?%C:\work\game\mine.cpp161987224@@3V?$t_object_registration@Vt_adv_vein@@@@A	class t_object_registration<class t_adv_vein> ?%C:\work\game\mine.cpp161987224::k_vein_registration	dyninit-global	owner-conf-B	60286	00bf641c	mine.obj		
 608f54		data	B	?k_mine_registration@?%C:\work\game\mine.cpp161987224@@3V?$t_object_registration@Vt_mine@@@@A	class t_object_registration<class t_mine> ?%C:\work\game\mine.cpp161987224::k_mine_registration	dyninit-global	owner-conf-B	60287	00bf6420	mine.obj		
-609078		data	C	?k_morale_icons_44@@3Vt_bitmap_group_cache@@B	class t_bitmap_group_cache const k_morale_icons_44	dyninit-global	owner-conf-C	60291	00bf6558	morale_icon_window.obj		
-609080		data	C	?k_morale_icons_34@@3Vt_bitmap_group_cache@@B	class t_bitmap_group_cache const k_morale_icons_34	dyninit-global	owner-conf-C	60290	00bf6550	morale_icon_window.obj		
+609078		data	B	?k_morale_icons_34@@3Vt_bitmap_group_cache@@B	class t_bitmap_group_cache const k_morale_icons_34	dyninit-global	owner-conf-B	60290	00bf6550	morale_icon_window.obj		
+609080		data	B	?k_morale_icons_44@@3Vt_bitmap_group_cache@@B	class t_bitmap_group_cache const k_morale_icons_44	dyninit-global	owner-conf-B	60291	00bf6558	morale_icon_window.obj		
 6092d0		data	B	?k_text_parent_folder@@3Vt_external_string@@B	class t_external_string const k_text_parent_folder	dyninit-global	owner-conf-B	60307	00bf6820	new_map_dialog.obj		
 609300		data	C	?k_text_play_this_map@@3Vt_external_string@@B	class t_external_string const k_text_play_this_map	dyninit-global	owner-conf-C	60308	00bf6860	new_map_dialog.obj		
-609318		data	C	?k_text_cancel_help@@3Vt_external_string@@B	class t_external_string const k_text_cancel_help	dyninit-global	owner-conf-C	60309	00bf6888	new_map_dialog.obj		
-609330		data	C	?k_text_cancel@@3Vt_external_string@@B	class t_external_string const k_text_cancel	dyninit-global	owner-conf-C	60310	00bf68a8	new_map_dialog.obj		
 609348		data	B	?g_difficulty_icons@@3Vt_bitmap_group_cache@@A	class t_bitmap_group_cache g_difficulty_icons	dyninit-global	owner-conf-B	60311	00bf68c8	new_map_dialog.obj		
 609350		data	C	?k_new_map_bitmaps@@3Vt_bitmap_group_cache@@B	class t_bitmap_group_cache const k_new_map_bitmaps	dyninit-global	owner-conf-C	60312	00bf68d0	new_map_dialog.obj		
 609358		data	B	?k_text_next@@3Vt_external_string@@B	class t_external_string const k_text_next	dyninit-global	owner-conf-B	60313	00bf68d8	new_map_dialog.obj		
-609380		data	C	?k_text_computer_player@@3Vt_external_string@@B	class t_external_string const k_text_computer_player	dyninit-global	owner-conf-C	60319	00bf6f00	new_map_options_dialog.obj		
 6093b0		data	B	?k_text_begin@@3Vt_external_string@@B	class t_external_string const k_text_begin	dyninit-global	owner-conf-B	60314	00bf69a0	new_map_options_dialog.obj		
-609400		data	C	?k_difficulty_help@@3QBVt_external_string@@B	class t_external_string const *const k_difficulty_help	dyninit-global	owner-conf-C	60316	00bf6c30	new_map_options_dialog.obj		
-6095f8		data	C	?k_text_back_button@@3Vt_external_string@@B	class t_external_string const k_text_back_button	dyninit-global	owner-conf-C	60317	00bf6cd0	new_map_options_dialog.obj		
 609770		data	C	?g_banners_38@@3Vt_bitmap_group_cache@@A	class t_bitmap_group_cache g_banners_38	dyninit-global	owner-conf-C	60318	00bf6ef8	new_map_options_dialog.obj		
 6097a0		data	B	?k_registration@?%C:\work\game\obelisk_marker.cpp120888487@@3V?$t_object_registration@Vt_adv_obelisk_marker@@@@A	class t_object_registration<class t_adv_obelisk_marker> ?%C:\work\game\obelisk_marker.cpp120888487::k_registration	dyninit-global	owner-conf-B	60320	00bf6f48	obelisk_marker.obj		
 6097b0		data	C	?k_obelisk_reward_keywords@@3QBV?$basic_string@DU?$char_traits@D@std@@V?$allocator@D@2@@std@@B	class std::basic_string<char, struct std::char_traits<char>, class std::allocator<char>> const *const k_obelisk_reward_keywords	dyninit-global	owner-conf-C	60321	00bf6f58	obelisk_reward_type.obj		
@@ -34948,50 +34919,39 @@ ffe60	412	func	A	?erase@?$_Tree@V?$t_counted_ptr@Vt_combat_creature@@@@V1@U_Kfn@
 60bf20		data	B	?k_skill_frames@@3Vt_bitmap_group_cache@@B	class t_bitmap_group_cache const k_skill_frames	dyninit-global	owner-conf-B	60361	00bf9a30	skill_button.obj		
 60c148		data	B	?g_skill_table@?%C:\work\game\skill_properties.cpp117522421@@3V?$t_pointer_cache@Vt_table@@@@A	class t_pointer_cache<class t_table> ?%C:\work\game\skill_properties.cpp117522421::g_skill_table	dyninit-global	owner-conf-B	60369	00bf9c78	skill_properties.obj		
 60f760		data	B	?g_spell_table@?%C:\work\game\spell_properties.cpp3053226518@@3V?$t_pointer_cache@Vt_table@@@@A	class t_pointer_cache<class t_table> ?%C:\work\game\spell_properties.cpp3053226518::g_spell_table	dyninit-global	owner-conf-B	60376	00c04520	spell_properties.obj		
-616dd8		data	C	?g_font_34@?%C:\work\game\standard_fonts.cpp1093310886@@3V?$t_pointer_cache@Vt_font@@@@A	class t_pointer_cache<class t_font> ?%C:\work\game\standard_fonts.cpp1093310886::g_font_34	dyninit-global	owner-conf-C	60384	00c04b98	standard_fonts.obj		
-616de0		data	C	?g_font_18@?%C:\work\game\standard_fonts.cpp1093310886@@3V?$t_pointer_cache@Vt_font@@@@A	class t_pointer_cache<class t_font> ?%C:\work\game\standard_fonts.cpp1093310886::g_font_18	dyninit-global	owner-conf-C	60381	00c04b80	standard_fonts.obj		
-616de8		data	C	?g_font_20@?%C:\work\game\standard_fonts.cpp1093310886@@3V?$t_pointer_cache@Vt_font@@@@A	class t_pointer_cache<class t_font> ?%C:\work\game\standard_fonts.cpp1093310886::g_font_20	dyninit-global	owner-conf-C	60388	00c04bb8	standard_fonts.obj		
-616df0		data	C	?g_font_28@?%C:\work\game\standard_fonts.cpp1093310886@@3V?$t_pointer_cache@Vt_font@@@@A	class t_pointer_cache<class t_font> ?%C:\work\game\standard_fonts.cpp1093310886::g_font_28	dyninit-global	owner-conf-C	60385	00c04ba0	standard_fonts.obj		
-616df8		data	C	?g_font_32@?%C:\work\game\standard_fonts.cpp1093310886@@3V?$t_pointer_cache@Vt_font@@@@A	class t_pointer_cache<class t_font> ?%C:\work\game\standard_fonts.cpp1093310886::g_font_32	dyninit-global	owner-conf-C	60382	00c04b88	standard_fonts.obj		
-616e00		data	C	?g_font_14@?%C:\work\game\standard_fonts.cpp1093310886@@3V?$t_pointer_cache@Vt_font@@@@A	class t_pointer_cache<class t_font> ?%C:\work\game\standard_fonts.cpp1093310886::g_font_14	dyninit-global	owner-conf-C	60389	00c04bc0	standard_fonts.obj		
-616e08		data	C	?g_font_11@?%C:\work\game\standard_fonts.cpp1093310886@@3V?$t_pointer_cache@Vt_font@@@@A	class t_pointer_cache<class t_font> ?%C:\work\game\standard_fonts.cpp1093310886::g_font_11	dyninit-global	owner-conf-C	60386	00c04ba8	standard_fonts.obj		
-616e10		data	C	?g_font_36@?%C:\work\game\standard_fonts.cpp1093310886@@3V?$t_pointer_cache@Vt_font@@@@A	class t_pointer_cache<class t_font> ?%C:\work\game\standard_fonts.cpp1093310886::g_font_36	dyninit-global	owner-conf-C	60390	00c04bc8	standard_fonts.obj		
-616e18		data	C	?g_font_12@?%C:\work\game\standard_fonts.cpp1093310886@@3V?$t_pointer_cache@Vt_font@@@@A	class t_pointer_cache<class t_font> ?%C:\work\game\standard_fonts.cpp1093310886::g_font_12	dyninit-global	owner-conf-C	60387	00c04bb0	standard_fonts.obj		
-616e20		data	C	?g_font_16@?%C:\work\game\standard_fonts.cpp1093310886@@3V?$t_pointer_cache@Vt_font@@@@A	class t_pointer_cache<class t_font> ?%C:\work\game\standard_fonts.cpp1093310886::g_font_16	dyninit-global	owner-conf-C	60378	00c04b68	standard_fonts.obj		
-616e28		data	C	?g_font_30@?%C:\work\game\standard_fonts.cpp1093310886@@3V?$t_pointer_cache@Vt_font@@@@A	class t_pointer_cache<class t_font> ?%C:\work\game\standard_fonts.cpp1093310886::g_font_30	dyninit-global	owner-conf-C	60379	00c04b70	standard_fonts.obj		
-616e30		data	C	?g_font_26@?%C:\work\game\standard_fonts.cpp1093310886@@3V?$t_pointer_cache@Vt_font@@@@A	class t_pointer_cache<class t_font> ?%C:\work\game\standard_fonts.cpp1093310886::g_font_26	dyninit-global	owner-conf-C	60383	00c04b90	standard_fonts.obj		
-616e38		data	C	?g_font_24@?%C:\work\game\standard_fonts.cpp1093310886@@3V?$t_pointer_cache@Vt_font@@@@A	class t_pointer_cache<class t_font> ?%C:\work\game\standard_fonts.cpp1093310886::g_font_24	dyninit-global	owner-conf-C	60380	00c04b78	standard_fonts.obj		
-616e40		data	C	?g_font_9@?%C:\work\game\standard_fonts.cpp1093310886@@3V?$t_pointer_cache@Vt_font@@@@A	class t_pointer_cache<class t_font> ?%C:\work\game\standard_fonts.cpp1093310886::g_font_9	dyninit-global	owner-conf-C	60391	00c04bd0	standard_fonts.obj		
-616e48		data	C	?g_font_22@?%C:\work\game\standard_fonts.cpp1093310886@@3V?$t_pointer_cache@Vt_font@@@@A	class t_pointer_cache<class t_font> ?%C:\work\game\standard_fonts.cpp1093310886::g_font_22	dyninit-global	owner-conf-C	60377	00c04b60	standard_fonts.obj		
+616dd8		data	B	?g_font_22@?%C:\work\game\standard_fonts.cpp1093310886@@3V?$t_pointer_cache@Vt_font@@@@A	class t_pointer_cache<class t_font> ?%C:\work\game\standard_fonts.cpp1093310886::g_font_22	dyninit-global	owner-conf-B	60377	00c04b60	standard_fonts.obj		
+616de0		data	B	?g_font_16@?%C:\work\game\standard_fonts.cpp1093310886@@3V?$t_pointer_cache@Vt_font@@@@A	class t_pointer_cache<class t_font> ?%C:\work\game\standard_fonts.cpp1093310886::g_font_16	dyninit-global	owner-conf-B	60378	00c04b68	standard_fonts.obj		
+616de8		data	B	?g_font_30@?%C:\work\game\standard_fonts.cpp1093310886@@3V?$t_pointer_cache@Vt_font@@@@A	class t_pointer_cache<class t_font> ?%C:\work\game\standard_fonts.cpp1093310886::g_font_30	dyninit-global	owner-conf-B	60379	00c04b70	standard_fonts.obj		
+616df0		data	B	?g_font_24@?%C:\work\game\standard_fonts.cpp1093310886@@3V?$t_pointer_cache@Vt_font@@@@A	class t_pointer_cache<class t_font> ?%C:\work\game\standard_fonts.cpp1093310886::g_font_24	dyninit-global	owner-conf-B	60380	00c04b78	standard_fonts.obj		
+616df8		data	B	?g_font_18@?%C:\work\game\standard_fonts.cpp1093310886@@3V?$t_pointer_cache@Vt_font@@@@A	class t_pointer_cache<class t_font> ?%C:\work\game\standard_fonts.cpp1093310886::g_font_18	dyninit-global	owner-conf-B	60381	00c04b80	standard_fonts.obj		
+616e00		data	B	?g_font_32@?%C:\work\game\standard_fonts.cpp1093310886@@3V?$t_pointer_cache@Vt_font@@@@A	class t_pointer_cache<class t_font> ?%C:\work\game\standard_fonts.cpp1093310886::g_font_32	dyninit-global	owner-conf-B	60382	00c04b88	standard_fonts.obj		
+616e08		data	B	?g_font_26@?%C:\work\game\standard_fonts.cpp1093310886@@3V?$t_pointer_cache@Vt_font@@@@A	class t_pointer_cache<class t_font> ?%C:\work\game\standard_fonts.cpp1093310886::g_font_26	dyninit-global	owner-conf-B	60383	00c04b90	standard_fonts.obj		
+616e10		data	B	?g_font_34@?%C:\work\game\standard_fonts.cpp1093310886@@3V?$t_pointer_cache@Vt_font@@@@A	class t_pointer_cache<class t_font> ?%C:\work\game\standard_fonts.cpp1093310886::g_font_34	dyninit-global	owner-conf-B	60384	00c04b98	standard_fonts.obj		
+616e18		data	B	?g_font_28@?%C:\work\game\standard_fonts.cpp1093310886@@3V?$t_pointer_cache@Vt_font@@@@A	class t_pointer_cache<class t_font> ?%C:\work\game\standard_fonts.cpp1093310886::g_font_28	dyninit-global	owner-conf-B	60385	00c04ba0	standard_fonts.obj		
+616e30		data	B	?g_font_20@?%C:\work\game\standard_fonts.cpp1093310886@@3V?$t_pointer_cache@Vt_font@@@@A	class t_pointer_cache<class t_font> ?%C:\work\game\standard_fonts.cpp1093310886::g_font_20	dyninit-global	owner-conf-B	60388	00c04bb8	standard_fonts.obj		
+616e40		data	B	?g_font_36@?%C:\work\game\standard_fonts.cpp1093310886@@3V?$t_pointer_cache@Vt_font@@@@A	class t_pointer_cache<class t_font> ?%C:\work\game\standard_fonts.cpp1093310886::g_font_36	dyninit-global	owner-conf-B	60390	00c04bc8	standard_fonts.obj		
 617908		data	C	?k_arrow_button_bitmaps@@3Vt_bitmap_group_cache@@B	class t_bitmap_group_cache const k_arrow_button_bitmaps	dyninit-global	owner-conf-C	60394	00c05908	text_window.obj		
 617968		data	B	?k_thieves_guild_bitmaps@?%C:\work\game\thieves_guild_window.cpp64594289@@3Vt_bitmap_group_cache@@A	class t_bitmap_group_cache ?%C:\work\game\thieves_guild_window.cpp64594289::k_thieves_guild_bitmaps	dyninit-global	owner-conf-B	60395	00c05978	thieves_guild_window.obj		
 617a38		data	B	?k_text_resurrect_heroes@@3Vt_external_string@@B	class t_external_string const k_text_resurrect_heroes	dyninit-global	owner-conf-B	60399	00c05aa8	town.obj		
 617f10		data	B	?outpost_registration@?%C:\work\game\town.cpp133794036@@3V?$t_object_registration@Vt_outpost@@@@A	class t_object_registration<class t_outpost> ?%C:\work\game\town.cpp133794036::outpost_registration	dyninit-global	owner-conf-B	60402	00c05ff8	town.obj		
 617f14		data	B	?town_registration@?%C:\work\game\town.cpp133794036@@3V?$t_register_with_type@Vt_town@@@@A	class t_register_with_type<class t_town> ?%C:\work\game\town.cpp133794036::town_registration	dyninit-global	owner-conf-B	60403	00c05ffc	town.obj		
-618248		data	C	?g_town_marker@@3Vt_bitmap_layer_cache@@A	class t_bitmap_layer_cache g_town_marker	dyninit-global	owner-conf-C	60411	00c063c8	town_list_window.obj		
-618258		data	C	?g_town_list_bitmaps@@3Vt_bitmap_group_cache@@A	class t_bitmap_group_cache g_town_list_bitmaps	dyninit-global	owner-conf-C	60409	00c063b0	town_list_window.obj		
+618258		data	B	?g_town_list_bitmaps@@3Vt_bitmap_group_cache@@A	class t_bitmap_group_cache g_town_list_bitmaps	dyninit-global	owner-conf-B	60409	00c063b0	town_list_window.obj		
 618260		data	B	?g_small_town_list_bitmaps@@3Vt_bitmap_group_cache@@A	class t_bitmap_group_cache g_small_town_list_bitmaps	dyninit-global	owner-conf-B	60410	00c063b8	town_list_window.obj		
 6182a8		data	B	?k_text_class_level@@3Vt_external_string@@B	class t_external_string const k_text_class_level	dyninit-global	owner-conf-B	60414	00c06450	town_prison_window.obj		
 6182f0		data	B	?k_prison_bitmaps@?%C:\work\game\town_prison_window.cpp3432720@@3Vt_bitmap_group_cache@@A	class t_bitmap_group_cache ?%C:\work\game\town_prison_window.cpp3432720::k_prison_bitmaps	dyninit-global	owner-conf-B	60413	00c06448	town_prison_window.obj		
-6184a0		data	C	?g_interface_1280@@3Vt_bitmap_group_cache@@A	class t_bitmap_group_cache g_interface_1280	dyninit-global	owner-conf-C	60418	00c06990	town_window.obj		
+6184a0		data	C	?g_interface_1024@@3Vt_bitmap_group_cache@@A	class t_bitmap_group_cache g_interface_1024	dyninit-global	owner-conf-C	60415	00c06628	town_window.obj		
 6184c0		data	B	?g_divide_single_button@@3Vt_button_cache@@A	class t_button_cache g_divide_single_button	dyninit-global	owner-conf-B	60416	00c06650	town_window.obj		
 6186b0		data	B	?k_move_up_button@@3Vt_button_cache@@B	class t_button_cache const k_move_up_button	dyninit-global	owner-conf-B	60417	00c06920	town_window.obj		
-618708		data	C	?g_interface_800@@3Vt_bitmap_group_cache@@A	class t_bitmap_group_cache g_interface_800	dyninit-global	owner-conf-C	60423	00c06da8	town_window.obj		
+618708		data	C	?g_interface_1280@@3Vt_bitmap_group_cache@@A	class t_bitmap_group_cache g_interface_1280	dyninit-global	owner-conf-C	60418	00c06990	town_window.obj		
 618810		data	B	?k_buy_creatures_not_owner@@3Vt_external_string@@B	class t_external_string const k_buy_creatures_not_owner	dyninit-global	owner-conf-B	60421	00c06be8	town_window.obj		
 618870		data	B	?k_buy_building_not_owner@@3Vt_external_string@@B	class t_external_string const k_buy_building_not_owner	dyninit-global	owner-conf-B	60422	00c06c78	town_window.obj		
-618a40		data	C	?g_interface_1024@@3Vt_bitmap_group_cache@@A	class t_bitmap_group_cache g_interface_1024	dyninit-global	owner-conf-C	60415	00c06628	town_window.obj		
+618a40		data	C	?g_interface_800@@3Vt_bitmap_group_cache@@A	class t_bitmap_group_cache g_interface_800	dyninit-global	owner-conf-C	60423	00c06da8	town_window.obj		
 618a48		data	B	?k_move_garrison_down_button@@3Vt_button_cache@@B	class t_button_cache const k_move_garrison_down_button	dyninit-global	owner-conf-B	60424	00c06db0	town_window.obj		
-618a68		data	C	?g_divide_button@@3Vt_button_cache@@A	class t_button_cache g_divide_button	dyninit-global	owner-conf-C	60425	00c06dc0	town_window.obj		
+618a68		data	B	?g_divide_button@@3Vt_button_cache@@A	class t_button_cache g_divide_button	dyninit-global	owner-conf-B	60425	00c06dc0	town_window.obj		
 61a0b0		data	B	?k_text_gold@@3Vt_external_string@@A	class t_external_string k_text_gold	dyninit-global	owner-conf-B	60437	00c084a8	treasure_chest_window.obj		
 61a0d0		data	B	?k_registration@?%C:\work\game\war_institute.cpp288832962@@3V?$t_object_registration@Vt_war_institute@@@@A	class t_object_registration<class t_war_institute> ?%C:\work\game\war_institute.cpp288832962::k_registration	dyninit-global	owner-conf-B	60438	00c084d8	war_institute.obj		
 61a0ec		data	B	?k_registration@?%C:\work\game\weekly_generator.cpp1103210746@@3V?$t_register_with_type@Vt_weekly_generator@@@@A	class t_register_with_type<class t_weekly_generator> ?%C:\work\game\weekly_generator.cpp1103210746::k_registration	dyninit-global	owner-conf-B	60439	00c08510	weekly_generator.obj		
 61a0f0		data	B	?k_random_registration@?%C:\work\game\weekly_generator.cpp1103210746@@3V?$t_object_registration@Vt_random_weekly_generator@@@@A	class t_object_registration<class t_random_weekly_generator> ?%C:\work\game\weekly_generator.cpp1103210746::k_random_registration	dyninit-global	owner-conf-B	60440	00c08514	weekly_generator.obj		
 61d180		data	C	?TheLog@@3VLogger@@A	class Logger TheLog	dyninit-global	owner-conf-C	60450	00c08a98	Logger.obj		
-61d1b8		data	C	?cerr@std@@3V?$basic_ostream@DU?$char_traits@D@std@@@1@A	class std::basic_ostream<char, struct std::char_traits<char>> std::cerr	dyninit-global	owner-conf-C	60498	00c09080	iostream.obj		
-61d248		data	C	?clog@std@@3V?$basic_ostream@DU?$char_traits@D@std@@@1@A	class std::basic_ostream<char, struct std::char_traits<char>> std::clog	dyninit-global	owner-conf-C	60495	00c08ec8	iostream.obj		
 61d2d8		data	B	?cin@std@@3V?$basic_istream@DU?$char_traits@D@std@@@1@A	class std::basic_istream<char, struct std::char_traits<char>> std::cin	dyninit-global	owner-conf-B	60497	00c08fe8	iostream.obj		
-61d370		data	C	?cout@std@@3V?$basic_ostream@DU?$char_traits@D@std@@@1@A	class std::basic_ostream<char, struct std::char_traits<char>> std::cout	dyninit-global	owner-conf-C	60496	00c08f58	iostream.obj		
-61d3a8		data	C	?wclog@std@@3V?$basic_ostream@GU?$char_traits@G@std@@@1@A	class std::basic_ostream<unsigned short, struct std::char_traits<unsigned short>> std::wclog	dyninit-global	owner-conf-C	60500	00c090f8	wiostrea.obj		
 61d420		data	B	?wcin@std@@3V?$basic_istream@GU?$char_traits@G@std@@@1@A	class std::basic_istream<unsigned short, struct std::char_traits<unsigned short>> std::wcin	dyninit-global	owner-conf-B	60501	00c09130	wiostrea.obj		
-61d4b8		data	C	?wcout@std@@3V?$basic_ostream@GU?$char_traits@G@std@@@1@A	class std::basic_ostream<unsigned short, struct std::char_traits<unsigned short>> std::wcout	dyninit-global	owner-conf-C	60502	00c09220	wiostrea.obj		
-61d510		data	C	?wcerr@std@@3V?$basic_ostream@GU?$char_traits@G@std@@@1@A	class std::basic_ostream<unsigned short, struct std::char_traits<unsigned short>> std::wcerr	dyninit-global	owner-conf-C	60499	00c090b8	wiostrea.obj		

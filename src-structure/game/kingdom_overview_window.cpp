@@ -1,7 +1,7 @@
 // kingdom_overview_window.cpp — generated source carcass, not a buildable reconstruction.
 // Source [A]: anonymous-namespace source tag: C:\work\game\kingdom_overview_window.cpp
 // Target: chs-1.1; sha256=749411d9854988cbdf6e4a6d3d9b67fe9bb517cf95c32840e6eb6957bb7f3c18
-// Accounted 220/363 (A:164 B:34 C:22); unaccounted 143; skipped std 42.
+// Accounted 217/363 (A:164 B:22 C:31); unaccounted 146; skipped std 42.
 // Debug signatures; arg_N names are synthetic. Bodies and initial values are unavailable.
 // map:N identifies ../symbols.tsv map_id (full signatures, evidence, and address provenance).
 // VA_CHS_1_1/DATA_CHS_1_1: absolute VAs; confidence: A/B/C. Pointer-chain evidence uses RVAs.
@@ -40,41 +40,41 @@ VA_CHS_1_1_COMPGEN(UNACCOUNTED, UNKNOWN_SIZE, STATIC_ATEXIT, k_kingdom_overview_
 // confidence:B; dyninit-dtor; owner-conf-B; map:64870; name:B (dyninit; see ledger)
 VA_CHS_1_1_COMPGEN(0x006eab50, 0xa, STATIC_DTOR, k_kingdom_overview_layout_bitmaps)
 
-// confidence:B; dyninit-init; owner-conf-B; map:64871; name:B (dyninit; see ledger)
-VA_CHS_1_1_COMPGEN(0x006eab60, 0x11, STATIC_INIT_DISPATCH, k_kingdom_overview_army_list_bitmaps)
+// confidence:C; dyninit-init; owner-conf-C; map:64871; name:C (dyninit; see ledger)
+VA_CHS_1_1_COMPGEN(0x006eab60, 0x11, STATIC_INIT_DISPATCH, "kingdom_overview_window#4")
 
-// confidence:B; dyninit-ctor; owner-conf-B; map:64872; name:B (dyninit; see ledger)
-VA_CHS_1_1_COMPGEN(0x006eab80, 0xd8, STATIC_CTOR, k_kingdom_overview_army_list_bitmaps)
+// confidence:C; dyninit-ctor; owner-conf-C; map:64872; name:C (dyninit; see ledger)
+VA_CHS_1_1_COMPGEN(0x006eab80, 0xd8, STATIC_CTOR, "kingdom_overview_window#4")
 
-// name:B; dyninit; see ledger; map:64873
-VA_CHS_1_1_COMPGEN(UNACCOUNTED, UNKNOWN_SIZE, STATIC_ATEXIT, k_kingdom_overview_army_list_bitmaps)
+// name:C; dyninit; see ledger; map:64873
+VA_CHS_1_1_COMPGEN(UNACCOUNTED, UNKNOWN_SIZE, STATIC_ATEXIT, "kingdom_overview_window#4")
 
-// confidence:B; dyninit-dtor; owner-conf-B; map:64874; name:B (dyninit; see ledger)
-VA_CHS_1_1_COMPGEN(0x006eac60, 0xa, STATIC_DTOR, k_kingdom_overview_army_list_bitmaps)
+// confidence:C; dyninit-dtor; owner-conf-C; map:64874; name:C (dyninit; see ledger)
+VA_CHS_1_1_COMPGEN(0x006eac60, 0xa, STATIC_DTOR, "kingdom_overview_window#4")
 
-// confidence:B; dyninit-init; owner-conf-B; map:64875; name:B (dyninit; see ledger)
-VA_CHS_1_1_COMPGEN(0x006eac70, 0x11, STATIC_INIT_DISPATCH, k_kingdom_overview_hero_list_bitmaps)
+// confidence:C; dyninit-init; owner-conf-C; map:64875; name:C (dyninit; see ledger)
+VA_CHS_1_1_COMPGEN(0x006eac70, 0x11, STATIC_INIT_DISPATCH, "kingdom_overview_window#5")
 
-// confidence:B; dyninit-ctor; owner-conf-B; map:64876; name:B (dyninit; see ledger)
-VA_CHS_1_1_COMPGEN(0x006eac90, 0xd8, STATIC_CTOR, k_kingdom_overview_hero_list_bitmaps)
+// confidence:C; dyninit-ctor; owner-conf-C; map:64876; name:C (dyninit; see ledger)
+VA_CHS_1_1_COMPGEN(0x006eac90, 0xd8, STATIC_CTOR, "kingdom_overview_window#5")
 
-// name:B; dyninit; see ledger; map:64877
-VA_CHS_1_1_COMPGEN(UNACCOUNTED, UNKNOWN_SIZE, STATIC_ATEXIT, k_kingdom_overview_hero_list_bitmaps)
+// name:C; dyninit; see ledger; map:64877
+VA_CHS_1_1_COMPGEN(UNACCOUNTED, UNKNOWN_SIZE, STATIC_ATEXIT, "kingdom_overview_window#5")
 
-// confidence:B; dyninit-dtor; owner-conf-B; map:64878; name:B (dyninit; see ledger)
-VA_CHS_1_1_COMPGEN(0x006ead70, 0xa, STATIC_DTOR, k_kingdom_overview_hero_list_bitmaps)
+// confidence:C; dyninit-dtor; owner-conf-C; map:64878; name:C (dyninit; see ledger)
+VA_CHS_1_1_COMPGEN(0x006ead70, 0xa, STATIC_DTOR, "kingdom_overview_window#5")
 
-// confidence:B; dyninit-init; owner-conf-B; map:64879; name:B (dyninit; see ledger)
-VA_CHS_1_1_COMPGEN(0x006ead80, 0x11, STATIC_INIT_DISPATCH, k_kingdom_overview_town_list_bitmaps)
+// confidence:C; dyninit-init; owner-conf-C; map:64879; name:C (dyninit; see ledger)
+VA_CHS_1_1_COMPGEN(0x006ead80, 0x11, STATIC_INIT_DISPATCH, "kingdom_overview_window#6")
 
-// confidence:B; dyninit-ctor; owner-conf-B; map:64880; name:B (dyninit; see ledger)
-VA_CHS_1_1_COMPGEN(0x006eada0, 0xd8, STATIC_CTOR, k_kingdom_overview_town_list_bitmaps)
+// confidence:C; dyninit-ctor; owner-conf-C; map:64880; name:C (dyninit; see ledger)
+VA_CHS_1_1_COMPGEN(0x006eada0, 0xd8, STATIC_CTOR, "kingdom_overview_window#6")
 
-// name:B; dyninit; see ledger; map:64881
-VA_CHS_1_1_COMPGEN(UNACCOUNTED, UNKNOWN_SIZE, STATIC_ATEXIT, k_kingdom_overview_town_list_bitmaps)
+// name:C; dyninit; see ledger; map:64881
+VA_CHS_1_1_COMPGEN(UNACCOUNTED, UNKNOWN_SIZE, STATIC_ATEXIT, "kingdom_overview_window#6")
 
-// confidence:B; dyninit-dtor; owner-conf-B; map:64882; name:B (dyninit; see ledger)
-VA_CHS_1_1_COMPGEN(0x006eae80, 0xa, STATIC_DTOR, k_kingdom_overview_town_list_bitmaps)
+// confidence:C; dyninit-dtor; owner-conf-C; map:64882; name:C (dyninit; see ledger)
+VA_CHS_1_1_COMPGEN(0x006eae80, 0xa, STATIC_DTOR, "kingdom_overview_window#6")
 
 // confidence:C; dyninit-init; owner-conf-C; map:64883; name:C (dyninit; see ledger)
 VA_CHS_1_1_COMPGEN(0x006eae90, 0x11, STATIC_INIT_DISPATCH, "kingdom_overview_window#7")
@@ -1693,20 +1693,20 @@ t_external_string const k_text_day; // Initial value unavailable.
 
 namespace {
 
-// confidence:B; dyninit-global; owner-conf-B; map:60261
-DATA_CHS_1_1(0x00a08138)
+// name:A; map symbol; map:60261
+DATA_CHS_1_1(UNACCOUNTED)
 t_bitmap_group_cache k_kingdom_overview_hero_list_bitmaps; // Initial value unavailable.
 
-// confidence:B; dyninit-global; owner-conf-B; map:60262
-DATA_CHS_1_1(0x00a08188)
+// name:A; map symbol; map:60262
+DATA_CHS_1_1(UNACCOUNTED)
 t_bitmap_group_cache k_kingdom_overview_town_list_bitmaps; // Initial value unavailable.
 
 // confidence:B; dyninit-global; owner-conf-B; map:60263
 DATA_CHS_1_1(0x00a08190)
 t_bitmap_group_cache k_kingdom_overview_layout_bitmaps; // Initial value unavailable.
 
-// confidence:B; dyninit-global; owner-conf-B; map:60264
-DATA_CHS_1_1(0x00a081b0)
+// name:A; map symbol; map:60264
+DATA_CHS_1_1(UNACCOUNTED)
 t_bitmap_group_cache k_kingdom_overview_army_list_bitmaps; // Initial value unavailable.
 
 } // anonymous namespace

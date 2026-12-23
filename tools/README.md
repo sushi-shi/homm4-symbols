@@ -110,16 +110,23 @@ can select an existing Nix Python executable with its dependencies supplied by `
 
 ```sh
 tools/py tools/facts.py complete-3.0
-tools/py tools/carry.py complete-3.0 chs-1.1 CHAIN_DIR chs,us22,cmp chs,ru,us22,cmp chs,cht,us22,cmp chs,cht,cmp chs,us22,pl30,cmp
+tools/py tools/carry.py complete-3.0 chs-1.1 CHAIN_DIR chs,us22,cmp chs,ru,us22,cmp chs,cht,us22,cmp chs,cht,cmp chs,us22,pl30,cmp chs,e11,e30,cmp
 tools/py tools/overrides.py complete-3.0          # prints how often it is right for functions with a known name
 ```
 
 `chain.py` pairs two builds at a time by equal code with masked addresses. `carry.py` follows several routes of such pairs
 from the read build to the target and drops every pair whose masked parts disagree: a vtable of another class (RTTI),
-other texts, other callees. All 632 deleting destructors that can be judged by their vtable then have the right class;
+other texts, other callees, other instructions. (`e11` and `e30` are the campaign editors, which compile about 100 of
+the game's files.) What readers of the target decided stands and places its neighbours. All 632 deleting destructors that can be judged by their vtable then have the right class;
 before that step 14 of 635 were swapped with a class of equal code. The remaining functions are read, as below.
 
-### Retail assembly comparison (Complete)
+A global takes its name from the start-up function that builds it (`emit_map.py`, `built_globals`).
+
+### Retail assembly comparison (Complete), the older method
+
+This is how the first Complete names were made. `names.tsv` no longer uses them; the reviews (`reviews.tsv`,
+`review-*.tsv`) stay as an independent check: all 102 names they kept are the same today, and none of the 94 they
+withheld has come back.
 
 `complete-3.0` is the English standalone executable from the Complete DVD, identified by
 its SHA-256 in `maps/complete-3.0/target.json`. It is not yet verified as a GOG

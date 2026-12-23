@@ -1,7 +1,7 @@
 // hero.cpp — generated source carcass, not a buildable reconstruction.
 // Source [A]: anonymous-namespace source tag: C:\work\game\hero.cpp
 // Target: chs-1.1; sha256=749411d9854988cbdf6e4a6d3d9b67fe9bb517cf95c32840e6eb6957bb7f3c18
-// Accounted 187/306 (A:139 B:5 C:43); unaccounted 119; skipped std 190.
+// Accounted 186/306 (A:139 B:5 C:42); unaccounted 120; skipped std 190.
 // Debug signatures; arg_N names are synthetic. Bodies and initial values are unavailable.
 // map:N identifies ../symbols.tsv map_id (full signatures, evidence, and address provenance).
 // VA_CHS_1_1/DATA_CHS_1_1: absolute VAs; confidence: A/B/C. Pointer-chain evidence uses RVAs.
@@ -394,16 +394,16 @@ bool t_hero::update_class(bool arg_0)
 }
 
 // confidence:C; dyninit-init; owner-conf-C; map:65277; name:C (dyninit; see ledger)
-VA_CHS_1_1_COMPGEN(0x006c7bb0, 0x11, STATIC_INIT_DISPATCH, k_max_level_reached)
+VA_CHS_1_1_COMPGEN(0x006c7bb0, 0x11, STATIC_INIT_DISPATCH, "hero#6")
 
 // confidence:C; dyninit-ctor; owner-conf-C; map:65278; name:C (dyninit; see ledger)
-VA_CHS_1_1_COMPGEN(0x006c7bd0, 0xd2, STATIC_CTOR, k_max_level_reached)
+VA_CHS_1_1_COMPGEN(0x006c7bd0, 0xd2, STATIC_CTOR, "hero#6")
 
 // name:C; dyninit; see ledger; map:65279
-VA_CHS_1_1_COMPGEN(UNACCOUNTED, UNKNOWN_SIZE, STATIC_ATEXIT, k_max_level_reached)
+VA_CHS_1_1_COMPGEN(UNACCOUNTED, UNKNOWN_SIZE, STATIC_ATEXIT, "hero#6")
 
 // confidence:C; dyninit-dtor; owner-conf-C; map:65280; name:C (dyninit; see ledger)
-VA_CHS_1_1_COMPGEN(0x006c7cb0, 0xa, STATIC_DTOR, k_max_level_reached)
+VA_CHS_1_1_COMPGEN(0x006c7cb0, 0xa, STATIC_DTOR, "hero#6")
 
 // confidence:C; dyninit-init; owner-conf-C; map:65281; name:C (dyninit; see ledger)
 VA_CHS_1_1_COMPGEN(0x006c7cc0, 0x11, STATIC_INIT_DISPATCH, k_max_level_reached_title)
@@ -1836,8 +1836,8 @@ DATA_CHS_1_1_COMPGEN(UNACCOUNTED, "C:\\\\work\\\\game\\\\hero.cpp")
 DATA_CHS_1_1(UNACCOUNTED)
 t_level_map_point_2d const t_hero::k_nobility_town_position_not_in_use; // Initial value unavailable.
 
-// confidence:C; dyninit-global; owner-conf-C; map:60233
-DATA_CHS_1_1(0x00a05300)
+// name:A; map symbol; map:60233
+DATA_CHS_1_1(UNACCOUNTED)
 t_external_string const k_max_level_reached; // Initial value unavailable.
 
 // name:A; map symbol; map:60234

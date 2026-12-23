@@ -106,12 +106,24 @@ def jump_tables(text, lo, hi):
     return out
 
 
+def undecoyed(text, a, b):
+    """End of the function at a, without the copy-protection decoy that fills its padding in some builds.
+
+    ... c3 | ff 15 xx xx xx xx | the bytes before the call again | next function b, aligned to 16
+    """
+    for k in range(10):
+        e = b - 6 - k
+        if e > a and text[e:e + 2] == b"\xff\x15" and text[e + 6:b] == text[e - k:e] and (text[e - 1] == 0xc3 or text[e - 3] == 0xc2):
+            return e
+    return b
+
+
 def scan(args):
     text, lo, top, tables, todo = args
     md = capstone.Cs(capstone.CS_ARCH_X86, capstone.CS_MODE_32)
     out = {}
     for a, b in todo:
-        body = text[a - lo:b - lo].rstrip(b"\x90\xcc")
+        body = text[a - lo:undecoyed(text, a - lo, b - lo)].rstrip(b"\x90\xcc")
         if not body or len(body) > 60000:
             continue
         k = bisect.bisect_left(tables, a)

@@ -1,7 +1,7 @@
 // combat_spell_single_target.cpp — generated source carcass, not a buildable reconstruction.
 // Source [A]: anonymous-namespace source tag: C:\work\game\combat_spell_single_target.cpp
 // Target: chs-1.1; sha256=749411d9854988cbdf6e4a6d3d9b67fe9bb517cf95c32840e6eb6957bb7f3c18
-// Accounted 1147/1557 (A:898 B:176 C:73); unaccounted 410; skipped std 3.
+// Accounted 1134/1557 (A:898 B:181 C:55); unaccounted 423; skipped std 3.
 // Debug signatures; arg_N names are synthetic. Bodies and initial values are unavailable.
 // map:N identifies ../symbols.tsv map_id (full signatures, evidence, and address provenance).
 // VA_CHS_1_1/DATA_CHS_1_1: absolute VAs; confidence: A/B/C. Pointer-chain evidence uses RVAs.
@@ -566,22 +566,22 @@ VA_CHS_1_1_COMPGEN(0x005eb9c0, 0x1c, STATIC_INIT_DISPATCH, k_giant_strength_regi
 VA_CHS_1_1_COMPGEN(UNACCOUNTED, UNKNOWN_SIZE, STATIC_CTOR, k_giant_strength_registration)
 
 // confidence:C; dyninit-init; owner-conf-C; map:67459; name:C (dyninit; see ledger)
-VA_CHS_1_1_COMPGEN(0x005eb9e0, 0x1c, STATIC_INIT_DISPATCH, k_holy_armor_registration)
+VA_CHS_1_1_COMPGEN(0x005eb9e0, 0x1c, STATIC_INIT_DISPATCH, "combat_spell_single_target#26")
 
 // name:C; dyninit; see ledger; map:67460
-VA_CHS_1_1_COMPGEN(UNACCOUNTED, UNKNOWN_SIZE, STATIC_CTOR, k_holy_armor_registration)
+VA_CHS_1_1_COMPGEN(UNACCOUNTED, UNKNOWN_SIZE, STATIC_CTOR, "combat_spell_single_target#26")
 
 // confidence:C; dyninit-init; owner-conf-C; map:67461; name:C (dyninit; see ledger)
-VA_CHS_1_1_COMPGEN(0x005eba00, 0x1c, STATIC_INIT_DISPATCH, k_toughness_registration)
+VA_CHS_1_1_COMPGEN(0x005eba00, 0x1c, STATIC_INIT_DISPATCH, "combat_spell_single_target#27")
 
 // name:C; dyninit; see ledger; map:67462
-VA_CHS_1_1_COMPGEN(UNACCOUNTED, UNKNOWN_SIZE, STATIC_CTOR, k_toughness_registration)
+VA_CHS_1_1_COMPGEN(UNACCOUNTED, UNKNOWN_SIZE, STATIC_CTOR, "combat_spell_single_target#27")
 
 // confidence:C; dyninit-init; owner-conf-C; map:67463; name:C (dyninit; see ledger)
-VA_CHS_1_1_COMPGEN(0x005eba20, 0x1f, STATIC_INIT_DISPATCH, k_stoneskin_registration)
+VA_CHS_1_1_COMPGEN(0x005eba20, 0x1f, STATIC_INIT_DISPATCH, "combat_spell_single_target#28")
 
 // name:C; dyninit; see ledger; map:67464
-VA_CHS_1_1_COMPGEN(UNACCOUNTED, UNKNOWN_SIZE, STATIC_CTOR, k_stoneskin_registration)
+VA_CHS_1_1_COMPGEN(UNACCOUNTED, UNKNOWN_SIZE, STATIC_CTOR, "combat_spell_single_target#28")
 
 namespace {
 
@@ -698,16 +698,16 @@ double t_spell_fire_aura::get_value(t_combat_creature const& arg_0, int arg_1) c
 } // anonymous namespace
 
 // confidence:C; dyninit-init; owner-conf-C; map:67473; name:C (dyninit; see ledger)
-VA_CHS_1_1_COMPGEN(0x005ecab0, 0x1c, STATIC_INIT_DISPATCH, k_snake_strike_registration)
+VA_CHS_1_1_COMPGEN(0x005ecab0, 0x1c, STATIC_INIT_DISPATCH, "combat_spell_single_target#33")
 
 // name:C; dyninit; see ledger; map:67474
-VA_CHS_1_1_COMPGEN(UNACCOUNTED, UNKNOWN_SIZE, STATIC_CTOR, k_snake_strike_registration)
+VA_CHS_1_1_COMPGEN(UNACCOUNTED, UNKNOWN_SIZE, STATIC_CTOR, "combat_spell_single_target#33")
 
 // confidence:C; dyninit-init; owner-conf-C; map:67475; name:C (dyninit; see ledger)
-VA_CHS_1_1_COMPGEN(0x005ecad0, 0x1f, STATIC_INIT_DISPATCH, k_first_strike_registration)
+VA_CHS_1_1_COMPGEN(0x005ecad0, 0x1f, STATIC_INIT_DISPATCH, "combat_spell_single_target#34")
 
 // name:C; dyninit; see ledger; map:67476
-VA_CHS_1_1_COMPGEN(UNACCOUNTED, UNKNOWN_SIZE, STATIC_CTOR, k_first_strike_registration)
+VA_CHS_1_1_COMPGEN(UNACCOUNTED, UNKNOWN_SIZE, STATIC_CTOR, "combat_spell_single_target#34")
 
 namespace {
 
@@ -895,16 +895,16 @@ double t_spell_disrupting_ray::get_value(t_combat_creature const& arg_0) const
 } // anonymous namespace
 
 // confidence:C; dyninit-init; owner-conf-C; map:67491; name:C (dyninit; see ledger)
-VA_CHS_1_1_COMPGEN(0x005edeb0, 0x1c, STATIC_INIT_DISPATCH, k_immortality_registration)
+VA_CHS_1_1_COMPGEN(0x005edeb0, 0x1c, STATIC_INIT_DISPATCH, "combat_spell_single_target#42")
 
 // name:C; dyninit; see ledger; map:67492
-VA_CHS_1_1_COMPGEN(UNACCOUNTED, UNKNOWN_SIZE, STATIC_CTOR, k_immortality_registration)
+VA_CHS_1_1_COMPGEN(UNACCOUNTED, UNKNOWN_SIZE, STATIC_CTOR, "combat_spell_single_target#42")
 
 // confidence:C; dyninit-init; owner-conf-C; map:67493; name:C (dyninit; see ledger)
-VA_CHS_1_1_COMPGEN(0x005eded0, 0x1c, STATIC_INIT_DISPATCH, k_guardian_angel_registration)
+VA_CHS_1_1_COMPGEN(0x005eded0, 0x1c, STATIC_INIT_DISPATCH, "combat_spell_single_target#43")
 
 // name:C; dyninit; see ledger; map:67494
-VA_CHS_1_1_COMPGEN(UNACCOUNTED, UNKNOWN_SIZE, STATIC_CTOR, k_guardian_angel_registration)
+VA_CHS_1_1_COMPGEN(UNACCOUNTED, UNKNOWN_SIZE, STATIC_CTOR, "combat_spell_single_target#43")
 
 namespace {
 
@@ -937,28 +937,28 @@ double t_spell_guardian_angel::get_value(t_combat_creature const& arg_0, int arg
 } // anonymous namespace
 
 // confidence:C; dyninit-init; owner-conf-C; map:67495; name:C (dyninit; see ledger)
-VA_CHS_1_1_COMPGEN(0x005ee200, 0x1c, STATIC_INIT_DISPATCH, k_haste_registration)
+VA_CHS_1_1_COMPGEN(0x005ee200, 0x1c, STATIC_INIT_DISPATCH, "combat_spell_single_target#44")
 
 // name:C; dyninit; see ledger; map:67496
-VA_CHS_1_1_COMPGEN(UNACCOUNTED, UNKNOWN_SIZE, STATIC_CTOR, k_haste_registration)
+VA_CHS_1_1_COMPGEN(UNACCOUNTED, UNKNOWN_SIZE, STATIC_CTOR, "combat_spell_single_target#44")
 
 // confidence:C; dyninit-init; owner-conf-C; map:67497; name:C (dyninit; see ledger)
-VA_CHS_1_1_COMPGEN(0x005ee220, 0x1c, STATIC_INIT_DISPATCH, k_nature_haste_registration)
+VA_CHS_1_1_COMPGEN(0x005ee220, 0x1c, STATIC_INIT_DISPATCH, "combat_spell_single_target#45")
 
 // name:C; dyninit; see ledger; map:67498
-VA_CHS_1_1_COMPGEN(UNACCOUNTED, UNKNOWN_SIZE, STATIC_CTOR, k_nature_haste_registration)
+VA_CHS_1_1_COMPGEN(UNACCOUNTED, UNKNOWN_SIZE, STATIC_CTOR, "combat_spell_single_target#45")
 
 // confidence:C; dyninit-init; owner-conf-C; map:67499; name:C (dyninit; see ledger)
-VA_CHS_1_1_COMPGEN(0x005ee240, 0x1f, STATIC_INIT_DISPATCH, k_order_slow_registration)
+VA_CHS_1_1_COMPGEN(0x005ee240, 0x1f, STATIC_INIT_DISPATCH, "combat_spell_single_target#46")
 
 // name:C; dyninit; see ledger; map:67500
-VA_CHS_1_1_COMPGEN(UNACCOUNTED, UNKNOWN_SIZE, STATIC_CTOR, k_order_slow_registration)
+VA_CHS_1_1_COMPGEN(UNACCOUNTED, UNKNOWN_SIZE, STATIC_CTOR, "combat_spell_single_target#46")
 
 // confidence:C; dyninit-init; owner-conf-C; map:67501; name:C (dyninit; see ledger)
-VA_CHS_1_1_COMPGEN(0x005ee260, 0x1c, STATIC_INIT_DISPATCH, k_slow_registration)
+VA_CHS_1_1_COMPGEN(0x005ee260, 0x1c, STATIC_INIT_DISPATCH, "combat_spell_single_target#47")
 
 // name:C; dyninit; see ledger; map:67502
-VA_CHS_1_1_COMPGEN(UNACCOUNTED, UNKNOWN_SIZE, STATIC_CTOR, k_slow_registration)
+VA_CHS_1_1_COMPGEN(UNACCOUNTED, UNKNOWN_SIZE, STATIC_CTOR, "combat_spell_single_target#47")
 
 namespace {
 
@@ -993,16 +993,16 @@ double t_spell_slow::get_cancel_weight(t_combat_creature const& arg_0) const
 } // anonymous namespace
 
 // confidence:C; dyninit-init; owner-conf-C; map:67503; name:C (dyninit; see ledger)
-VA_CHS_1_1_COMPGEN(0x005ee6f0, 0x1c, STATIC_INIT_DISPATCH, k_short_hypnotize_registration)
+VA_CHS_1_1_COMPGEN(0x005ee6f0, 0x1c, STATIC_INIT_DISPATCH, "combat_spell_single_target#48")
 
 // name:C; dyninit; see ledger; map:67504
-VA_CHS_1_1_COMPGEN(UNACCOUNTED, UNKNOWN_SIZE, STATIC_CTOR, k_short_hypnotize_registration)
+VA_CHS_1_1_COMPGEN(UNACCOUNTED, UNKNOWN_SIZE, STATIC_CTOR, "combat_spell_single_target#48")
 
 // confidence:C; dyninit-init; owner-conf-C; map:67505; name:C (dyninit; see ledger)
-VA_CHS_1_1_COMPGEN(0x005ee710, 0x1f, STATIC_INIT_DISPATCH, k_hypnotize_registration)
+VA_CHS_1_1_COMPGEN(0x005ee710, 0x1f, STATIC_INIT_DISPATCH, "combat_spell_single_target#49")
 
 // name:C; dyninit; see ledger; map:67506
-VA_CHS_1_1_COMPGEN(UNACCOUNTED, UNKNOWN_SIZE, STATIC_CTOR, k_hypnotize_registration)
+VA_CHS_1_1_COMPGEN(UNACCOUNTED, UNKNOWN_SIZE, STATIC_CTOR, "combat_spell_single_target#49")
 
 namespace {
 
@@ -1635,16 +1635,16 @@ VA_CHS_1_1_COMPGEN(UNACCOUNTED, UNKNOWN_SIZE, STATIC_ATEXIT, k_text_spells_town_
 // confidence:C; dyninit-dtor; owner-conf-C; map:67550; name:C (dyninit; see ledger)
 VA_CHS_1_1_COMPGEN(0x005f2510, 0xa, STATIC_DTOR, k_text_spells_town_blocked_by_enemy)
 
-// confidence:C; dyninit-init; owner-conf-C; map:67551; name:C (dyninit; see ledger)
+// confidence:B; dyninit-init; owner-conf-B; map:67551; name:B (dyninit; see ledger)
 VA_CHS_1_1_COMPGEN(0x005f2520, 0x11, STATIC_INIT_DISPATCH, k_text_spells_town_blocked)
 
-// confidence:C; dyninit-ctor; owner-conf-C; map:67552; name:C (dyninit; see ledger)
+// confidence:B; dyninit-ctor; owner-conf-B; map:67552; name:B (dyninit; see ledger)
 VA_CHS_1_1_COMPGEN(0x005f2540, 0xd2, STATIC_CTOR, k_text_spells_town_blocked)
 
-// name:C; dyninit; see ledger; map:67553
+// name:B; dyninit; see ledger; map:67553
 VA_CHS_1_1_COMPGEN(UNACCOUNTED, UNKNOWN_SIZE, STATIC_ATEXIT, k_text_spells_town_blocked)
 
-// confidence:C; dyninit-dtor; owner-conf-C; map:67554; name:C (dyninit; see ledger)
+// confidence:B; dyninit-dtor; owner-conf-B; map:67554; name:B (dyninit; see ledger)
 VA_CHS_1_1_COMPGEN(0x005f2620, 0xa, STATIC_DTOR, k_text_spells_town_blocked)
 
 namespace {
@@ -7274,7 +7274,7 @@ DATA_CHS_1_1_COMPGEN(0x009b6020, "t_add_3rd_handler_2<t_counted_ptr<t_combat_cre
 
 // === .bss (40 symbols) ===
 
-// confidence:C; dyninit-global; owner-conf-C; map:60121
+// confidence:B; dyninit-global; owner-conf-B; map:60121
 DATA_CHS_1_1(0x009fa3e0)
 t_external_string const k_text_spells_town_blocked_by_enemy; // Initial value unavailable.
 
@@ -7284,8 +7284,8 @@ namespace {
 DATA_CHS_1_1(0x009fa40c)
 t_combat_spell_registration<t_spell_fear> k_fear_registration; // Initial value unavailable.
 
-// confidence:C; dyninit-global; owner-conf-C; map:60123
-DATA_CHS_1_1(0x009fa45c)
+// name:A; map symbol; map:60123
+DATA_CHS_1_1(UNACCOUNTED)
 t_combat_spell_registration<t_spell_guardian_angel> k_immortality_registration; // Initial value unavailable.
 
 // confidence:B; dyninit-global; owner-conf-B; map:60124
@@ -7312,20 +7312,20 @@ t_combat_spell_registration<t_spell_giant_strength> k_giant_strength_registratio
 DATA_CHS_1_1(0x009fa454)
 t_combat_spell_registration<t_spell_retribution> k_retribution_registration; // Initial value unavailable.
 
-// confidence:C; dyninit-global; owner-conf-C; map:60130
-DATA_CHS_1_1(0x009fa458)
+// name:A; map symbol; map:60130
+DATA_CHS_1_1(UNACCOUNTED)
 t_combat_spell_registration<t_spell_haste> k_haste_registration; // Initial value unavailable.
 
-// confidence:C; dyninit-global; owner-conf-C; map:60131
-DATA_CHS_1_1(0x009fa410)
+// name:A; map symbol; map:60131
+DATA_CHS_1_1(UNACCOUNTED)
 t_combat_spell_registration<t_spell_guardian_angel> k_guardian_angel_registration; // Initial value unavailable.
 
-// confidence:C; dyninit-global; owner-conf-C; map:60132
-DATA_CHS_1_1(0x009fa4b0)
+// name:A; map symbol; map:60132
+DATA_CHS_1_1(UNACCOUNTED)
 t_combat_spell_registration<t_spell_first_strike> k_snake_strike_registration; // Initial value unavailable.
 
-// confidence:C; dyninit-global; owner-conf-C; map:60133
-DATA_CHS_1_1(0x009fa4d8)
+// name:A; map symbol; map:60133
+DATA_CHS_1_1(UNACCOUNTED)
 t_combat_spell_registration<t_spell_hypnotize> k_short_hypnotize_registration; // Initial value unavailable.
 
 // confidence:B; dyninit-global; owner-conf-B; map:60134
@@ -7356,16 +7356,16 @@ t_combat_spell_registration<t_spell_flight> k_flight_registration; // Initial va
 DATA_CHS_1_1(0x009fa4a8)
 t_combat_spell_registration<t_spell_forgetfulness> k_forgetfulness_registration; // Initial value unavailable.
 
-// confidence:C; dyninit-global; owner-conf-C; map:60141
-DATA_CHS_1_1(0x009fa4d4)
+// name:A; map symbol; map:60141
+DATA_CHS_1_1(UNACCOUNTED)
 t_combat_spell_registration<t_spell_slow> k_order_slow_registration; // Initial value unavailable.
 
-// confidence:C; dyninit-global; owner-conf-C; map:60142
-DATA_CHS_1_1(0x009fa460)
+// name:A; map symbol; map:60142
+DATA_CHS_1_1(UNACCOUNTED)
 t_combat_spell_registration<t_spell_first_strike> k_first_strike_registration; // Initial value unavailable.
 
-// confidence:C; dyninit-global; owner-conf-C; map:60143
-DATA_CHS_1_1(0x009fa4c4)
+// name:A; map symbol; map:60143
+DATA_CHS_1_1(UNACCOUNTED)
 t_combat_spell_registration<t_spell_toughness> k_holy_armor_registration; // Initial value unavailable.
 
 // confidence:B; dyninit-global; owner-conf-B; map:60144
@@ -7376,20 +7376,20 @@ t_combat_spell_registration<t_spell_blind> k_blind_registration; // Initial valu
 DATA_CHS_1_1(0x009fa4c0)
 t_combat_spell_registration<t_spell_aging> k_aging_register; // Initial value unavailable.
 
-// confidence:C; dyninit-global; owner-conf-C; map:60146
-DATA_CHS_1_1(0x009fa4b4)
+// name:A; map symbol; map:60146
+DATA_CHS_1_1(UNACCOUNTED)
 t_combat_spell_registration<t_spell_toughness> k_toughness_registration; // Initial value unavailable.
 
 // confidence:B; dyninit-global; owner-conf-B; map:60147
 DATA_CHS_1_1(0x009fa4c8)
 t_combat_spell_registration<t_spell_curse> k_curse_registration; // Initial value unavailable.
 
-// confidence:C; dyninit-global; owner-conf-C; map:60148
-DATA_CHS_1_1(0x009fa4ac)
+// name:A; map symbol; map:60148
+DATA_CHS_1_1(UNACCOUNTED)
 t_combat_spell_registration<t_spell_slow> k_slow_registration; // Initial value unavailable.
 
-// confidence:C; dyninit-global; owner-conf-C; map:60149
-DATA_CHS_1_1(0x009fa468)
+// name:A; map symbol; map:60149
+DATA_CHS_1_1(UNACCOUNTED)
 t_combat_spell_registration<t_spell_hypnotize> k_hypnotize_registration; // Initial value unavailable.
 
 // confidence:B; dyninit-global; owner-conf-B; map:60150
@@ -7400,8 +7400,8 @@ t_combat_spell_registration<t_spell_dragon_strength> k_dragon_strength_registrat
 DATA_CHS_1_1(0x009fa4e0)
 t_combat_spell_registration<t_spell_freezing_attack> k_freezing_attack_registration; // Initial value unavailable.
 
-// confidence:C; dyninit-global; owner-conf-C; map:60152
-DATA_CHS_1_1(0x009fa4e4)
+// name:A; map symbol; map:60152
+DATA_CHS_1_1(UNACCOUNTED)
 t_combat_spell_registration<t_spell_toughness> k_stoneskin_registration; // Initial value unavailable.
 
 // confidence:B; dyninit-global; owner-conf-B; map:60153
@@ -7412,8 +7412,8 @@ t_combat_spell_registration<t_spell_anti_magic> k_anti_magic_register; // Initia
 DATA_CHS_1_1(0x009fa50c)
 t_combat_spell_registration<t_spell_disrupting_ray> k_disrupting_ray_registration; // Initial value unavailable.
 
-// confidence:C; dyninit-global; owner-conf-C; map:60155
-DATA_CHS_1_1(0x009fa510)
+// name:A; map symbol; map:60155
+DATA_CHS_1_1(UNACCOUNTED)
 t_combat_spell_registration<t_spell_haste> k_nature_haste_registration; // Initial value unavailable.
 
 // confidence:B; dyninit-global; owner-conf-B; map:60156
@@ -7434,6 +7434,6 @@ t_combat_spell_registration<t_spell_fire_aura> k_fire_aura_registration; // Init
 DATA_CHS_1_1(0x009fa530)
 t_external_string const k_text_spells_no_town; // Initial value unavailable.
 
-// confidence:C; dyninit-global; owner-conf-C; map:60160
+// confidence:B; dyninit-global; owner-conf-B; map:60160
 DATA_CHS_1_1(0x009fa548)
 t_external_string const k_text_spells_town_blocked; // Initial value unavailable.

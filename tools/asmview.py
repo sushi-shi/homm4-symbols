@@ -7,6 +7,7 @@ usage: asmview.py <target_id> plan [chars]        split the exe into packets (wo
        asmview.py <target_id> show RVA...         full asm and C of functions
        asmview.py <target_id> sym ID|REGEX...     map symbols
        asmview.py <target_id> users RVA           who calls or references an address
+       asmview.py <target_id> chosen [REGEX]      names that readers wrote themselves (`new`, `changed`)
        asmview.py <target_id> check FILE...       test verdict files, print contradictions
 
 A packet covers whole objs. Inside an obj the map lists ordinary functions in source order and
@@ -20,6 +21,7 @@ Verdict files are tsv: rva, verdict, map_id, also, evidence
   renamed     the code is another map symbol, given in map_id
   rejected    the proposed name is wrong and no map symbol fits for certain
   unsure      not decided; map_id is the best candidate or empty
+  changed     (builds newer than the map) map symbol map_id with another signature or class: `name` holds the new declaration
   new         (builds newer than the map) no map symbol exists: `name` holds a C++ declaration
   `also`      comma-separated ids of further names whose identical bodies were merged here
 """
@@ -45,7 +47,8 @@ import virtuals  # noqa: E402
 from match_vftables import read_tsv  # noqa: E402
 
 STR = "basic_string<char, std::char_traits<char>, std::allocator<char>>"
-VERDICTS = ("confirmed", "renamed", "new", "rejected", "unsure")
+VERDICTS = ("confirmed", "renamed", "changed", "new", "rejected", "unsure")
+NAMED = ("confirmed", "renamed", "changed")
 
 
 def short(d):
@@ -159,7 +162,7 @@ class View:
         if os.path.exists(p):
             for r in read_tsv(p):
                 self.reviewed[int(r["rva"], 16)] = r
-                if r["verdict"] in ("confirmed", "renamed"):
+                if r["verdict"] in NAMED:
                     self.name[int(r["rva"], 16)] = r["map_id"]
         self.callers, self.refd = collections.defaultdict(list), collections.defaultdict(list)
         for x, f in self.F.items():
@@ -279,7 +282,7 @@ class View:
 
     def label(self, x):
         """`?` marks a guess below p = 0.95 that nobody has read."""
-        if x in self.reviewed and self.reviewed[x]["verdict"] == "new":
+        if x in self.reviewed and self.reviewed[x]["verdict"] in ("new", "changed"):
             return scoped(self.reviewed[x]["name"], "")
         if x in self.name:
             m = self.sym[self.name[x]]
@@ -637,7 +640,9 @@ def check(V, files):
                 err.append(f"verdict {r['verdict']!r}")
             if r["verdict"] == "new" and (r["map_id"] or "(" not in (r.get("name") or "")):
                 err.append("new needs a declaration in `name` and no map_id")
-            if r["verdict"] in ("confirmed", "renamed") and not r["map_id"]:
+            if r["verdict"] == "changed" and "(" not in (r.get("name") or ""):
+                err.append("changed needs the new declaration in `name`")
+            if r["verdict"] in NAMED and not r["map_id"]:
                 err.append("no map_id")
             if not (r.get("evidence") or "").strip():
                 err.append("no evidence")
@@ -654,13 +659,13 @@ def check(V, files):
             for i in ids:
                 if i not in V.sym or V.sym[i]["kind"] != "func":
                     err.append(f"id {i} is not a function")
-                elif r["verdict"] in ("confirmed", "renamed"):
+                elif r["verdict"] in NAMED:
                     if i in seen and seen[i] != x:
                         err.append(f"id {i} already at {seen[i]:x}")
                     seen[i] = x
             if err:
                 print(where, "; ".join(err)); bad += 1
-            elif r["verdict"] in ("confirmed", "renamed") and x in V.F:
+            elif r["verdict"] in NAMED and x in V.F:
                 rows.append((x, r["map_id"], where))
     # every function of the packet needs one row
     for p in files:
@@ -684,6 +689,15 @@ def check(V, files):
                 else:
                     print(f"order: {w} {x:x}={i} before {w2} {y:x}={j}, but the map has them the other way round"); bad += 1
     print(len(rows), "accepted names,", bad, "problems")
+
+
+def chosen(V, pattern="."):
+    """Names that readers wrote themselves, of all packets so far: one thing gets one name."""
+    d = os.path.dirname(paths.work(V.t, "verdicts/2/x"))
+    for f in sorted(os.listdir(d)):
+        for r in read_tsv(f"{d}/{f}"):
+            if r.get("name") and re.search(pattern, r["name"] + " " + r["evidence"]):
+                print(r["rva"], r["name"], "|", r["evidence"][:150])
 
 
 def main():
@@ -712,6 +726,8 @@ def main():
     elif cmd == "users":
         x = int(a[0], 16)
         print("calls:", *[f"{y:x}:{V.label(y)}" for y in V.callers.get(x, [])]); print("refs:", *[f"{y:x}:{V.label(y)}" for y in V.refd.get(x, [])])
+    elif cmd == "chosen":
+        chosen(V, *a)
     elif cmd == "check":
         check(V, a)
 

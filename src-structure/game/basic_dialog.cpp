@@ -1,7 +1,7 @@
 // basic_dialog.cpp — generated source carcass, not a buildable reconstruction.
 // Source [B]: inferred .cpp basename from map object; extension not recorded
 // Target: chs-1.1; sha256=749411d9854988cbdf6e4a6d3d9b67fe9bb517cf95c32840e6eb6957bb7f3c18
-// Accounted 160/260 (A:102 B:34 C:24); unaccounted 100; skipped std 8.
+// Accounted 160/260 (A:102 B:42 C:16); unaccounted 100; skipped std 8.
 // Debug signatures; arg_N names are synthetic. Bodies and initial values are unavailable.
 // map:N identifies ../symbols.tsv map_id (full signatures, evidence, and address provenance).
 // VA_CHS_1_1/DATA_CHS_1_1: absolute VAs; confidence: A/B/C. Pointer-chain evidence uses RVAs.
@@ -324,16 +324,16 @@ VA_CHS_1_1_COMPGEN(UNACCOUNTED, UNKNOWN_SIZE, STATIC_ATEXIT, k_text_experience)
 // confidence:B; dyninit-dtor; owner-conf-B; map:69340; name:A (dyninit; see ledger)
 VA_CHS_1_1_COMPGEN(0x00546470, 0xa, STATIC_DTOR, k_text_experience)
 
-// confidence:C; dyninit-init; owner-conf-C; map:69341; name:C (dyninit; see ledger)
+// confidence:B; dyninit-init; owner-conf-B; map:69341; name:B (dyninit; see ledger)
 VA_CHS_1_1_COMPGEN(0x00546480, 0x11, STATIC_INIT_DISPATCH, k_stat_icons_82)
 
-// confidence:C; dyninit-ctor; owner-conf-C; map:69342; name:C (dyninit; see ledger)
+// confidence:B; dyninit-ctor; owner-conf-B; map:69342; name:B (dyninit; see ledger)
 VA_CHS_1_1_COMPGEN(0x005464a0, 0xd8, STATIC_CTOR, k_stat_icons_82)
 
-// name:C; dyninit; see ledger; map:69343
+// name:B; dyninit; see ledger; map:69343
 VA_CHS_1_1_COMPGEN(UNACCOUNTED, UNKNOWN_SIZE, STATIC_ATEXIT, k_stat_icons_82)
 
-// confidence:C; dyninit-dtor; owner-conf-C; map:69344; name:C (dyninit; see ledger)
+// confidence:B; dyninit-dtor; owner-conf-B; map:69344; name:B (dyninit; see ledger)
 VA_CHS_1_1_COMPGEN(0x00546580, 0xa, STATIC_DTOR, k_stat_icons_82)
 
 // confidence:A; read; calls add_statistic with the icon "experience" and k_text_experience; one int argument; map:15804
@@ -343,16 +343,16 @@ void t_basic_dialog::add_experience(int arg_0)
     // Body unavailable.
 }
 
-// confidence:C; dyninit-init; owner-conf-C; map:69345; name:C (dyninit; see ledger)
+// confidence:B; dyninit-init; owner-conf-B; map:69345; name:B (dyninit; see ledger)
 VA_CHS_1_1_COMPGEN(0x00546690, 0x11, STATIC_INIT_DISPATCH, k_stat_icons_44)
 
-// confidence:C; dyninit-ctor; owner-conf-C; map:69346; name:C (dyninit; see ledger)
+// confidence:B; dyninit-ctor; owner-conf-B; map:69346; name:B (dyninit; see ledger)
 VA_CHS_1_1_COMPGEN(0x005466b0, 0xd8, STATIC_CTOR, k_stat_icons_44)
 
-// name:C; dyninit; see ledger; map:69347
+// name:B; dyninit; see ledger; map:69347
 VA_CHS_1_1_COMPGEN(UNACCOUNTED, UNKNOWN_SIZE, STATIC_ATEXIT, k_stat_icons_44)
 
-// confidence:C; dyninit-dtor; owner-conf-C; map:69348; name:C (dyninit; see ledger)
+// confidence:B; dyninit-dtor; owner-conf-B; map:69348; name:B (dyninit; see ledger)
 VA_CHS_1_1_COMPGEN(0x00546790, 0xa, STATIC_DTOR, k_stat_icons_44)
 
 // confidence:A; read; builds a portrait window for the hero (creature ring "drag_border", "portrait" frame) and shows it with the experience text; ret 8; map:15805
@@ -1321,11 +1321,11 @@ t_external_string k_text_experience; // Initial value unavailable.
 DATA_CHS_1_1(0x009ed720)
 t_external_string const k_text_damage; // Initial value unavailable.
 
-// confidence:C; dyninit-global; owner-conf-C; map:60073
+// confidence:B; dyninit-global; owner-conf-B; map:60073
 DATA_CHS_1_1(0x009ed738)
 t_bitmap_group_cache k_stat_icons_82; // Initial value unavailable.
 
-// confidence:C; dyninit-global; owner-conf-C; map:60074
+// confidence:B; dyninit-global; owner-conf-B; map:60074
 DATA_CHS_1_1(0x009ed750)
 t_bitmap_group_cache k_stat_icons_44; // Initial value unavailable.
 

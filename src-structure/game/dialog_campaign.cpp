@@ -1,7 +1,7 @@
 // dialog_campaign.cpp — generated source carcass, not a buildable reconstruction.
 // Source [A]: anonymous-namespace source tag: C:\work\game\dialog_campaign.cpp
 // Target: chs-1.1; sha256=749411d9854988cbdf6e4a6d3d9b67fe9bb517cf95c32840e6eb6957bb7f3c18
-// Accounted 115/178 (A:60 B:7 C:48); unaccounted 63; skipped std 2.
+// Accounted 114/178 (A:60 B:7 C:47); unaccounted 64; skipped std 2.
 // Debug signatures; arg_N names are synthetic. Bodies and initial values are unavailable.
 // map:N identifies ../symbols.tsv map_id (full signatures, evidence, and address provenance).
 // VA_CHS_1_1/DATA_CHS_1_1: absolute VAs; confidence: A/B/C. Pointer-chain evidence uses RVAs.
@@ -65,16 +65,16 @@ VA_CHS_1_1_COMPGEN(UNACCOUNTED, UNKNOWN_SIZE, STATIC_ATEXIT, "dialog_campaign#5"
 VA_CHS_1_1_COMPGEN(0x00642b00, 0xa, STATIC_DTOR, "dialog_campaign#5")
 
 // confidence:C; dyninit-init; owner-conf-C; map:66690; name:C (dyninit; see ledger)
-VA_CHS_1_1_COMPGEN(0x00642b10, 0x11, STATIC_INIT_DISPATCH, k_text_guards_move)
+VA_CHS_1_1_COMPGEN(0x00642b10, 0x11, STATIC_INIT_DISPATCH, "dialog_campaign#6")
 
 // confidence:C; dyninit-ctor; owner-conf-C; map:66691; name:C (dyninit; see ledger)
-VA_CHS_1_1_COMPGEN(0x00642b30, 0xd2, STATIC_CTOR, k_text_guards_move)
+VA_CHS_1_1_COMPGEN(0x00642b30, 0xd2, STATIC_CTOR, "dialog_campaign#6")
 
 // name:C; dyninit; see ledger; map:66692
-VA_CHS_1_1_COMPGEN(UNACCOUNTED, UNKNOWN_SIZE, STATIC_ATEXIT, k_text_guards_move)
+VA_CHS_1_1_COMPGEN(UNACCOUNTED, UNKNOWN_SIZE, STATIC_ATEXIT, "dialog_campaign#6")
 
 // confidence:C; dyninit-dtor; owner-conf-C; map:66693; name:C (dyninit; see ledger)
-VA_CHS_1_1_COMPGEN(0x00642c10, 0xa, STATIC_DTOR, k_text_guards_move)
+VA_CHS_1_1_COMPGEN(0x00642c10, 0xa, STATIC_DTOR, "dialog_campaign#6")
 
 // confidence:C; dyninit-init; owner-conf-C; map:66694; name:C (dyninit; see ledger)
 VA_CHS_1_1_COMPGEN(0x00642c20, 0x11, STATIC_INIT_DISPATCH, k_text_guards_dont_move)
@@ -872,8 +872,8 @@ DATA_CHS_1_1_COMPGEN(0x009b8928, "t_bound_handler_1<t_multi_scenario_dialog, t_b
 
 // === .bss (3 symbols) ===
 
-// confidence:C; dyninit-global; owner-conf-C; map:60202
-DATA_CHS_1_1(0x00a031d8)
+// name:A; map symbol; map:60202
+DATA_CHS_1_1(UNACCOUNTED)
 t_external_string const k_text_guards_move; // Initial value unavailable.
 
 // confidence:C; dyninit-global; owner-conf-C; map:60203

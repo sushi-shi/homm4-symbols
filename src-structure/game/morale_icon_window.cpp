@@ -1,7 +1,7 @@
 // morale_icon_window.cpp — generated source carcass, not a buildable reconstruction.
 // Source [B]: inferred .cpp basename from map object; extension not recorded
 // Target: chs-1.1; sha256=749411d9854988cbdf6e4a6d3d9b67fe9bb517cf95c32840e6eb6957bb7f3c18
-// Accounted 40/47 (A:20 B:3 C:17); unaccounted 7; skipped std 1.
+// Accounted 40/47 (A:20 B:11 C:9); unaccounted 7; skipped std 1.
 // Debug signatures; arg_N names are synthetic. Bodies and initial values are unavailable.
 // map:N identifies ../symbols.tsv map_id (full signatures, evidence, and address provenance).
 // VA_CHS_1_1/DATA_CHS_1_1: absolute VAs; confidence: A/B/C. Pointer-chain evidence uses RVAs.
@@ -10,29 +10,29 @@
 
 // === .text (33 symbols) ===
 
-// confidence:C; dyninit-init; owner-conf-C; map:64219; name:C (dyninit; see ledger)
-VA_CHS_1_1_COMPGEN(0x00734690, 0x11, STATIC_INIT_DISPATCH, k_morale_icons_34)
+// confidence:B; dyninit-init; owner-conf-B; map:64219; name:A (dyninit; see ledger)
+VA_CHS_1_1_COMPGEN(0x00734690, 0x11, STATIC_INIT_DISPATCH, k_morale_icons_44)
 
-// confidence:C; dyninit-ctor; owner-conf-C; map:64220; name:C (dyninit; see ledger)
-VA_CHS_1_1_COMPGEN(0x007346b0, 0xd8, STATIC_CTOR, k_morale_icons_34)
+// confidence:B; dyninit-ctor; owner-conf-B; map:64220; name:A (dyninit; see ledger)
+VA_CHS_1_1_COMPGEN(0x007346b0, 0xd8, STATIC_CTOR, k_morale_icons_44)
 
-// name:C; dyninit; see ledger; map:64221
-VA_CHS_1_1_COMPGEN(UNACCOUNTED, UNKNOWN_SIZE, STATIC_ATEXIT, k_morale_icons_34)
-
-// confidence:C; dyninit-dtor; owner-conf-C; map:64222; name:C (dyninit; see ledger)
-VA_CHS_1_1_COMPGEN(0x00734790, 0xa, STATIC_DTOR, k_morale_icons_34)
-
-// confidence:C; dyninit-init; owner-conf-C; map:64223; name:C (dyninit; see ledger)
-VA_CHS_1_1_COMPGEN(0x007347a0, 0x11, STATIC_INIT_DISPATCH, k_morale_icons_44)
-
-// confidence:C; dyninit-ctor; owner-conf-C; map:64224; name:C (dyninit; see ledger)
-VA_CHS_1_1_COMPGEN(0x007347c0, 0xd8, STATIC_CTOR, k_morale_icons_44)
-
-// name:C; dyninit; see ledger; map:64225
+// name:A; dyninit; see ledger; map:64221
 VA_CHS_1_1_COMPGEN(UNACCOUNTED, UNKNOWN_SIZE, STATIC_ATEXIT, k_morale_icons_44)
 
-// confidence:C; dyninit-dtor; owner-conf-C; map:64226; name:C (dyninit; see ledger)
-VA_CHS_1_1_COMPGEN(0x007348a0, 0xa, STATIC_DTOR, k_morale_icons_44)
+// confidence:B; dyninit-dtor; owner-conf-B; map:64222; name:A (dyninit; see ledger)
+VA_CHS_1_1_COMPGEN(0x00734790, 0xa, STATIC_DTOR, k_morale_icons_44)
+
+// confidence:B; dyninit-init; owner-conf-B; map:64223; name:A (dyninit; see ledger)
+VA_CHS_1_1_COMPGEN(0x007347a0, 0x11, STATIC_INIT_DISPATCH, k_morale_icons_34)
+
+// confidence:B; dyninit-ctor; owner-conf-B; map:64224; name:A (dyninit; see ledger)
+VA_CHS_1_1_COMPGEN(0x007347c0, 0xd8, STATIC_CTOR, k_morale_icons_34)
+
+// name:A; dyninit; see ledger; map:64225
+VA_CHS_1_1_COMPGEN(UNACCOUNTED, UNKNOWN_SIZE, STATIC_ATEXIT, k_morale_icons_34)
+
+// confidence:B; dyninit-dtor; owner-conf-B; map:64226; name:A (dyninit; see ledger)
+VA_CHS_1_1_COMPGEN(0x007348a0, 0xa, STATIC_DTOR, k_morale_icons_34)
 
 // confidence:C; dyninit-init; owner-conf-C; map:64227; name:C (dyninit; see ledger)
 VA_CHS_1_1_COMPGEN(0x007348b0, 0x11, STATIC_INIT_DISPATCH, "morale_icon_window#3")
@@ -185,10 +185,10 @@ DATA_CHS_1_1_COMPGEN(0x009c4630, "t_morale_icon_window `RTTI Type Descriptor'")
 
 // === .bss (2 symbols) ===
 
-// confidence:C; dyninit-global; owner-conf-C; map:60290
-DATA_CHS_1_1(0x00a09080)
+// confidence:B; dyninit-global; owner-conf-B; map:60290
+DATA_CHS_1_1(0x00a09078)
 t_bitmap_group_cache const k_morale_icons_34; // Initial value unavailable.
 
-// confidence:C; dyninit-global; owner-conf-C; map:60291
-DATA_CHS_1_1(0x00a09078)
+// confidence:B; dyninit-global; owner-conf-B; map:60291
+DATA_CHS_1_1(0x00a09080)
 t_bitmap_group_cache const k_morale_icons_44; // Initial value unavailable.

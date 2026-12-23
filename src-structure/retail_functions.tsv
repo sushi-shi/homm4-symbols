@@ -3340,8 +3340,8 @@ ff40	d3	game	game/abstract_script_action.cpp	1552	?reconstruct_from_map@t_abstra
 97e50	a	game	game/adventure_frame.cpp	69978	adventure_frame#22$dtor	C	dyninit-dtor	owner-conf-C
 97e60	1b	game	game/adventure_frame.cpp	69979	adventure_frame#23$init	C	dyninit-init	owner-conf-C
 97e80	a	game	game/adventure_frame.cpp	69982	adventure_frame#23$dtor	C	dyninit-dtor	owner-conf-C
-97e90	1b	game	game/adventure_frame.cpp	69983	k_text_marketplace$init	C	dyninit-init	owner-conf-C
-97eb0	a	game	game/adventure_frame.cpp	69986	k_text_marketplace$dtor	C	dyninit-dtor	owner-conf-C
+97e90	1b	game	game/adventure_frame.cpp	69983	adventure_frame#24$init	C	dyninit-init	owner-conf-C
+97eb0	a	game	game/adventure_frame.cpp	69986	adventure_frame#24$dtor	C	dyninit-dtor	owner-conf-C
 97ec0	1b	game	game/adventure_frame.cpp	69987	adventure_frame#25$init	C	dyninit-init	owner-conf-C
 97ee0	a	game	game/adventure_frame.cpp	69990	adventure_frame#25$dtor	C	dyninit-dtor	owner-conf-C
 97ef0	1b	game	game/adventure_frame.cpp	69991	adventure_frame#26$init	C	dyninit-init	owner-conf-C
@@ -3424,9 +3424,9 @@ ff40	d3	game	game/abstract_script_action.cpp	1552	?reconstruct_from_map@t_abstra
 998e0	11	game	game/adventure_frame.cpp	70099	adventure_frame#53$init	C	dyninit-init	owner-conf-C
 99900	d2	game	game/adventure_frame.cpp	70100	adventure_frame#53$ctor	C	dyninit-ctor	owner-conf-C
 999e0	a	game	game/adventure_frame.cpp	70102	adventure_frame#53$dtor	C	dyninit-dtor	owner-conf-C
-999f0	11	game	game/adventure_frame.cpp	70103	g_quit_dialog$init	C	dyninit-init	owner-conf-C
-99a10	d2	game	game/adventure_frame.cpp	70104	g_quit_dialog$ctor	C	dyninit-ctor	owner-conf-C
-99af0	a	game	game/adventure_frame.cpp	70106	g_quit_dialog$dtor	C	dyninit-dtor	owner-conf-C
+999f0	11	game	game/adventure_frame.cpp	70103	adventure_frame#54$init	C	dyninit-init	owner-conf-C
+99a10	d2	game	game/adventure_frame.cpp	70104	adventure_frame#54$ctor	C	dyninit-ctor	owner-conf-C
+99af0	a	game	game/adventure_frame.cpp	70106	adventure_frame#54$dtor	C	dyninit-dtor	owner-conf-C
 99b00	11	game	game/adventure_frame.cpp	70107	adventure_frame#55$init	C	dyninit-init	owner-conf-C
 99b20	d2	game	game/adventure_frame.cpp	70108	adventure_frame#55$ctor	C	dyninit-ctor	owner-conf-C
 99c00	a	game	game/adventure_frame.cpp	70110	adventure_frame#55$dtor	C	dyninit-dtor	owner-conf-C
@@ -6244,13 +6244,13 @@ ffe60	412	skipped_std	game/ai_combat_data_cache.cpp	12966	?erase@?$_Tree@V?$t_co
 146370	11	game	game/basic_dialog.cpp	69337	k_text_experience$init	B	dyninit-init	owner-conf-B
 146390	d2	game	game/basic_dialog.cpp	69338	k_text_experience$ctor	B	dyninit-ctor	owner-conf-B
 146470	a	game	game/basic_dialog.cpp	69340	k_text_experience$dtor	B	dyninit-dtor	owner-conf-B
-146480	11	game	game/basic_dialog.cpp	69341	k_stat_icons_82$init	C	dyninit-init	owner-conf-C
-1464a0	d8	game	game/basic_dialog.cpp	69342	k_stat_icons_82$ctor	C	dyninit-ctor	owner-conf-C
-146580	a	game	game/basic_dialog.cpp	69344	k_stat_icons_82$dtor	C	dyninit-dtor	owner-conf-C
+146480	11	game	game/basic_dialog.cpp	69341	k_stat_icons_82$init	B	dyninit-init	owner-conf-B
+1464a0	d8	game	game/basic_dialog.cpp	69342	k_stat_icons_82$ctor	B	dyninit-ctor	owner-conf-B
+146580	a	game	game/basic_dialog.cpp	69344	k_stat_icons_82$dtor	B	dyninit-dtor	owner-conf-B
 146590	f7	game	game/basic_dialog.cpp	15804	?add_experience@t_basic_dialog@@QAEXH@Z	A	read	"calls add_statistic with the icon ""experience"" and k_text_experience; one int argument"
-146690	11	game	game/basic_dialog.cpp	69345	k_stat_icons_44$init	C	dyninit-init	owner-conf-C
-1466b0	d8	game	game/basic_dialog.cpp	69346	k_stat_icons_44$ctor	C	dyninit-ctor	owner-conf-C
-146790	a	game	game/basic_dialog.cpp	69348	k_stat_icons_44$dtor	C	dyninit-dtor	owner-conf-C
+146690	11	game	game/basic_dialog.cpp	69345	k_stat_icons_44$init	B	dyninit-init	owner-conf-B
+1466b0	d8	game	game/basic_dialog.cpp	69346	k_stat_icons_44$ctor	B	dyninit-ctor	owner-conf-B
+146790	a	game	game/basic_dialog.cpp	69348	k_stat_icons_44$dtor	B	dyninit-dtor	owner-conf-B
 1467a0	669	game	game/basic_dialog.cpp	15805	?add_experience@t_basic_dialog@@QAEXHPAVt_hero@@@Z	A	read	"builds a portrait window for the hero (creature ring ""drag_border"", ""portrait"" frame) and shows it with the experience text; ret 8"
 146e10	241	game	game/basic_dialog.cpp	15806	?add_experience_icon@t_basic_dialog@@QAEXXZ	A	read	"shows the ""experience"" icon of k_stat_icons_82 with an empty text through add_display_window; no arguments"
 147060	11	game	game/basic_dialog.cpp	69349	k_text_speed$init	B	dyninit-init	owner-conf-B
@@ -7358,9 +7358,9 @@ ffe60	412	skipped_std	game/ai_combat_data_cache.cpp	12966	?erase@?$_Tree@V?$t_co
 1819e0	11	game	game/blacksmith_window.cpp	68925	k_center_box$init	B	dyninit-init	owner-conf-B
 181a00	d8	game	game/blacksmith_window.cpp	68926	k_center_box$ctor	B	dyninit-ctor	owner-conf-B
 181ae0	a	game	game/blacksmith_window.cpp	68928	k_center_box$dtor	B	dyninit-dtor	owner-conf-B
-181af0	11	game	game/blacksmith_window.cpp	68929	k_blacksmith_background_bitmaps$init	C	dyninit-init	owner-conf-C
-181b10	d8	game	game/blacksmith_window.cpp	68930	k_blacksmith_background_bitmaps$ctor	C	dyninit-ctor	owner-conf-C
-181bf0	a	game	game/blacksmith_window.cpp	68932	k_blacksmith_background_bitmaps$dtor	C	dyninit-dtor	owner-conf-C
+181af0	11	game	game/blacksmith_window.cpp	68929	blacksmith_window#8$init	C	dyninit-init	owner-conf-C
+181b10	d8	game	game/blacksmith_window.cpp	68930	blacksmith_window#8$ctor	C	dyninit-ctor	owner-conf-C
+181bf0	a	game	game/blacksmith_window.cpp	68932	blacksmith_window#8$dtor	C	dyninit-dtor	owner-conf-C
 181c00	11	game	game/blacksmith_window.cpp	68933	blacksmith_window#9$init	C	dyninit-init	owner-conf-C
 181c20	3ce	game	game/blacksmith_window.cpp	68934	blacksmith_window#9$ctor	C	dyninit-ctor	owner-conf-C
 181ff0	14	game	game/blacksmith_window.cpp	68936	blacksmith_window#9$dtor	C	dyninit-dtor	owner-conf-C
@@ -7842,9 +7842,9 @@ ffe60	412	skipped_std	game/ai_combat_data_cache.cpp	12966	?erase@?$_Tree@V?$t_co
 1996c0	d2	game	game/can_cast.cpp	68740	can_cast#61$ctor	C	dyninit-ctor	owner-conf-C
 1997a0	a	game	game/can_cast.cpp	68742	can_cast#61$dtor	C	dyninit-dtor	owner-conf-C
 1997b0	53e	game	game/can_cast.cpp	18956	?replace_spell_keywords@@YA?AV?$basic_string@DU?$char_traits@D@std@@V?$allocator@D@2@@std@@ABV12@ABVt_combat_creature@@W4t_spell@@PBV3@@Z	A	read	"builds a t_keyword_replacer with ""%the_caster"", ""%the_casters"", ""%spell_name"" and target keywords; string returned through ECX, ret 12"
-199cf0	11	game	game/can_cast.cpp	68743	k_text_cannot_see$init	C	dyninit-init	owner-conf-C
-199d10	d2	game	game/can_cast.cpp	68744	k_text_cannot_see$ctor	C	dyninit-ctor	owner-conf-C
-199df0	a	game	game/can_cast.cpp	68746	k_text_cannot_see$dtor	C	dyninit-dtor	owner-conf-C
+199cf0	11	game	game/can_cast.cpp	68743	can_cast#62$init	C	dyninit-init	owner-conf-C
+199d10	d2	game	game/can_cast.cpp	68744	can_cast#62$ctor	C	dyninit-ctor	owner-conf-C
+199df0	a	game	game/can_cast.cpp	68746	can_cast#62$dtor	C	dyninit-dtor	owner-conf-C
 199e00	195	game	game/can_cast.cpp	18957	?check_line_of_sight@@YA_NABVt_combat_creature@@W4t_spell@@0PAV?$basic_string@DU?$char_traits@D@std@@V?$allocator@D@2@@std@@@Z	A	read	spell flag 0x80000 and t_battlefield::can_see(caster, target), text k_text_cannot_see, replace_spell_keywords; called from another obj, so not the static can_see
 199fa0	11	game	game/can_cast.cpp	68748	k_text_cannot_see_cell$init	C	dyninit-init	owner-conf-C
 199fc0	d2	game	game/can_cast.cpp	68749	k_text_cannot_see_cell$ctor	C	dyninit-ctor	owner-conf-C
@@ -8252,7 +8252,7 @@ ffe60	412	skipped_std	game/ai_combat_data_cache.cpp	12966	?erase@?$_Tree@V?$t_co
 1af9d0	38	game	game/battlefield.cpp	16329	?contains@t_screen_rect@@QBE_NABU1@@Z	A	read	this->left <= p.left, this->right >= p.right, this->top <= p.top, this->bottom >= p.bottom, thiscall with ret 4 and bool result, called on a t_screen_rect by t_dialog_box::mouse_move
 1afa10	281	game	game/clip_list.cpp	19434	?intersect@t_clip_list@@QAEXABUt_screen_rect@@@Z	A	read	argument is one rect: clips every node to it, gives empty ones back to the free list and recomputes the extent
 1afca0	378	game	game/clip_list.cpp	19435	?intersect@t_clip_list@@QAEXABV1@@Z	A	read	argument is a clip list: compares extents, falls back to operator= or intersect(rect), else builds a new list from all pairwise overlaps, assigns it and calls merge_rectangles and update_extent
-1b0020	2f0	game	game/clip_list.cpp	19437	?intersection_cached@@YAXAAVt_clip_list@@0ABUt_screen_rect@@@Z	A	read	result in ECX, clip list in EDX, rect on the stack: copies the list if the rect covers it, else clips each node into a local clip list with nodes from the source's rect_list_cache at +0x10
+1b0020	2f0	game	game/clip_list.cpp	19436	?intersection@@YA?AVt_clip_list@@ABV1@ABUt_screen_rect@@@Z	A	read	returns a t_clip_list by value: copy-constructs into the address in ECX, which the caller 332f30 passes unconstructed and destroys later; intersection_cached (19437) would assign to an existing list
 1b0310	2a	skipped_std	game/bink_window.cpp	17968	??0?$list@Ut_screen_rect@@V?$allocator@Ut_screen_rect@@@std@@@std@@QAE@ABV?$allocator@Ut_screen_rect@@@1@@Z	A	read	copies the allocator byte to +0, allocates a 0x18-byte node linked to itself, size 0 at +8: list constructor from an allocator, used for the rect list in intersection_cached
 1b0340	b8	skipped_std	game/clip_list.cpp	19454	?resize@?$list@Ut_screen_rect@@V?$allocator@Ut_screen_rect@@@std@@@std@@QAEXIUt_screen_rect@@@Z	A	read	ret 0x14 = count plus a rect by value: appends copies of the rect at the end while size < n, else unlinks and frees the last node until size == n; called with 5000 on the free list
 1b0400	60	skipped_std	game/bink_wrapper.cpp	17994	?push_back@?$list@Ut_screen_rect@@V?$allocator@Ut_screen_rect@@@std@@@std@@QAEXABUt_screen_rect@@@Z	A	read	allocates a 0x18 node before the head node of the list, copies the 16-byte rect into it, increments the size; one argument, no result: push_back
@@ -9462,9 +9462,9 @@ ffe60	412	skipped_std	game/ai_combat_data_cache.cpp	12966	?erase@?$_Tree@V?$t_co
 1eb850	149	game	game/combat_spell_single_target.cpp	21729	?ai_weight@t_spell_dispel@?%C:\work\game\combat_spell_single_target.cpp3120931090@@UBENABVt_combat_creature@@@Z	A	read	slot 2 of t_spell_dispel: lists all of the target's spells except those with flag 0x400000 and returns get_cancel_value of the list
 1eb9a0	1c	game	game/combat_spell_single_target.cpp	67455	k_dragon_strength_registration$init	B	dyninit-init	owner-conf-B
 1eb9c0	1c	game	game/combat_spell_single_target.cpp	67457	k_giant_strength_registration$init	B	dyninit-init	owner-conf-B
-1eb9e0	1c	game	game/combat_spell_single_target.cpp	67459	k_holy_armor_registration$init	C	dyninit-init	owner-conf-C
-1eba00	1c	game	game/combat_spell_single_target.cpp	67461	k_toughness_registration$init	C	dyninit-init	owner-conf-C
-1eba20	1f	game	game/combat_spell_single_target.cpp	67463	k_stoneskin_registration$init	C	dyninit-init	owner-conf-C
+1eb9e0	1c	game	game/combat_spell_single_target.cpp	67459	combat_spell_single_target#26$init	C	dyninit-init	owner-conf-C
+1eba00	1c	game	game/combat_spell_single_target.cpp	67461	combat_spell_single_target#27$init	C	dyninit-init	owner-conf-C
+1eba20	1f	game	game/combat_spell_single_target.cpp	67463	combat_spell_single_target#28$init	C	dyninit-init	owner-conf-C
 1eba40	1c4	game	game/combat_spell_single_target.cpp	21731	?ai_weight@t_strength_spell@?%C:\work\game\combat_spell_single_target.cpp3120931090@@UBENABVt_combat_creature@@@Z	A	read	slot 2 shared by the dragon strength, giant strength and toughness vftables: damage increase by the double at +0x40 plus defense increase by the double at +0x48
 1ebc10	1fd	game	game/combat_spell_single_target.cpp	21732	?get_cancel_weight@t_strength_spell@?%C:\work\game\combat_spell_single_target.cpp3120931090@@UBENABVt_combat_creature@@@Z	A	read	slot 11 shared by the dragon strength, giant strength and toughness vftables: damage decrease by x - x/(1 + the double at +0x40) plus defense decrease by +0x48
 1ebe10	1f	game	game/combat_spell_single_target.cpp	67465	k_weakness_registration$init	B	dyninit-init	owner-conf-B
@@ -9479,8 +9479,8 @@ ffe60	412	skipped_std	game/ai_combat_data_cache.cpp	12966	?erase@?$_Tree@V?$t_co
 1ec6d0	ac	game	game/combat_spell_single_target.cpp	21739	?get_cancel_weight@t_powered_blessing@?%C:\work\game\combat_spell_single_target.cpp3120931090@@UBENABVt_combat_creature@@@Z	A	read	slot 11 shared by the fire aura, guardian angel, retribution, self target and regeneration vftables: get_value with the power stored at +0xdc of the target's spell entry
 1ec780	1c	game	game/combat_spell_single_target.cpp	67471	k_fire_aura_registration$init	B	dyninit-init	owner-conf-B
 1ec7a0	304	game	game/combat_spell_single_target.cpp	21740	?get_value@t_spell_fire_aura@?%C:\work\game\combat_spell_single_target.cpp3120931090@@MBENABVt_combat_creature@@H@Z	A	read	slot 16 of t_spell_fire_aura, two arguments: modify_spell_damage of the power as spell 0x26 against enemies without spell 0x89, scaled by get_ai_melee_reduction
-1ecab0	1c	game	game/combat_spell_single_target.cpp	67473	k_snake_strike_registration$init	C	dyninit-init	owner-conf-C
-1ecad0	1f	game	game/combat_spell_single_target.cpp	67475	k_first_strike_registration$init	C	dyninit-init	owner-conf-C
+1ecab0	1c	game	game/combat_spell_single_target.cpp	67473	combat_spell_single_target#33$init	C	dyninit-init	owner-conf-C
+1ecad0	1f	game	game/combat_spell_single_target.cpp	67475	combat_spell_single_target#34$init	C	dyninit-init	owner-conf-C
 1ecaf0	35	game	game/combat_spell_single_target.cpp	21741	?ai_weight@t_spell_first_strike@?%C:\work\game\combat_spell_single_target.cpp3120931090@@UBENABVt_combat_creature@@@Z	A	read	slot 2 of t_spell_first_strike: 0 when the target has ability 0x17, else get_value 1ecb80
 1ecb30	41	game	game/combat_spell_single_target.cpp	21742	?get_cancel_weight@t_spell_first_strike@?%C:\work\game\combat_spell_single_target.cpp3120931090@@UBENABVt_combat_creature@@@Z	A	read	slot 11 of t_spell_first_strike: get_value 1ecb80, negated when the target is on the caster's side
 1ecb80	449	game	game/combat_spell_single_target.cpp	21743	?get_value@t_spell_first_strike@?%C:\work\game\combat_spell_single_target.cpp3120931090@@IBENABVt_combat_creature@@@Z	A	read	called by both t_spell_first_strike weights: 0 when the target has ability 0x18 or can_shoot, else walks enemies with ability 0x17 tests and get_melee_exchange_effect for the value difference
@@ -9505,21 +9505,21 @@ ffe60	412	skipped_std	game/ai_combat_data_cache.cpp	12966	?erase@?$_Tree@V?$t_co
 1edd30	11f	game	game/combat_spell_single_target.cpp	21756	?get_cancel_weight@t_spell_sorrow@?%C:\work\game\combat_spell_single_target.cpp3120931090@@UBENABVt_combat_creature@@@Z	A	read	slot 11 of t_spell_sorrow: get_morale_without_spells, get_damage_increase_ai_value by (morale + 10), sign chosen by comparing sides
 1ede50	1f	game	game/combat_spell_single_target.cpp	67489	k_disrupting_ray_registration$init	B	dyninit-init	owner-conf-B
 1ede70	37	game	game/combat_spell_single_target.cpp	21757	?get_value@t_spell_disrupting_ray@?%C:\work\game\combat_spell_single_target.cpp3120931090@@UBENABVt_combat_creature@@@Z	A	read	slot 16 of t_spell_disrupting_ray, one creature argument: adds two get_defense_decrease_ai_value(0.25) results, ranged and melee
-1edeb0	1c	game	game/combat_spell_single_target.cpp	67491	k_immortality_registration$init	C	dyninit-init	owner-conf-C
-1eded0	1c	game	game/combat_spell_single_target.cpp	67493	k_guardian_angel_registration$init	C	dyninit-init	owner-conf-C
+1edeb0	1c	game	game/combat_spell_single_target.cpp	67491	combat_spell_single_target#42$init	C	dyninit-init	owner-conf-C
+1eded0	1c	game	game/combat_spell_single_target.cpp	67493	combat_spell_single_target#43$init	C	dyninit-init	owner-conf-C
 1edef0	42	game	game/combat_spell_single_target.cpp	21758	?ai_weight@t_spell_guardian_angel@?%C:\work\game\combat_spell_single_target.cpp3120931090@@UBENABVt_combat_creature@@@Z	A	read	slot 2 of t_spell_guardian_angel: returns 0 when the creature already has the spell at this+0x34, else calls the base ai_weight 1ec600
 1edf40	141	game	game/combat_spell_single_target.cpp	21759	?cast_on@t_spell_guardian_angel@?%C:\work\game\combat_spell_single_target.cpp3120931090@@UAE_NV?$t_counted_ptr@Vt_combat_creature@@@@0H_N@Z	A	read	slot 6 of t_spell_guardian_angel: calls t_combat_spell_single_target::cast_on, then for spell 0x74 calls slot 0xe0 of the target's creature stack with (0x35, 1)
 1ee090	166	game	game/combat_spell_single_target.cpp	21760	?get_value@t_spell_guardian_angel@?%C:\work\game\combat_spell_single_target.cpp3120931090@@MBENABVt_combat_creature@@H@Z	A	read	slot 16 of t_spell_guardian_angel with ret 8: min(get_approximate_losses, int argument) * hit points * value per hit, scaled by the 0.2..3.0 combat value ratio
-1ee200	1c	game	game/combat_spell_single_target.cpp	67495	k_haste_registration$init	C	dyninit-init	owner-conf-C
-1ee220	1c	game	game/combat_spell_single_target.cpp	67497	k_nature_haste_registration$init	C	dyninit-init	owner-conf-C
-1ee240	1f	game	game/combat_spell_single_target.cpp	67499	k_order_slow_registration$init	C	dyninit-init	owner-conf-C
-1ee260	1c	game	game/combat_spell_single_target.cpp	67501	k_slow_registration$init	C	dyninit-init	owner-conf-C
+1ee200	1c	game	game/combat_spell_single_target.cpp	67495	combat_spell_single_target#44$init	C	dyninit-init	owner-conf-C
+1ee220	1c	game	game/combat_spell_single_target.cpp	67497	combat_spell_single_target#45$init	C	dyninit-init	owner-conf-C
+1ee240	1f	game	game/combat_spell_single_target.cpp	67499	combat_spell_single_target#46$init	C	dyninit-init	owner-conf-C
+1ee260	1c	game	game/combat_spell_single_target.cpp	67501	combat_spell_single_target#47$init	C	dyninit-init	owner-conf-C
 1ee280	140	game	game/combat_spell_single_target.cpp	21761	?ai_weight@t_spell_haste@?%C:\work\game\combat_spell_single_target.cpp3120931090@@UBENABVt_combat_creature@@@Z	A	read	slot 2 of t_spell_haste: 0 if the target has 0x37 or 0x68, adds 3 speed and 900 move through get_ai_speed_value and get_ai_move_value
 1ee3c0	a4	game	game/combat_spell_single_target.cpp	21762	?get_cancel_weight@t_spell_haste@?%C:\work\game\combat_spell_single_target.cpp3120931090@@UBENABVt_combat_creature@@@Z	A	read	slot 11 of t_spell_haste: get_ai_speed_value(-3) plus get_ai_move_value(-900), sign chosen by side
 1ee470	1b2	game	game/combat_spell_single_target.cpp	21763	?ai_weight@t_spell_slow@?%C:\work\game\combat_spell_single_target.cpp3120931090@@UBENABVt_combat_creature@@@Z	A	read	slot 2 of t_spell_slow: 0 for own side or 0x8d/0x69, values the loss of half speed and half move times get_spell_chance * -0.01
 1ee630	bd	game	game/combat_spell_single_target.cpp	21764	?get_cancel_weight@t_spell_slow@?%C:\work\game\combat_spell_single_target.cpp3120931090@@UBENABVt_combat_creature@@@Z	A	read	slot 11 of t_spell_slow: values giving back the current speed (slot 0x54) and move (slot 0x18), sign chosen by side
-1ee6f0	1c	game	game/combat_spell_single_target.cpp	67503	k_short_hypnotize_registration$init	C	dyninit-init	owner-conf-C
-1ee710	1f	game	game/combat_spell_single_target.cpp	67505	k_hypnotize_registration$init	C	dyninit-init	owner-conf-C
+1ee6f0	1c	game	game/combat_spell_single_target.cpp	67503	combat_spell_single_target#48$init	C	dyninit-init	owner-conf-C
+1ee710	1f	game	game/combat_spell_single_target.cpp	67505	combat_spell_single_target#49$init	C	dyninit-init	owner-conf-C
 1ee730	176	game	game/combat_spell_single_target.cpp	21765	?ai_weight@t_spell_hypnotize@?%C:\work\game\combat_spell_single_target.cpp3120931090@@UBENABVt_combat_creature@@@Z	A	read	slot 2 of t_spell_hypnotize: get_spell_chance * get_ai_value_per_action * combat value ratio * 0.06
 1ee8b0	7c	game	game/combat_spell_single_target.cpp	21766	?get_cancel_weight@t_spell_hypnotize@?%C:\work\game\combat_spell_single_target.cpp3120931090@@UBENABVt_combat_creature@@@Z	A	read	slot 11 of t_spell_hypnotize: twice the remaining duration byte (creature + spell*0xc + 0xd9) times get_ai_value_per_action, sign by side
 1ee930	21	game	game/combat_spell_single_target.cpp	67507	combat_spell_single_target#50$init	C	dyninit-init	owner-conf-C
@@ -9594,9 +9594,9 @@ ffe60	412	skipped_std	game/ai_combat_data_cache.cpp	12966	?erase@?$_Tree@V?$t_co
 1f2410	11	game	game/combat_spell_single_target.cpp	67547	k_text_spells_town_blocked_by_enemy$init	C	dyninit-init	owner-conf-C
 1f2430	d2	game	game/combat_spell_single_target.cpp	67548	k_text_spells_town_blocked_by_enemy$ctor	C	dyninit-ctor	owner-conf-C
 1f2510	a	game	game/combat_spell_single_target.cpp	67550	k_text_spells_town_blocked_by_enemy$dtor	C	dyninit-dtor	owner-conf-C
-1f2520	11	game	game/combat_spell_single_target.cpp	67551	k_text_spells_town_blocked$init	C	dyninit-init	owner-conf-C
-1f2540	d2	game	game/combat_spell_single_target.cpp	67552	k_text_spells_town_blocked$ctor	C	dyninit-ctor	owner-conf-C
-1f2620	a	game	game/combat_spell_single_target.cpp	67554	k_text_spells_town_blocked$dtor	C	dyninit-dtor	owner-conf-C
+1f2520	11	game	game/combat_spell_single_target.cpp	67551	k_text_spells_town_blocked$init	B	dyninit-init	owner-conf-B
+1f2540	d2	game	game/combat_spell_single_target.cpp	67552	k_text_spells_town_blocked$ctor	B	dyninit-ctor	owner-conf-B
+1f2620	a	game	game/combat_spell_single_target.cpp	67554	k_text_spells_town_blocked$dtor	B	dyninit-dtor	owner-conf-B
 1f2630	3a9	game	game/combat_spell_single_target.cpp	21822	?begin_casting@t_town_gate@?%C:\work\game\combat_spell_single_target.cpp3120931090@@UAE_NXZ	A	read	slot 3 of t_town_gate: find_nearest_town, else ok_dialog with k_text_spells_no_town, _town_blocked or _town_blocked_by_enemy
 1f29e0	205	game	game/combat_spell_single_target.cpp	21823	?execute@t_town_gate@?%C:\work\game\combat_spell_single_target.cpp3120931090@@UAEXAAVt_combat_creature@@@Z	A	read	slot 8 of t_town_gate: pay_cost, play_sound, then start_animation and fade_out for every living creature of the caster's side
 1f2bf0	1c	game	game/combat_spell_single_target.cpp	67555	combat_spell_single_target#71$init	C	dyninit-init	owner-conf-C
@@ -10983,9 +10983,9 @@ ffe60	412	skipped_std	game/ai_combat_data_cache.cpp	12966	?erase@?$_Tree@V?$t_co
 242a00	11	game	game/dialog_campaign.cpp	66686	dialog_campaign#5$init	C	dyninit-init	owner-conf-C
 242a20	d8	game	game/dialog_campaign.cpp	66687	dialog_campaign#5$ctor	C	dyninit-ctor	owner-conf-C
 242b00	a	game	game/dialog_campaign.cpp	66689	dialog_campaign#5$dtor	C	dyninit-dtor	owner-conf-C
-242b10	11	game	game/dialog_campaign.cpp	66690	k_text_guards_move$init	C	dyninit-init	owner-conf-C
-242b30	d2	game	game/dialog_campaign.cpp	66691	k_text_guards_move$ctor	C	dyninit-ctor	owner-conf-C
-242c10	a	game	game/dialog_campaign.cpp	66693	k_text_guards_move$dtor	C	dyninit-dtor	owner-conf-C
+242b10	11	game	game/dialog_campaign.cpp	66690	dialog_campaign#6$init	C	dyninit-init	owner-conf-C
+242b30	d2	game	game/dialog_campaign.cpp	66691	dialog_campaign#6$ctor	C	dyninit-ctor	owner-conf-C
+242c10	a	game	game/dialog_campaign.cpp	66693	dialog_campaign#6$dtor	C	dyninit-dtor	owner-conf-C
 242c20	11	game	game/dialog_campaign.cpp	66694	k_text_guards_dont_move$init	C	dyninit-init	owner-conf-C
 242c40	d2	game	game/dialog_campaign.cpp	66695	k_text_guards_dont_move$ctor	C	dyninit-ctor	owner-conf-C
 242d20	a	game	game/dialog_campaign.cpp	66697	k_text_guards_dont_move$dtor	C	dyninit-dtor	owner-conf-C
@@ -11912,9 +11912,9 @@ ffe60	412	skipped_std	game/ai_combat_data_cache.cpp	12966	?erase@?$_Tree@V?$t_co
 27efd0	8	unaccounted			??_G?$t_bound_handler_1@Vt_mage_guild_window@@PAVt_button@@@@UAEPAXI@Z$adjustor0x8	A	thunk	adjusts this by 0x8 and jumps to 2fe110
 27efe0	8	unaccounted			??_G?$t_bound_handler_2@Vt_kingdom_overview_window@@PAVt_scrollbar@@H@@UAEPAXI@Z$adjustor0x8	A	thunk	adjusts this by 0x8 and jumps to 2f4de0
 27eff0	15	game	game/dialog_kingdom_trade.cpp	65904	dialog_kingdom_trade#1$init	C	dyninit-init	owner-conf-C
-27f010	11	game	game/dialog_kingdom_trade.cpp	65906	k_kingdom_trade_bitmaps$init	C	dyninit-init	owner-conf-C
-27f030	d8	game	game/dialog_kingdom_trade.cpp	65907	k_kingdom_trade_bitmaps$ctor	C	dyninit-ctor	owner-conf-C
-27f110	a	game	game/dialog_kingdom_trade.cpp	65909	k_kingdom_trade_bitmaps$dtor	C	dyninit-dtor	owner-conf-C
+27f010	11	game	game/dialog_kingdom_trade.cpp	65906	k_kingdom_trade_bitmaps$init	B	dyninit-init	owner-conf-B
+27f030	d8	game	game/dialog_kingdom_trade.cpp	65907	k_kingdom_trade_bitmaps$ctor	B	dyninit-ctor	owner-conf-B
+27f110	a	game	game/dialog_kingdom_trade.cpp	65909	k_kingdom_trade_bitmaps$dtor	B	dyninit-dtor	owner-conf-B
 27f120	11	game	game/dialog_kingdom_trade.cpp	65910	dialog_kingdom_trade#3$init	C	dyninit-init	owner-conf-C
 27f140	d2	game	game/dialog_kingdom_trade.cpp	65911	dialog_kingdom_trade#3$ctor	C	dyninit-ctor	owner-conf-C
 27f220	a	game	game/dialog_kingdom_trade.cpp	65913	dialog_kingdom_trade#3$dtor	C	dyninit-dtor	owner-conf-C
@@ -12263,9 +12263,9 @@ ffe60	412	skipped_std	game/ai_combat_data_cache.cpp	12966	?erase@?$_Tree@V?$t_co
 298060	8	unaccounted			??_G?$t_bound_handler_1@Vt_mage_guild_window@@PAVt_button@@@@UAEPAXI@Z$adjustor0x8	A	thunk	adjusts this by 0x8 and jumps to 2fe110
 298070	8	unaccounted			??_G?$t_bound_handler_2@Vt_kingdom_overview_window@@PAVt_scrollbar@@H@@UAEPAXI@Z$adjustor0x8	A	thunk	adjusts this by 0x8 and jumps to 2f4de0
 298080	b	unaccounted			??_Gt_mini_map_marker_window@@UAEPAXI@Z$adjustor0xc8	A	thunk	adjusts this by 0xc8 and jumps to 295e20
-298090	11	game	game/dialog_tree_of_knowledge.cpp	65605	k_large_material_bitmaps$init	C	dyninit-init	owner-conf-C
-2980b0	d8	game	game/dialog_tree_of_knowledge.cpp	65606	k_large_material_bitmaps$ctor	C	dyninit-ctor	owner-conf-C
-298190	a	game	game/dialog_tree_of_knowledge.cpp	65608	k_large_material_bitmaps$dtor	C	dyninit-dtor	owner-conf-C
+298090	11	game	game/dialog_tree_of_knowledge.cpp	65605	dialog_tree_of_knowledge#1$init	C	dyninit-init	owner-conf-C
+2980b0	d8	game	game/dialog_tree_of_knowledge.cpp	65606	dialog_tree_of_knowledge#1$ctor	C	dyninit-ctor	owner-conf-C
+298190	a	game	game/dialog_tree_of_knowledge.cpp	65608	dialog_tree_of_knowledge#1$dtor	C	dyninit-dtor	owner-conf-C
 2981a0	11	game	game/dialog_tree_of_knowledge.cpp	65609	dialog_tree_of_knowledge#2$init	C	dyninit-init	owner-conf-C
 2981c0	d8	game	game/dialog_tree_of_knowledge.cpp	65610	dialog_tree_of_knowledge#2$ctor	C	dyninit-ctor	owner-conf-C
 2982a0	a	game	game/dialog_tree_of_knowledge.cpp	65612	dialog_tree_of_knowledge#2$dtor	C	dyninit-dtor	owner-conf-C
@@ -13010,9 +13010,9 @@ ffe60	412	skipped_std	game/ai_combat_data_cache.cpp	12966	?erase@?$_Tree@V?$t_co
 2c7500	d2	game	game/hero.cpp	65274	hero#5$ctor	C	dyninit-ctor	owner-conf-C
 2c75e0	a	game	game/hero.cpp	65276	hero#5$dtor	C	dyninit-dtor	owner-conf-C
 2c75f0	5b1	game	game/hero.cpp	26918	?update_class@t_hero@@QAE_N_N@Z	A	read	get_best_class of the skills, sets +0x5e0 and the class ability when the weight is higher, optionally shows the hero_new_class_text dialog
-2c7bb0	11	game	game/hero.cpp	65277	k_max_level_reached$init	C	dyninit-init	owner-conf-C
-2c7bd0	d2	game	game/hero.cpp	65278	k_max_level_reached$ctor	C	dyninit-ctor	owner-conf-C
-2c7cb0	a	game	game/hero.cpp	65280	k_max_level_reached$dtor	C	dyninit-dtor	owner-conf-C
+2c7bb0	11	game	game/hero.cpp	65277	hero#6$init	C	dyninit-init	owner-conf-C
+2c7bd0	d2	game	game/hero.cpp	65278	hero#6$ctor	C	dyninit-ctor	owner-conf-C
+2c7cb0	a	game	game/hero.cpp	65280	hero#6$dtor	C	dyninit-dtor	owner-conf-C
 2c7cc0	11	game	game/hero.cpp	65281	k_max_level_reached_title$init	C	dyninit-init	owner-conf-C
 2c7ce0	d2	game	game/hero.cpp	65282	k_max_level_reached_title$ctor	C	dyninit-ctor	owner-conf-C
 2c7dc0	a	game	game/hero.cpp	65284	k_max_level_reached_title$dtor	C	dyninit-dtor	owner-conf-C
@@ -13641,15 +13641,15 @@ ffe60	412	skipped_std	game/ai_combat_data_cache.cpp	12966	?erase@?$_Tree@V?$t_co
 2eaa50	11	game	game/kingdom_overview_window.cpp	64867	k_kingdom_overview_layout_bitmaps$init	B	dyninit-init	owner-conf-B
 2eaa70	d8	game	game/kingdom_overview_window.cpp	64868	k_kingdom_overview_layout_bitmaps$ctor	B	dyninit-ctor	owner-conf-B
 2eab50	a	game	game/kingdom_overview_window.cpp	64870	k_kingdom_overview_layout_bitmaps$dtor	B	dyninit-dtor	owner-conf-B
-2eab60	11	game	game/kingdom_overview_window.cpp	64871	k_kingdom_overview_army_list_bitmaps$init	B	dyninit-init	owner-conf-B
-2eab80	d8	game	game/kingdom_overview_window.cpp	64872	k_kingdom_overview_army_list_bitmaps$ctor	B	dyninit-ctor	owner-conf-B
-2eac60	a	game	game/kingdom_overview_window.cpp	64874	k_kingdom_overview_army_list_bitmaps$dtor	B	dyninit-dtor	owner-conf-B
-2eac70	11	game	game/kingdom_overview_window.cpp	64875	k_kingdom_overview_hero_list_bitmaps$init	B	dyninit-init	owner-conf-B
-2eac90	d8	game	game/kingdom_overview_window.cpp	64876	k_kingdom_overview_hero_list_bitmaps$ctor	B	dyninit-ctor	owner-conf-B
-2ead70	a	game	game/kingdom_overview_window.cpp	64878	k_kingdom_overview_hero_list_bitmaps$dtor	B	dyninit-dtor	owner-conf-B
-2ead80	11	game	game/kingdom_overview_window.cpp	64879	k_kingdom_overview_town_list_bitmaps$init	B	dyninit-init	owner-conf-B
-2eada0	d8	game	game/kingdom_overview_window.cpp	64880	k_kingdom_overview_town_list_bitmaps$ctor	B	dyninit-ctor	owner-conf-B
-2eae80	a	game	game/kingdom_overview_window.cpp	64882	k_kingdom_overview_town_list_bitmaps$dtor	B	dyninit-dtor	owner-conf-B
+2eab60	11	game	game/kingdom_overview_window.cpp	64871	kingdom_overview_window#4$init	C	dyninit-init	owner-conf-C
+2eab80	d8	game	game/kingdom_overview_window.cpp	64872	kingdom_overview_window#4$ctor	C	dyninit-ctor	owner-conf-C
+2eac60	a	game	game/kingdom_overview_window.cpp	64874	kingdom_overview_window#4$dtor	C	dyninit-dtor	owner-conf-C
+2eac70	11	game	game/kingdom_overview_window.cpp	64875	kingdom_overview_window#5$init	C	dyninit-init	owner-conf-C
+2eac90	d8	game	game/kingdom_overview_window.cpp	64876	kingdom_overview_window#5$ctor	C	dyninit-ctor	owner-conf-C
+2ead70	a	game	game/kingdom_overview_window.cpp	64878	kingdom_overview_window#5$dtor	C	dyninit-dtor	owner-conf-C
+2ead80	11	game	game/kingdom_overview_window.cpp	64879	kingdom_overview_window#6$init	C	dyninit-init	owner-conf-C
+2eada0	d8	game	game/kingdom_overview_window.cpp	64880	kingdom_overview_window#6$ctor	C	dyninit-ctor	owner-conf-C
+2eae80	a	game	game/kingdom_overview_window.cpp	64882	kingdom_overview_window#6$dtor	C	dyninit-dtor	owner-conf-C
 2eae90	11	game	game/kingdom_overview_window.cpp	64883	kingdom_overview_window#7$init	C	dyninit-init	owner-conf-C
 2eaeb0	d2	game	game/kingdom_overview_window.cpp	64884	kingdom_overview_window#7$ctor	C	dyninit-ctor	owner-conf-C
 2eaf90	a	game	game/kingdom_overview_window.cpp	64886	kingdom_overview_window#7$dtor	C	dyninit-dtor	owner-conf-C
@@ -13871,9 +13871,9 @@ ffe60	412	skipped_std	game/ai_combat_data_cache.cpp	12966	?erase@?$_Tree@V?$t_co
 2f8770	a	game	game/mage_guild_window.cpp	64735	mage_guild_window#1$dtor	C	dyninit-dtor	owner-conf-C
 2f8780	16	game	game/mage_guild_window.cpp	64736	mage_guild_window#2$init	C	dyninit-init	owner-conf-C
 2f87a0	a	game	game/mage_guild_window.cpp	64739	mage_guild_window#2$dtor	C	dyninit-dtor	owner-conf-C
-2f87b0	11	game	game/mage_guild_window.cpp	64740	k_frame_bitmaps$init	C	dyninit-init	owner-conf-C
-2f87d0	d8	game	game/mage_guild_window.cpp	64741	k_frame_bitmaps$ctor	C	dyninit-ctor	owner-conf-C
-2f88b0	a	game	game/mage_guild_window.cpp	64743	k_frame_bitmaps$dtor	C	dyninit-dtor	owner-conf-C
+2f87b0	11	game	game/mage_guild_window.cpp	64740	mage_guild_window#3$init	C	dyninit-init	owner-conf-C
+2f87d0	d8	game	game/mage_guild_window.cpp	64741	mage_guild_window#3$ctor	C	dyninit-ctor	owner-conf-C
+2f88b0	a	game	game/mage_guild_window.cpp	64743	mage_guild_window#3$dtor	C	dyninit-dtor	owner-conf-C
 2f88c0	11	game	game/mage_guild_window.cpp	64744	mage_guild_window#4$init	C	dyninit-init	owner-conf-C
 2f88e0	d8	game	game/mage_guild_window.cpp	64745	mage_guild_window#4$ctor	C	dyninit-ctor	owner-conf-C
 2f89c0	a	game	game/mage_guild_window.cpp	64747	mage_guild_window#4$dtor	C	dyninit-dtor	owner-conf-C
@@ -15019,11 +15019,11 @@ ffe60	412	skipped_std	game/ai_combat_data_cache.cpp	12966	?erase@?$_Tree@V?$t_co
 3345b0	a	game	game/missile_type.cpp	64242	_$E17	B	anchor	exit routine
 3345c0	ae	game	game/missile_type.cpp	30324	?is_parabolic@@YA_NW4t_missile_type@@@Z	A	read	fills a bool table at a0901c once with true for the types 1, 2, 4, 8, 0x10 to 0x14 and returns the byte for the missile type in ECX; called by launch_missile
 334670	20	game	game/missile_type.cpp	64243	missile_type$tinit	B	dyninit-tinit	owner-conf-B
-3346b0	d8	game	game/morale_icon_window.cpp	64220	k_morale_icons_34$ctor	C	dyninit-ctor	owner-conf-C
-334790	a	game	game/morale_icon_window.cpp	64222	k_morale_icons_34$dtor	C	dyninit-dtor	owner-conf-C
-3347a0	11	game	game/morale_icon_window.cpp	64223	k_morale_icons_44$init	C	dyninit-init	owner-conf-C
-3347c0	d8	game	game/morale_icon_window.cpp	64224	k_morale_icons_44$ctor	C	dyninit-ctor	owner-conf-C
-3348a0	a	game	game/morale_icon_window.cpp	64226	k_morale_icons_44$dtor	C	dyninit-dtor	owner-conf-C
+3346b0	d8	game	game/morale_icon_window.cpp	64220	k_morale_icons_44$ctor	B	dyninit-ctor	owner-conf-B
+334790	a	game	game/morale_icon_window.cpp	64222	k_morale_icons_44$dtor	B	dyninit-dtor	owner-conf-B
+3347a0	11	game	game/morale_icon_window.cpp	64223	k_morale_icons_34$init	B	dyninit-init	owner-conf-B
+3347c0	d8	game	game/morale_icon_window.cpp	64224	k_morale_icons_34$ctor	B	dyninit-ctor	owner-conf-B
+3348a0	a	game	game/morale_icon_window.cpp	64226	k_morale_icons_34$dtor	B	dyninit-dtor	owner-conf-B
 3348b0	11	game	game/morale_icon_window.cpp	64227	morale_icon_window#3$init	C	dyninit-init	owner-conf-C
 3348d0	d2	game	game/morale_icon_window.cpp	64228	morale_icon_window#3$ctor	C	dyninit-ctor	owner-conf-C
 3349b0	a	game	game/morale_icon_window.cpp	64230	morale_icon_window#3$dtor	C	dyninit-dtor	owner-conf-C
@@ -15183,9 +15183,9 @@ ffe60	412	skipped_std	game/ai_combat_data_cache.cpp	12966	?erase@?$_Tree@V?$t_co
 33b510	d2	game	game/new_map_dialog.cpp	64101	k_text_parent_folder$ctor	B	dyninit-ctor	owner-conf-B
 33b5f0	a	game	game/new_map_dialog.cpp	64103	k_text_parent_folder$dtor	B	dyninit-dtor	owner-conf-B
 33b600	858	game	game/new_map_dialog.cpp	30531	?set@t_new_map_item@@QAEXABVt_new_map_file_info@@@Z	A	read	fills the item's text windows from the file info: folder name in brackets when there is no header, else name, counts and icons of the map header
-33be60	11	game	game/new_map_dialog.cpp	64104	k_text_cancel$init	C	dyninit-init	owner-conf-C
-33be80	d2	game	game/new_map_dialog.cpp	64105	k_text_cancel$ctor	C	dyninit-ctor	owner-conf-C
-33bf60	a	game	game/new_map_dialog.cpp	64107	k_text_cancel$dtor	C	dyninit-dtor	owner-conf-C
+33be60	11	game	game/new_map_dialog.cpp	64104	new_map_dialog#6$init	C	dyninit-init	owner-conf-C
+33be80	d2	game	game/new_map_dialog.cpp	64105	new_map_dialog#6$ctor	C	dyninit-ctor	owner-conf-C
+33bf60	a	game	game/new_map_dialog.cpp	64107	new_map_dialog#6$dtor	C	dyninit-dtor	owner-conf-C
 33bf70	11	game	game/new_map_dialog.cpp	64108	k_text_next$init	B	dyninit-init	owner-conf-B
 33bf90	d2	game	game/new_map_dialog.cpp	64109	k_text_next$ctor	B	dyninit-ctor	owner-conf-B
 33c070	a	game	game/new_map_dialog.cpp	64111	k_text_next$dtor	B	dyninit-dtor	owner-conf-B
@@ -15195,9 +15195,9 @@ ffe60	412	skipped_std	game/ai_combat_data_cache.cpp	12966	?erase@?$_Tree@V?$t_co
 33c190	11	game	game/new_map_dialog.cpp	64116	new_map_dialog#9$init	C	dyninit-init	owner-conf-C
 33c1b0	d2	game	game/new_map_dialog.cpp	64117	new_map_dialog#9$ctor	C	dyninit-ctor	owner-conf-C
 33c290	a	game	game/new_map_dialog.cpp	64119	new_map_dialog#9$dtor	C	dyninit-dtor	owner-conf-C
-33c2a0	11	game	game/new_map_dialog.cpp	64120	k_text_cancel_help$init	C	dyninit-init	owner-conf-C
-33c2c0	d2	game	game/new_map_dialog.cpp	64121	k_text_cancel_help$ctor	C	dyninit-ctor	owner-conf-C
-33c3a0	a	game	game/new_map_dialog.cpp	64123	k_text_cancel_help$dtor	C	dyninit-dtor	owner-conf-C
+33c2a0	11	game	game/new_map_dialog.cpp	64120	new_map_dialog#10$init	C	dyninit-init	owner-conf-C
+33c2c0	d2	game	game/new_map_dialog.cpp	64121	new_map_dialog#10$ctor	C	dyninit-ctor	owner-conf-C
+33c3a0	a	game	game/new_map_dialog.cpp	64123	new_map_dialog#10$dtor	C	dyninit-dtor	owner-conf-C
 33c3b0	895	game	game/new_map_dialog.cpp	30534	??0t_new_map_dialog@@QAE@PAVt_window@@_N@Z	A	read	"t_window base, stores vftable t_new_map_dialog, loads ""file_open"" layers, creates the buttons, calls create_controls and init"
 33cc50	1e	game	game/new_map_dialog.cpp	30565	??_Et_new_map_dialog@@UAEPAXI@Z	B	anchor	virtual
 33cc70	310	game	game/new_map_dialog.cpp	30566	??1t_new_map_dialog@@UAE@XZ	A	read	called by the deleting destructor 33cc50: destroys the item vector at +0x14c, the file vector at +0x120 and the remaining windows down to ~t_window
@@ -15323,9 +15323,9 @@ ffe60	412	skipped_std	game/ai_combat_data_cache.cpp	12966	?erase@?$_Tree@V?$t_co
 348010	11	game	game/new_map_options_dialog.cpp	63960	new_map_options_dialog#2$init	C	dyninit-init	owner-conf-C
 348030	d8	game	game/new_map_options_dialog.cpp	63961	new_map_options_dialog#2$ctor	C	dyninit-ctor	owner-conf-C
 348110	a	game	game/new_map_options_dialog.cpp	63963	new_map_options_dialog#2$dtor	C	dyninit-dtor	owner-conf-C
-348120	11	game	game/new_map_options_dialog.cpp	63964	k_text_back_button$init	C	dyninit-init	owner-conf-C
-348140	d2	game	game/new_map_options_dialog.cpp	63965	k_text_back_button$ctor	C	dyninit-ctor	owner-conf-C
-348220	a	game	game/new_map_options_dialog.cpp	63967	k_text_back_button$dtor	C	dyninit-dtor	owner-conf-C
+348120	11	game	game/new_map_options_dialog.cpp	63964	new_map_options_dialog#3$init	C	dyninit-init	owner-conf-C
+348140	d2	game	game/new_map_options_dialog.cpp	63965	new_map_options_dialog#3$ctor	C	dyninit-ctor	owner-conf-C
+348220	a	game	game/new_map_options_dialog.cpp	63967	new_map_options_dialog#3$dtor	C	dyninit-dtor	owner-conf-C
 348230	11	game	game/new_map_options_dialog.cpp	63968	new_map_options_dialog#4$init	C	dyninit-init	owner-conf-C
 348250	d2	game	game/new_map_options_dialog.cpp	63969	new_map_options_dialog#4$ctor	C	dyninit-ctor	owner-conf-C
 348330	a	game	game/new_map_options_dialog.cpp	63971	new_map_options_dialog#4$dtor	C	dyninit-dtor	owner-conf-C
@@ -15367,9 +15367,9 @@ ffe60	412	skipped_std	game/ai_combat_data_cache.cpp	12966	?erase@?$_Tree@V?$t_co
 348fd0	11	game	game/new_map_options_dialog.cpp	64020	new_map_options_dialog#17$init	C	dyninit-init	owner-conf-C
 348ff0	d8	game	game/new_map_options_dialog.cpp	64021	new_map_options_dialog#17$ctor	C	dyninit-ctor	owner-conf-C
 3490d0	a	game	game/new_map_options_dialog.cpp	64023	new_map_options_dialog#17$dtor	C	dyninit-dtor	owner-conf-C
-3490e0	11	game	game/new_map_options_dialog.cpp	64024	k_text_computer_player$init	C	dyninit-init	owner-conf-C
-349100	d2	game	game/new_map_options_dialog.cpp	64025	k_text_computer_player$ctor	C	dyninit-ctor	owner-conf-C
-3491e0	a	game	game/new_map_options_dialog.cpp	64027	k_text_computer_player$dtor	C	dyninit-dtor	owner-conf-C
+3490e0	11	game	game/new_map_options_dialog.cpp	64024	new_map_options_dialog#18$init	C	dyninit-init	owner-conf-C
+349100	d2	game	game/new_map_options_dialog.cpp	64025	new_map_options_dialog#18$ctor	C	dyninit-ctor	owner-conf-C
+3491e0	a	game	game/new_map_options_dialog.cpp	64027	new_map_options_dialog#18$dtor	C	dyninit-dtor	owner-conf-C
 3491f0	11	game	game/new_map_options_dialog.cpp	64028	k_text_begin$init	B	dyninit-init	owner-conf-B
 349210	d2	game	game/new_map_options_dialog.cpp	64029	k_text_begin$ctor	B	dyninit-ctor	owner-conf-B
 3492f0	a	game	game/new_map_options_dialog.cpp	64031	k_text_begin$dtor	B	dyninit-dtor	owner-conf-B
@@ -15388,9 +15388,9 @@ ffe60	412	skipped_std	game/ai_combat_data_cache.cpp	12966	?erase@?$_Tree@V?$t_co
 34a7b0	d2	game	game/new_map_options_dialog.cpp	64037	new_map_options_dialog#21$ctor	C	dyninit-ctor	owner-conf-C
 34a890	a	game	game/new_map_options_dialog.cpp	64039	new_map_options_dialog#21$dtor	C	dyninit-dtor	owner-conf-C
 34a8a0	261	game	game/new_map_options_dialog.cpp	30811	?set_alignment@t_new_map_options_dialog@@AAEXHW4t_town_type@@@Z	A	read	"stores the town type at setup +0x18, shows frame ""random"" or the alignment keyword and sets the help text to the alignment name"
-34ab10	11	game	game/new_map_options_dialog.cpp	64040	k_difficulty_help$init	C	dyninit-init	owner-conf-C
-34ab30	2ad	game	game/new_map_options_dialog.cpp	64041	k_difficulty_help$ctor	C	dyninit-ctor	owner-conf-C
-34ade0	14	game	game/new_map_options_dialog.cpp	64043	k_difficulty_help$dtor	C	dyninit-dtor	owner-conf-C
+34ab10	11	game	game/new_map_options_dialog.cpp	64040	new_map_options_dialog#22$init	C	dyninit-init	owner-conf-C
+34ab30	2ad	game	game/new_map_options_dialog.cpp	64041	new_map_options_dialog#22$ctor	C	dyninit-ctor	owner-conf-C
+34ade0	14	game	game/new_map_options_dialog.cpp	64043	new_map_options_dialog#22$dtor	C	dyninit-dtor	owner-conf-C
 34ae00	11	game	game/new_map_options_dialog.cpp	64044	new_map_options_dialog#23$init	C	dyninit-init	owner-conf-C
 34ae20	2ad	game	game/new_map_options_dialog.cpp	64045	new_map_options_dialog#23$ctor	C	dyninit-ctor	owner-conf-C
 34b0d0	14	game	game/new_map_options_dialog.cpp	64047	new_map_options_dialog#23$dtor	C	dyninit-dtor	owner-conf-C
@@ -18788,51 +18788,51 @@ ffe60	412	skipped_std	game/ai_combat_data_cache.cpp	12966	?erase@?$_Tree@V?$t_co
 3ec1b0	212	game	game/standard_campaign_id.cpp	38330	?get_standard_campaign_id@@YA?AW4t_standard_campaign_id@@ABV?$basic_string@DU?$char_traits@D@std@@V?$allocator@D@2@@std@@@Z	A	read	compares the string with each of the seven campaign keywords (get_keyword inlined) and returns the index or -1
 3ec3d0	20	game	game/standard_campaign_id.cpp	62451	standard_campaign_id$tinit	B	dyninit-tinit	owner-conf-B
 3ec480	45	game	game/standard_fonts.cpp	62387	standard_fonts#1$dtor	C	dyninit-dtor	owner-conf-C
-3ec4d0	11	game	game/standard_fonts.cpp	62388	g_font_22$init	C	dyninit-init	owner-conf-C
-3ec4f0	122	game	game/standard_fonts.cpp	62389	g_font_22$ctor	C	dyninit-ctor	owner-conf-C
-3ec620	a	game	game/standard_fonts.cpp	62391	g_font_22$dtor	C	dyninit-dtor	owner-conf-C
-3ec630	11	game	game/standard_fonts.cpp	62392	g_font_16$init	C	dyninit-init	owner-conf-C
-3ec650	122	game	game/standard_fonts.cpp	62393	g_font_16$ctor	C	dyninit-ctor	owner-conf-C
-3ec780	a	game	game/standard_fonts.cpp	62395	g_font_16$dtor	C	dyninit-dtor	owner-conf-C
-3ec790	11	game	game/standard_fonts.cpp	62396	g_font_30$init	C	dyninit-init	owner-conf-C
-3ec7b0	e1	game	game/standard_fonts.cpp	62397	g_font_30$ctor	C	dyninit-ctor	owner-conf-C
-3ec8a0	a	game	game/standard_fonts.cpp	62399	g_font_30$dtor	C	dyninit-dtor	owner-conf-C
-3ec8b0	11	game	game/standard_fonts.cpp	62400	g_font_24$init	C	dyninit-init	owner-conf-C
-3ec8d0	e1	game	game/standard_fonts.cpp	62401	g_font_24$ctor	C	dyninit-ctor	owner-conf-C
-3ec9c0	a	game	game/standard_fonts.cpp	62403	g_font_24$dtor	C	dyninit-dtor	owner-conf-C
-3ec9d0	11	game	game/standard_fonts.cpp	62404	g_font_18$init	C	dyninit-init	owner-conf-C
-3ec9f0	e1	game	game/standard_fonts.cpp	62405	g_font_18$ctor	C	dyninit-ctor	owner-conf-C
-3ecae0	a	game	game/standard_fonts.cpp	62407	g_font_18$dtor	C	dyninit-dtor	owner-conf-C
-3ecaf0	11	game	game/standard_fonts.cpp	62408	g_font_32$init	C	dyninit-init	owner-conf-C
-3ecb10	e1	game	game/standard_fonts.cpp	62409	g_font_32$ctor	C	dyninit-ctor	owner-conf-C
-3ecc00	a	game	game/standard_fonts.cpp	62411	g_font_32$dtor	C	dyninit-dtor	owner-conf-C
-3ecc10	11	game	game/standard_fonts.cpp	62412	g_font_26$init	C	dyninit-init	owner-conf-C
-3ecc30	e1	game	game/standard_fonts.cpp	62413	g_font_26$ctor	C	dyninit-ctor	owner-conf-C
-3ecd20	a	game	game/standard_fonts.cpp	62415	g_font_26$dtor	C	dyninit-dtor	owner-conf-C
-3ecd30	11	game	game/standard_fonts.cpp	62416	g_font_34$init	C	dyninit-init	owner-conf-C
-3ecd50	e1	game	game/standard_fonts.cpp	62417	g_font_34$ctor	C	dyninit-ctor	owner-conf-C
-3ece40	a	game	game/standard_fonts.cpp	62419	g_font_34$dtor	C	dyninit-dtor	owner-conf-C
-3ece50	11	game	game/standard_fonts.cpp	62420	g_font_28$init	C	dyninit-init	owner-conf-C
-3ece70	e1	game	game/standard_fonts.cpp	62421	g_font_28$ctor	C	dyninit-ctor	owner-conf-C
-3ecf60	a	game	game/standard_fonts.cpp	62423	g_font_28$dtor	C	dyninit-dtor	owner-conf-C
-3ecf70	11	game	game/standard_fonts.cpp	62424	g_font_11$init	C	dyninit-init	owner-conf-C
-3ecf90	e1	game	game/standard_fonts.cpp	62425	g_font_11$ctor	C	dyninit-ctor	owner-conf-C
-3ed080	a	game	game/standard_fonts.cpp	62427	g_font_11$dtor	C	dyninit-dtor	owner-conf-C
-3ed090	11	game	game/standard_fonts.cpp	62428	g_font_12$init	C	dyninit-init	owner-conf-C
-3ed0b0	e1	game	game/standard_fonts.cpp	62429	g_font_12$ctor	C	dyninit-ctor	owner-conf-C
-3ed1a0	a	game	game/standard_fonts.cpp	62431	g_font_12$dtor	C	dyninit-dtor	owner-conf-C
-3ed1b0	11	game	game/standard_fonts.cpp	62432	g_font_20$init	C	dyninit-init	owner-conf-C
-3ed1d0	e1	game	game/standard_fonts.cpp	62433	g_font_20$ctor	C	dyninit-ctor	owner-conf-C
-3ed2c0	a	game	game/standard_fonts.cpp	62435	g_font_20$dtor	C	dyninit-dtor	owner-conf-C
-3ed2d0	11	game	game/standard_fonts.cpp	62436	g_font_14$init	C	dyninit-init	owner-conf-C
-3ed2f0	e1	game	game/standard_fonts.cpp	62437	g_font_14$ctor	C	dyninit-ctor	owner-conf-C
-3ed3e0	a	game	game/standard_fonts.cpp	62439	g_font_14$dtor	C	dyninit-dtor	owner-conf-C
-3ed3f0	11	game	game/standard_fonts.cpp	62440	g_font_36$init	C	dyninit-init	owner-conf-C
-3ed410	e1	game	game/standard_fonts.cpp	62441	g_font_36$ctor	C	dyninit-ctor	owner-conf-C
-3ed500	a	game	game/standard_fonts.cpp	62443	g_font_36$dtor	C	dyninit-dtor	owner-conf-C
-3ed510	11	game	game/standard_fonts.cpp	62444	g_font_9$init	C	dyninit-init	owner-conf-C
-3ed530	e1	game	game/standard_fonts.cpp	62445	g_font_9$ctor	C	dyninit-ctor	owner-conf-C
-3ed620	a	game	game/standard_fonts.cpp	62447	g_font_9$dtor	C	dyninit-dtor	owner-conf-C
+3ec4d0	11	game	game/standard_fonts.cpp	62388	standard_fonts#2$init	C	dyninit-init	owner-conf-C
+3ec4f0	122	game	game/standard_fonts.cpp	62389	standard_fonts#2$ctor	C	dyninit-ctor	owner-conf-C
+3ec620	a	game	game/standard_fonts.cpp	62391	standard_fonts#2$dtor	C	dyninit-dtor	owner-conf-C
+3ec630	11	game	game/standard_fonts.cpp	62392	standard_fonts#3$init	C	dyninit-init	owner-conf-C
+3ec650	122	game	game/standard_fonts.cpp	62393	standard_fonts#3$ctor	C	dyninit-ctor	owner-conf-C
+3ec780	a	game	game/standard_fonts.cpp	62395	standard_fonts#3$dtor	C	dyninit-dtor	owner-conf-C
+3ec790	11	game	game/standard_fonts.cpp	62396	standard_fonts#4$init	C	dyninit-init	owner-conf-C
+3ec7b0	e1	game	game/standard_fonts.cpp	62397	standard_fonts#4$ctor	C	dyninit-ctor	owner-conf-C
+3ec8a0	a	game	game/standard_fonts.cpp	62399	standard_fonts#4$dtor	C	dyninit-dtor	owner-conf-C
+3ec8b0	11	game	game/standard_fonts.cpp	62400	standard_fonts#5$init	C	dyninit-init	owner-conf-C
+3ec8d0	e1	game	game/standard_fonts.cpp	62401	standard_fonts#5$ctor	C	dyninit-ctor	owner-conf-C
+3ec9c0	a	game	game/standard_fonts.cpp	62403	standard_fonts#5$dtor	C	dyninit-dtor	owner-conf-C
+3ec9d0	11	game	game/standard_fonts.cpp	62404	g_font_16$init	B	dyninit-init	owner-conf-B
+3ec9f0	e1	game	game/standard_fonts.cpp	62405	g_font_16$ctor	B	dyninit-ctor	owner-conf-B
+3ecae0	a	game	game/standard_fonts.cpp	62407	g_font_16$dtor	B	dyninit-dtor	owner-conf-B
+3ecaf0	11	game	game/standard_fonts.cpp	62408	g_font_18$init	B	dyninit-init	owner-conf-B
+3ecb10	e1	game	game/standard_fonts.cpp	62409	g_font_18$ctor	B	dyninit-ctor	owner-conf-B
+3ecc00	a	game	game/standard_fonts.cpp	62411	g_font_18$dtor	B	dyninit-dtor	owner-conf-B
+3ecc10	11	game	game/standard_fonts.cpp	62412	g_font_20$init	B	dyninit-init	owner-conf-B
+3ecc30	e1	game	game/standard_fonts.cpp	62413	g_font_20$ctor	B	dyninit-ctor	owner-conf-B
+3ecd20	a	game	game/standard_fonts.cpp	62415	g_font_20$dtor	B	dyninit-dtor	owner-conf-B
+3ecd30	11	game	game/standard_fonts.cpp	62416	g_font_22$init	B	dyninit-init	owner-conf-B
+3ecd50	e1	game	game/standard_fonts.cpp	62417	g_font_22$ctor	B	dyninit-ctor	owner-conf-B
+3ece40	a	game	game/standard_fonts.cpp	62419	g_font_22$dtor	B	dyninit-dtor	owner-conf-B
+3ece50	11	game	game/standard_fonts.cpp	62420	g_font_24$init	B	dyninit-init	owner-conf-B
+3ece70	e1	game	game/standard_fonts.cpp	62421	g_font_24$ctor	B	dyninit-ctor	owner-conf-B
+3ecf60	a	game	game/standard_fonts.cpp	62423	g_font_24$dtor	B	dyninit-dtor	owner-conf-B
+3ecf70	11	game	game/standard_fonts.cpp	62424	g_font_26$init	B	dyninit-init	owner-conf-B
+3ecf90	e1	game	game/standard_fonts.cpp	62425	g_font_26$ctor	B	dyninit-ctor	owner-conf-B
+3ed080	a	game	game/standard_fonts.cpp	62427	g_font_26$dtor	B	dyninit-dtor	owner-conf-B
+3ed090	11	game	game/standard_fonts.cpp	62428	g_font_28$init	B	dyninit-init	owner-conf-B
+3ed0b0	e1	game	game/standard_fonts.cpp	62429	g_font_28$ctor	B	dyninit-ctor	owner-conf-B
+3ed1a0	a	game	game/standard_fonts.cpp	62431	g_font_28$dtor	B	dyninit-dtor	owner-conf-B
+3ed1b0	11	game	game/standard_fonts.cpp	62432	g_font_30$init	B	dyninit-init	owner-conf-B
+3ed1d0	e1	game	game/standard_fonts.cpp	62433	g_font_30$ctor	B	dyninit-ctor	owner-conf-B
+3ed2c0	a	game	game/standard_fonts.cpp	62435	g_font_30$dtor	B	dyninit-dtor	owner-conf-B
+3ed2d0	11	game	game/standard_fonts.cpp	62436	g_font_32$init	B	dyninit-init	owner-conf-B
+3ed2f0	e1	game	game/standard_fonts.cpp	62437	g_font_32$ctor	B	dyninit-ctor	owner-conf-B
+3ed3e0	a	game	game/standard_fonts.cpp	62439	g_font_32$dtor	B	dyninit-dtor	owner-conf-B
+3ed3f0	11	game	game/standard_fonts.cpp	62440	g_font_34$init	B	dyninit-init	owner-conf-B
+3ed410	e1	game	game/standard_fonts.cpp	62441	g_font_34$ctor	B	dyninit-ctor	owner-conf-B
+3ed500	a	game	game/standard_fonts.cpp	62443	g_font_34$dtor	B	dyninit-dtor	owner-conf-B
+3ed510	11	game	game/standard_fonts.cpp	62444	g_font_36$init	B	dyninit-init	owner-conf-B
+3ed530	e1	game	game/standard_fonts.cpp	62445	g_font_36$ctor	B	dyninit-ctor	owner-conf-B
+3ed620	a	game	game/standard_fonts.cpp	62447	g_font_36$dtor	B	dyninit-dtor	owner-conf-B
 3ed630	60	game	game/standard_fonts.cpp	38332	?get_font@@YA?AV?$t_cached_ptr@Vt_font@@@@H@Z	A	read	binary search of a 14 entry table of font sizes for the int, steps back if the found size is larger, returns that font from its cache
 3ed6d0	29	game	game/stationary_adventure_object.cpp	38342	?get_name@t_stationary_adventure_object@@UBE?AV?$basic_string@DU?$char_traits@D@std@@V?$allocator@D@2@@std@@XZ	B	anchor	virtual
 3ed700	c	game	game/stationary_adventure_object.cpp	38343	?get_type@t_stationary_adventure_object@@QBEABVt_qualified_adv_object_type@@XZ	A	read	"returns the address +0x48 of the type inside the model; get_text gives it to get_string with ""name"", is_ramp tests the same field"
@@ -19715,12 +19715,12 @@ ffe60	412	skipped_std	game/ai_combat_data_cache.cpp	12966	?erase@?$_Tree@V?$t_co
 418ff0	11	game	game/town_list_window.cpp	61671	g_small_town_list_bitmaps$init	B	dyninit-init	owner-conf-B
 419010	d8	game	game/town_list_window.cpp	61672	g_small_town_list_bitmaps$ctor	B	dyninit-ctor	owner-conf-B
 4190f0	a	game	game/town_list_window.cpp	61674	g_small_town_list_bitmaps$dtor	B	dyninit-dtor	owner-conf-B
-419100	11	game	game/town_list_window.cpp	61675	g_town_marker$init	C	dyninit-init	owner-conf-C
-419120	138	game	game/town_list_window.cpp	61676	g_town_marker$ctor	C	dyninit-ctor	owner-conf-C
-419260	a	game	game/town_list_window.cpp	61678	g_town_marker$dtor	C	dyninit-dtor	owner-conf-C
-419270	11	game	game/town_list_window.cpp	61679	g_town_list_bitmaps$init	C	dyninit-init	owner-conf-C
-419290	d8	game	game/town_list_window.cpp	61680	g_town_list_bitmaps$ctor	C	dyninit-ctor	owner-conf-C
-419370	a	game	game/town_list_window.cpp	61682	g_town_list_bitmaps$dtor	C	dyninit-dtor	owner-conf-C
+419100	11	game	game/town_list_window.cpp	61675	town_list_window#3$init	C	dyninit-init	owner-conf-C
+419120	138	game	game/town_list_window.cpp	61676	town_list_window#3$ctor	C	dyninit-ctor	owner-conf-C
+419260	a	game	game/town_list_window.cpp	61678	town_list_window#3$dtor	C	dyninit-dtor	owner-conf-C
+419270	11	game	game/town_list_window.cpp	61679	g_town_list_bitmaps$init	B	dyninit-init	owner-conf-B
+419290	d8	game	game/town_list_window.cpp	61680	g_town_list_bitmaps$ctor	B	dyninit-ctor	owner-conf-B
+419370	a	game	game/town_list_window.cpp	61682	g_town_list_bitmaps$dtor	B	dyninit-dtor	owner-conf-B
 419380	11	game	game/town_list_window.cpp	61683	town_list_window#5$init	C	dyninit-init	owner-conf-C
 4193a0	138	game	game/town_list_window.cpp	61684	town_list_window#5$ctor	C	dyninit-ctor	owner-conf-C
 4194e0	a	game	game/town_list_window.cpp	61686	town_list_window#5$dtor	C	dyninit-dtor	owner-conf-C
@@ -19822,15 +19822,15 @@ ffe60	412	skipped_std	game/ai_combat_data_cache.cpp	12966	?erase@?$_Tree@V?$t_co
 41fc40	11	game	game/town_window.cpp	61375	k_buy_building_not_owner$init	B	dyninit-init	owner-conf-B
 41fc60	d2	game	game/town_window.cpp	61376	k_buy_building_not_owner$ctor	B	dyninit-ctor	owner-conf-B
 41fd40	a	game	game/town_window.cpp	61378	k_buy_building_not_owner$dtor	B	dyninit-dtor	owner-conf-B
-41fd50	11	game	game/town_window.cpp	61379	g_interface_1024$init	C	dyninit-init	owner-conf-C
-41fd70	d8	game	game/town_window.cpp	61380	g_interface_1024$ctor	C	dyninit-ctor	owner-conf-C
-41fe50	a	game	game/town_window.cpp	61382	g_interface_1024$dtor	C	dyninit-dtor	owner-conf-C
-41fe60	11	game	game/town_window.cpp	61383	g_interface_1280$init	C	dyninit-init	owner-conf-C
-41fe80	d8	game	game/town_window.cpp	61384	g_interface_1280$ctor	C	dyninit-ctor	owner-conf-C
-41ff60	a	game	game/town_window.cpp	61386	g_interface_1280$dtor	C	dyninit-dtor	owner-conf-C
-41ff70	11	game	game/town_window.cpp	61387	g_interface_800$init	C	dyninit-init	owner-conf-C
-41ff90	d8	game	game/town_window.cpp	61388	g_interface_800$ctor	C	dyninit-ctor	owner-conf-C
-420070	a	game	game/town_window.cpp	61390	g_interface_800$dtor	C	dyninit-dtor	owner-conf-C
+41fd50	11	game	game/town_window.cpp	61379	g_interface_800$init	C	dyninit-init	owner-conf-C
+41fd70	d8	game	game/town_window.cpp	61380	g_interface_800$ctor	C	dyninit-ctor	owner-conf-C
+41fe50	a	game	game/town_window.cpp	61382	g_interface_800$dtor	C	dyninit-dtor	owner-conf-C
+41fe60	11	game	game/town_window.cpp	61383	g_interface_1024$init	C	dyninit-init	owner-conf-C
+41fe80	d8	game	game/town_window.cpp	61384	g_interface_1024$ctor	C	dyninit-ctor	owner-conf-C
+41ff60	a	game	game/town_window.cpp	61386	g_interface_1024$dtor	C	dyninit-dtor	owner-conf-C
+41ff70	11	game	game/town_window.cpp	61387	g_interface_1280$init	C	dyninit-init	owner-conf-C
+41ff90	d8	game	game/town_window.cpp	61388	g_interface_1280$ctor	C	dyninit-ctor	owner-conf-C
+420070	a	game	game/town_window.cpp	61390	g_interface_1280$dtor	C	dyninit-dtor	owner-conf-C
 420080	11	game	game/town_window.cpp	61391	town_window#11$init	C	dyninit-init	owner-conf-C
 4200a0	d2	game	game/town_window.cpp	61392	town_window#11$ctor	C	dyninit-ctor	owner-conf-C
 420180	a	game	game/town_window.cpp	61394	town_window#11$dtor	C	dyninit-dtor	owner-conf-C
@@ -21267,15 +21267,15 @@ ffe60	412	skipped_std	game/ai_combat_data_cache.cpp	12966	?erase@?$_Tree@V?$t_co
 465a08	f	library		72007	std::cin$ctor	B	dyninit-ctor	owner-conf-B
 465a17	c	library		72008	std::cin$atexit	B	dyninit-atexit	owner-conf-B
 465a2d	15	skipped_std	game/external_string.cpp	25970	??_D?$basic_istream@DU?$char_traits@D@std@@@std@@QAEXXZ	A	read	adjusts to the virtual base at +8, stores the basic_istream<char> vftable (inlined destructor) and jumps to ~basic_ios<char>; called by the exit routine of cin and by the deleting destructor 465e04
-465a4c	f	library		72011	std::clog$ctor	C	dyninit-ctor	owner-conf-C
-465a5b	c	library		72012	std::clog$atexit	C	dyninit-atexit	owner-conf-C
+465a4c	f	library		72011	iostream#4$ctor	C	dyninit-ctor	owner-conf-C
+465a5b	c	library		72012	iostream#4$atexit	C	dyninit-atexit	owner-conf-C
 465a71	15	unaccounted						
 465a90	d	library		72015	iostream#5$ctor	C	dyninit-ctor	owner-conf-C
 465a9d	c	library		72016	iostream#5$atexit	C	dyninit-atexit	owner-conf-C
-465abd	f	library		72019	std::cout$ctor	C	dyninit-ctor	owner-conf-C
-465acc	c	library		72020	std::cout$atexit	C	dyninit-atexit	owner-conf-C
-465aec	f	library		72023	std::cerr$ctor	C	dyninit-ctor	owner-conf-C
-465afb	c	library		72024	std::cerr$atexit	C	dyninit-atexit	owner-conf-C
+465abd	f	library		72019	iostream#6$ctor	C	dyninit-ctor	owner-conf-C
+465acc	c	library		72020	iostream#6$atexit	C	dyninit-atexit	owner-conf-C
+465aec	f	library		72023	iostream#7$ctor	C	dyninit-ctor	owner-conf-C
+465afb	c	library		72024	iostream#7$atexit	C	dyninit-atexit	owner-conf-C
 465b11	17f	library		41675	??0Init@ios_base@std@@QAE@XZ	A	library-bytes	LIBCPMT.LIB iostream.obj
 465c90	43	library		41677	??1Init@ios_base@std@@QAE@XZ	A	read	under _Lockit decrements the count 9daaa4 and at zero flushes clog, cout and cerr (a1d248, a1d370, a1d1b8); target of the exit routines of all static ios_base::Init objects
 465cd3	5f	library		41678	??0?$basic_ostream@DU?$char_traits@D@std@@@std@@QAE@W4_Uninitialized@1@@Z	A	read	builds the virtual base basic_ios<char> at +4 when the flag is set, stores the basic_ostream<char> vftable and calls only ios_base::_Addstd; constructs cout, cerr and clog with (0, 1)
@@ -21290,8 +21290,8 @@ ffe60	412	skipped_std	game/ai_combat_data_cache.cpp	12966	?erase@?$_Tree@V?$t_co
 465f06	c	library		71965	wiostrea#2$atexit	C	dyninit-atexit	owner-conf-C
 465f26	a	library		71968	wiostrea#3$ctor	C	dyninit-ctor	owner-conf-C
 465f30	c	library		71969	wiostrea#3$atexit	C	dyninit-atexit	owner-conf-C
-465f50	d	library		71972	std::wcout$ctor	C	dyninit-ctor	owner-conf-C
-465f5d	c	library		71973	std::wcout$atexit	C	dyninit-atexit	owner-conf-C
+465f50	d	library		71972	wiostrea#4$ctor	C	dyninit-ctor	owner-conf-C
+465f5d	c	library		71973	wiostrea#4$atexit	C	dyninit-atexit	owner-conf-C
 465f7d	d	library		71976	wiostrea#5$ctor	C	dyninit-ctor	owner-conf-C
 465f8a	c	library		71977	wiostrea#5$atexit	C	dyninit-atexit	owner-conf-C
 465faa	d	library		71980	wiostrea#6$ctor	C	dyninit-ctor	owner-conf-C
@@ -21299,11 +21299,11 @@ ffe60	412	skipped_std	game/ai_combat_data_cache.cpp	12966	?erase@?$_Tree@V?$t_co
 465fd7	f	library		71984	std::wcin$ctor	B	dyninit-ctor	owner-conf-B
 465fe6	c	library		71985	std::wcin$atexit	B	dyninit-atexit	owner-conf-B
 465ffc	15	library		41683	??_D?$basic_istream@GU?$char_traits@G@std@@@std@@QAEXXZ	A	read	adjusts to the virtual base at +8, stores the basic_istream<ushort> vftable and jumps to ~basic_ios<ushort> 46638a; called by the exit routine of wcin and by 466bb1
-46601b	f	library		71988	std::wcerr$ctor	C	dyninit-ctor	owner-conf-C
-46602a	c	library		71989	std::wcerr$atexit	C	dyninit-atexit	owner-conf-C
+46601b	f	library		71988	wiostrea#8$ctor	C	dyninit-ctor	owner-conf-C
+46602a	c	library		71989	wiostrea#8$atexit	C	dyninit-atexit	owner-conf-C
 466040	15	library		41684	??_D?$basic_ostream@GU?$char_traits@G@std@@@std@@QAEXXZ	A	read	adjusts to the virtual base at +4, stores the basic_ostream<ushort> vftable and jumps to ~basic_ios<ushort> 46638a; called by the exit routines of the three wide output streams and by 466b76
-46605f	f	library		71992	std::wclog$ctor	C	dyninit-ctor	owner-conf-C
-46606e	c	library		71993	std::wclog$atexit	C	dyninit-atexit	owner-conf-C
+46605f	f	library		71992	wiostrea#9$ctor	C	dyninit-ctor	owner-conf-C
+46606e	c	library		71993	wiostrea#9$atexit	C	dyninit-atexit	owner-conf-C
 46608e	f	library		71952	locale0#1$ctor	C	dyninit-ctor	owner-conf-C
 46609d	c	library		71953	locale0#1$atexit	C	dyninit-atexit	owner-conf-C
 4660b3	181	library		41685	??0_Winit@std@@QAE@XZ	A	library-bytes	LIBCPMT.LIB wiostrea.obj

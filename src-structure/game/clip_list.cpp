@@ -176,15 +176,15 @@ void t_clip_list::intersect(t_clip_list const& arg_0)
     // Body unavailable.
 }
 
-// name:A; map symbol; map:19436
-VA_CHS_1_1(UNACCOUNTED, UNKNOWN_SIZE)
+// confidence:A; read; returns a t_clip_list by value: copy-constructs into the address in ECX, which the caller 332f30 passes unconstructed and destroys later; intersection_cached (19437) would assign to an existing list; map:19436
+VA_CHS_1_1(0x005b0020, 0x2f0)
 t_clip_list intersection(t_clip_list const& arg_0, t_screen_rect const& arg_1)
 {
     // Body unavailable.
 }
 
-// confidence:A; read; result in ECX, clip list in EDX, rect on the stack: copies the list if the rect covers it, else clips each node into a local clip list with nodes from the source's rect_list_cache at +0x10; map:19437
-VA_CHS_1_1(0x005b0020, 0x2f0)
+// name:A; map symbol; map:19437
+VA_CHS_1_1(UNACCOUNTED, UNKNOWN_SIZE)
 void intersection_cached(t_clip_list& arg_0, t_clip_list& arg_1, t_screen_rect const& arg_2)
 {
     // Body unavailable.

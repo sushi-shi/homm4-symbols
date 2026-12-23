@@ -46,7 +46,7 @@ def score(target, only):
             n[r["verdict"]] += 1
             ids = {r["map_id"]} | set((r["also"] or "").split(","))
             if x in ctl and ctl[x]["shown"] == ctl[x]["true_guess"]:
-                kept["right" if ctl[x]["true_guess"] in ids and r["verdict"] in ("confirmed", "renamed") else r["verdict"]] += 1
+                kept["right" if ctl[x]["true_guess"] in ids and r["verdict"] in ("confirmed", "renamed", "changed") else r["verdict"]] += 1
                 if ctl[x]["true_guess"] not in ids:
                     print(f"  proven {x:x} in {tag(path)}: {r['verdict']} {r['map_id']} instead of {ctl[x]['true_guess']} ({r['evidence'][:110]})")
                 continue
@@ -58,7 +58,7 @@ def score(target, only):
                 continue
             p, i, anchor = guess.get(x, (0, "", ""))
             b = "anchor" if anchor else "p>=.99" if p >= .99 else "p>=.95" if p >= .95 else "p>=.9" if p >= .9 else "p>=.5" if p >= .5 else "p<.5" if p else "no guess"
-            named = r["verdict"] in ("confirmed", "renamed", "new")
+            named = r["verdict"] in ("confirmed", "renamed", "changed", "new")
             bins[b]["named" if named and not i else "guess right" if named and i in ids else "other name" if named else r["verdict"]] += 1
         print(tag(path), dict(n))
     print("planted mistakes:", dict(planted), " proven names shown as guesses:", dict(kept))
@@ -78,7 +78,7 @@ def merge(target):
             rows[x] = r
     clash = 0
     for x, r in sorted(rows.items()):
-        if r["verdict"] in ("confirmed", "renamed"):
+        if r["verdict"] in ("confirmed", "renamed", "changed"):
             if r["map_id"] in seen:
                 clash += 1
                 print(f"id {r['map_id']} claimed by {seen[r['map_id']]:x} and {x:x}")

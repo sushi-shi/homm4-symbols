@@ -1,7 +1,7 @@
 // blacksmith_window.cpp — generated source carcass, not a buildable reconstruction.
 // Source [B]: inferred .cpp basename from map object; extension not recorded
 // Target: chs-1.1; sha256=749411d9854988cbdf6e4a6d3d9b67fe9bb517cf95c32840e6eb6957bb7f3c18
-// Accounted 107/183 (A:72 B:19 C:16); unaccounted 76; skipped std 2.
+// Accounted 106/183 (A:72 B:19 C:15); unaccounted 77; skipped std 2.
 // Debug signatures; arg_N names are synthetic. Bodies and initial values are unavailable.
 // map:N identifies ../symbols.tsv map_id (full signatures, evidence, and address provenance).
 // VA_CHS_1_1/DATA_CHS_1_1: absolute VAs; confidence: A/B/C. Pointer-chain evidence uses RVAs.
@@ -89,16 +89,16 @@ VA_CHS_1_1_COMPGEN(UNACCOUNTED, UNKNOWN_SIZE, STATIC_ATEXIT, k_center_box)
 VA_CHS_1_1_COMPGEN(0x00581ae0, 0xa, STATIC_DTOR, k_center_box)
 
 // confidence:C; dyninit-init; owner-conf-C; map:68929; name:C (dyninit; see ledger)
-VA_CHS_1_1_COMPGEN(0x00581af0, 0x11, STATIC_INIT_DISPATCH, k_blacksmith_background_bitmaps)
+VA_CHS_1_1_COMPGEN(0x00581af0, 0x11, STATIC_INIT_DISPATCH, "blacksmith_window#8")
 
 // confidence:C; dyninit-ctor; owner-conf-C; map:68930; name:C (dyninit; see ledger)
-VA_CHS_1_1_COMPGEN(0x00581b10, 0xd8, STATIC_CTOR, k_blacksmith_background_bitmaps)
+VA_CHS_1_1_COMPGEN(0x00581b10, 0xd8, STATIC_CTOR, "blacksmith_window#8")
 
 // name:C; dyninit; see ledger; map:68931
-VA_CHS_1_1_COMPGEN(UNACCOUNTED, UNKNOWN_SIZE, STATIC_ATEXIT, k_blacksmith_background_bitmaps)
+VA_CHS_1_1_COMPGEN(UNACCOUNTED, UNKNOWN_SIZE, STATIC_ATEXIT, "blacksmith_window#8")
 
 // confidence:C; dyninit-dtor; owner-conf-C; map:68932; name:C (dyninit; see ledger)
-VA_CHS_1_1_COMPGEN(0x00581bf0, 0xa, STATIC_DTOR, k_blacksmith_background_bitmaps)
+VA_CHS_1_1_COMPGEN(0x00581bf0, 0xa, STATIC_DTOR, "blacksmith_window#8")
 
 // confidence:C; dyninit-init; owner-conf-C; map:68933; name:C (dyninit; see ledger)
 VA_CHS_1_1_COMPGEN(0x00581c00, 0x11, STATIC_INIT_DISPATCH, "blacksmith_window#9")
@@ -859,8 +859,8 @@ DATA_CHS_1_1_COMPGEN(0x009af210, "t_bound_handler_2<t_blacksmith_window, t_creat
 DATA_CHS_1_1(0x009ede40)
 t_button_cache k_r_arrow; // Initial value unavailable.
 
-// confidence:C; dyninit-global; owner-conf-C; map:60083
-DATA_CHS_1_1(0x009ede58)
+// name:A; map symbol; map:60083
+DATA_CHS_1_1(UNACCOUNTED)
 t_bitmap_group_cache k_blacksmith_background_bitmaps; // Initial value unavailable.
 
 // confidence:B; dyninit-global; owner-conf-B; map:60084

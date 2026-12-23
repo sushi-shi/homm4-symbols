@@ -70,6 +70,7 @@ Outputs (TSV with header rows):
 """
 import bisect
 import collections
+import csv
 import os
 import re
 import struct
@@ -345,6 +346,16 @@ def str_score(c, rel):
     return len(nt & st) / len(nt)
 
 
+def fit_score(c, rel, s, k):
+    """Name and type together. Equal numbers in name and text decide between look-alikes (`g_interface_800`, "town.0800"),
+    and a text found by code of another type is a weak hint (`k_text_marketplace`, "button.marketplace")."""
+    if not rel:
+        return 2 * s + k
+    numbers = lambda t: {int(n) for n in re.findall(r"\d+", t)}
+    mine, theirs = numbers(split_top(c["owner"])[-1]), set().union(*map(numbers, rel["strings"] or [""]))
+    return 2 * s + k + (.5 if mine & theirs else -.5 if mine and theirs else 0) - (.5 if rel["cls"] and not k else 0)
+
+
 def cls_score(c, rel):
     if not rel or not rel["cls"] or not c["cls"]:
         return 0.0
@@ -356,6 +367,21 @@ def cls_score(c, rel):
 def sig(g):
     sz = {role: r["size"] for r, role in g["members"]}
     return (g["kind"], sz.get("ctor"), sz.get("dtor"))
+
+
+def known_owners(objs):
+    """Which routine builds which global is a fact of the source: take over what the cht-1.x run proved with its texts."""
+    with open(paths.symbols("dyninit.tsv")) as f:
+        rows = csv.DictReader(f, delimiter="\t")
+        known = {r["group"]: r for r in rows if r["owner_mangled"] and r["conf"] in ("A", "B") and r["role"] == "init"}
+    for o in objs:
+        by = {c["r"]["mangled"]: c for c in o["cands"]}
+        for g in o["groups"]:
+            k = known.get(g["gid"])
+            if k and k["owner_mangled"] in by and g["kind"] in "AB":
+                c = by[k["owner_mangled"]]
+                g.update(owner_c=c, conf=k["conf"], ev=k["evidence"].split("; CHT slot")[0])
+                c["taken"] = True
 
 
 def assign_owners(objs, relf):
@@ -386,17 +412,17 @@ def assign_owners(objs, relf):
         return not (cls in rclass and rf is not None and rf["cls"] not in rclass[cls])
 
     def take(o, opts, conf_of):
+        """Best pairs first. A tie names nobody, until other pairs have settled it."""
         opts.sort(key=lambda t: -t[0])
-        for sc, s, k, ci, g in opts:
+        free = lambda: [t for t in opts if t[4].get("owner_c") is None and not o["cands"][t[3]].get("taken")]
+        rivals = lambda t, among: [u for u in among if (u[3] == t[3]) != (u[4] is t[4]) and u[0] >= t[0] - 1e-9]
+        while t := next((t for left in [free()] for t in left if not rivals(t, left)), None):
+            sc, s, k, ci, g = t
             c = o["cands"][ci]
-            if g.get("owner_c") is not None or c.get("taken"):
-                continue
-            rivals = [t for t in opts if t[3] == ci and t[4] is not g and t[0] >= sc - 1e-9] + \
-                     [t for t in opts if t[4] is g and t[3] != ci and t[0] >= sc - 1e-9]
             why = ["name~CHT string %.0f%%" % (100 * s)] if s else []
             if k:
                 why.append("type~CHT RTTI %s" % (relf[g["gid"]]["cls"] or "none"))
-            g.update(owner_c=c, conf=conf_of(s, k, bool(rivals)), ev="; ".join(why))
+            g.update(owner_c=c, conf=conf_of(s, k, bool(rivals(t, opts))), ev="; ".join(why))
             c["taken"] = True
 
     # stage 1: a full name/string or class match on the aligned CHT routine
@@ -408,8 +434,8 @@ def assign_owners(objs, relf):
                 if g["kind"] in "AB" and compat(g, c):
                     s, k = str_score(c, rf), cls_score(c, rf)
                     if s >= 0.99 or k >= 0.8:
-                        opts.append((2 * s + k, s, k, ci, g))
-        take(o, opts, lambda s, k, riv: "C" if riv else "A" if s >= 0.99 or k >= 0.99 else "B")
+                        opts.append((fit_score(c, rf, s, k), s, k, ci, g))
+        take(o, opts, lambda s, k, riv: "B" if riv else "A" if s >= 0.99 or k >= 0.99 else "B")
     by_shape = collections.defaultdict(collections.Counter)
     for o in objs:
         for g in o["groups"]:
@@ -432,9 +458,12 @@ def assign_owners(objs, relf):
                 if c.get("taken") or not compat(g, c) or not learned_ok(g, c):
                     continue
                 s = str_score(c, rf)
+                fit = lambda h: fit_score(c, relf.get(h["gid"]), str_score(c, relf.get(h["gid"])), 1)
+                if any(h is not g and h.get("owner_c") is None and compat(h, c) and str_score(c, relf.get(h["gid"])) >= .5 and fit(h) >= fit(g) for h in o["groups"]):
+                    continue                             # another routine's text fits as well or better
                 k = 0.9 if rf is not None and rf["cls"] and rf["cls"] in rclass.get(short(c["cls"]), ()) else 0.0
                 if s >= 0.5 or (k and c["need"] != "b"):
-                    opts.append((2 * s + k, s, k, ci, g))
+                    opts.append((fit_score(c, rf, s, k), s, k, ci, g))
         take(o, opts, lambda s, k, riv: "B" if s >= 0.5 and k and not riv else "C")
 
     # stage 3: what is left, by type and learned shape; only unambiguous pairs
@@ -1095,6 +1124,8 @@ def main():
     rel = relf = info = None
     if "--no-release" not in sys.argv[1:] and os.path.exists(CHT_EXE):
         rel, relf, info = release_analyze(wrappers)
+    if TARGET != "cht-1.x":
+        known_owners(objs)
     assign_owners(objs, relf or {})
     snames = synth_names(rows)
     dyn = name_map(rows, objs, snames)

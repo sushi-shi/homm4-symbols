@@ -131,6 +131,33 @@ def finish(target, rows):
     write_names(target, apply_reviews(target, rows))
 
 
+def built_globals(target, source, rows):
+    """Globals of a target whose start-up functions have carried names: a global is what its start-up function builds.
+
+      source  $init (map id) -- slot -- global `?k_font@@...`
+                 | same map id
+      target  $init          -- slot -- the same global
+    """
+    ids = {s["mangled"]: s["id"] for s in read_tsv(paths.symbols("symbols.tsv")) if s["kind"] == "data"}
+    init, names = {}, {}
+    for t in (source, target):
+        by = {}
+        for r in read_tsv(paths.work(t, "dyninit.tsv")):
+            by.setdefault(r["slot"], {}).setdefault(r["role"], []).append(r)
+        init[t] = [(int(q["init"][0]["rva"], 16), q["global"][0]) for q in by.values() if len(q.get("init", ())) == len(q.get("global", ())) == 1]
+    was = {int(r["rva"], 16): r for r in read_tsv(paths.maps(source, "names.tsv")) if r["kind"] == "func"}
+    for x, g in init[source]:
+        if x in was and g["mangled"] in ids:
+            names[was[x]["map_id"]] = (ids[g["mangled"]], g["conf"] or "C")
+    out = []
+    for x, g in init[target]:
+        if x in rows and rows[x]["map_id"] in names:
+            i, conf = names[rows[x]["map_id"]]
+            out.append(dict(map_id=i, rva=int(g["rva"], 16), kind="data", role="global", name="", conf=max(conf, rows[x]["tier"]),
+                            **{"from": f"built by the start-up function {x:x}"}))
+    return out
+
+
 def read_names(target, add, rows, syms):
     """Function names of a target whose code was read (tools/README.md, "Naming by reading")."""
     import re
@@ -140,31 +167,54 @@ def read_names(target, add, rows, syms):
     os.environ["HOMM4_NO_CONTROLS"] = "1"
     V = asmview.View(target)
     size = lambda x: f"{V.F[x]['size']:x}" if x in V.F else ""
-    for r in read_tsv(paths.maps(target, "asm-reviews.tsv")):
-        x = int(r["rva"], 16)
-        if r["verdict"] in ("confirmed", "renamed"):
-            note = r["evidence"] + (f"; shares its body with map {r['also']}" if r["also"] else "")
-            add(x, size(x), "func", "A", r["map_id"], "read", note)
-    for d in dyninit_join.join(target):
-        x = d["rva"]
-        if x not in rows:
-            add(x, size(x) if d["kind"] == "func" else "", d["kind"], d["conf"], d["map_id"], f"dyninit-{d['role']}",
-                f"owner-conf-{d['conf']}", name=d["name"])
+
     def plain(x, name, tier, method, note):
         rows[x] = dict(rva=x, size=size(x), kind="func", tier=tier, name=name, demangled="", method=method,
                        evidence=note, map_id="", map_va="", obj="", score="", via="")
+
+    p = paths.maps(target, "asm-reviews.tsv")
+    reviews = read_tsv(p) if os.path.exists(p) else []
+    for r in reviews:
+        x = int(r["rva"], 16)
+        if r["verdict"] in ("new", "changed"):
+            plain(x, r["name"], "C" if r["evidence"].startswith("described:") else "B", "read-" + r["verdict"], r["evidence"])
+            rows[x].update(demangled=r["name"], map_id=r["map_id"])
+        if r["verdict"] in ("confirmed", "renamed"):
+            note = r["evidence"] + (f"; shares its body with map {r['also']}" if r["also"] else "")
+            add(x, size(x), "func", "A", r["map_id"], "read", note)
+    p, gone = paths.maps(target, "chain-names.tsv"), {int(r["rva"], 16) for r in reviews}
+    for r in read_tsv(p) if os.path.exists(p) else ():       # carry.py; an undecided or rejected function gets no guess
+        x = int(r["rva"], 16)
+        if x in gone:
+            continue
+        tier = max(r["source_tier"], "B" if r["p"] == "1.0" else "C")
+        note = f"same function as {V.origin[x]}"
+        if r["map_id"]:
+            named = not r["demangled"] and r["name"] != syms[r["map_id"]]["mangled"]
+            add(x, size(x), "func", tier, r["map_id"], "carried", note, name=r["name"] if named else "")
+        else:
+            plain(x, r["name"], tier, "carried", note)
+    source = paths.target_meta(target).get("names_from")
+    built = built_globals(target, source, rows) if source else None
+    for d in dyninit_join.join(target) + (built or []):
+        x = d["rva"]
+        if x not in rows and not (source and d["kind"] == "data" and "from" not in d):
+            add(x, size(x) if d["kind"] == "func" else "", d["kind"], d["conf"], d["map_id"], f"dyninit-{d['role']}",
+                d.get("from") or f"owner-conf-{d['conf']}", name=d["name"])
     by = {}
     for i, q in syms.items():
         if q["kind"] == "func" and q["lib"]:
             by.setdefault((q["mangled"], q["obj"]), i)
             by.setdefault(q["mangled"], i)
-    for r in read_tsv(paths.maps(target, "library-names.tsv")):
+    p = paths.maps(target, "library-names.tsv")
+    for r in read_tsv(p) if os.path.exists(p) else ():
         plain(int(r["rva"], 16), r["name"], "A" if r["map_id"] else "B", "library-read", r["evidence"])
     for r in read_tsv(paths.work(target, "libs.tsv")):
         x, tier = int(r["rva"], 16), "A" if r["how"] == "bytes" else "B"
         note = f"{r['lib']} {r['obj']}".strip()
-        if x in rows:
+        if rows.get(x, {"tier": "C"})["tier"] != "C":        # the library's own bytes beat a guess
             continue
+        rows.pop(x, None)
         i = by.get((r["name"], r["obj"])) or by.get(r["name"])
         if i:
             add(x, size(x), "func", tier, i, "library-" + r["how"], note)
@@ -194,7 +244,7 @@ def read_names(target, add, rows, syms):
         if x not in rows and x in V.static:
             plain(x, V.static[x], "C", "dyninit-role", "start-up or exit routine; no single map symbol fits")
     left = [x for x in V.F if x not in rows]
-    no = {int(r["rva"], 16) for r in read_tsv(paths.maps(target, "asm-reviews.tsv")) if r["verdict"] == "rejected"}
+    no = {int(r["rva"], 16) for r in reviews if r["verdict"] == "rejected"}
     print(f"{len(V.F)} functions; without a name {len(left)}, of these {len(no & set(left))} have none in the map by a reader's verdict",
           [f"{x:x}" for x in left if x not in no][:12], file=sys.stderr)
 
@@ -225,7 +275,7 @@ def main(target, structural_only=False, source=None, reviews_only=False):
         if cur is None or TIERS.index(tier) < TIERS.index(cur["tier"]):
             rows[rva] = r
 
-    read = not structures and os.path.exists(paths.maps(target, "asm-reviews.tsv"))
+    read = not structures and any(os.path.exists(paths.maps(target, f)) for f in ("asm-reviews.tsv", "chain-names.tsv"))
     if read:
         read_names(target, add, rows, syms)
         structures = True

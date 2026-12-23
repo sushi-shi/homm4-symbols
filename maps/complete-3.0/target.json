@@ -6,10 +6,5 @@
   "image_base": "0x400000",
   "calling_convention": "cdecl",
   "names_from": "chs-1.1",
-  "address_tag": "COMPLETE_3",
-  "source": "cht-1.x",
-  "mapping_scope": "checked map RTTI/vftables and certified virtual functions (A), reviewed CHT retail function transfers (B/C), remaining unreviewed function proposals (D; not a best guess)",
-  "padded_scan_end_rva": "4fa51b",
-  "unreviewed_function_tier": "D",
-  "vftable_function_recovery": true
+  "address_tag": "COMPLETE_3"
 }

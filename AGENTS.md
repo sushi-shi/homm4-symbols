@@ -112,12 +112,9 @@ Planned: typed `this`-calls (an ECX=`this` call inside `C::m` must reach a metho
 - Propagate vftable slot names down the hierarchy to unmatched overrides.
 - GOG 3.0 (sha256 `b7c2f6ca…`) is the same link as `complete-3.0`: `.rdata` and `.data` are identical, `.text` differs only in
   GOG's patch at 0x8d3750 (cave 0x411114) and in stray `call [import]` bytes behind `ret`, left by the disc protection.
-- Complete DVD English `complete-3.0`: 9,808 RTTI descriptors + 1,354 primary vftables (A),
-  and 4,823 functions (A 116 / B 30 / C 106 / D 4,571) after review closure and vftable recovery. The local
-  exe SHA-256 is recorded in `target.json`; GOG equivalence is checked (above).
-  `source: cht-1.x` selects the release branch of `pipeline.sh`; `align.py --source cht-1.x`
-  uses normalized assembly and the shared C core, not CHT static-init ordinal pairing.
-  Raw correspondence checks and two withheld named slot warnings are documented in the README.
+- Complete DVD English `complete-3.0`: names are carried from `chs-1.1` (`carry.py`) and read in packets
+  (`tools/READING.md`, "Builds newer than the map"); `asm-reviews.tsv` holds the verdicts, `chain-names.tsv` the carried
+  names. The alignment with `cht-1.x` and its reviews are the older method, kept as a check.
 - Manual audit: `maps/<target>/reviews.tsv` runs last in `emit_map.py`; preserve its exact-identity
   vetoes/caps. 24 sampled names: 9 supported, 8 contradicted, 7 unresolved; not overall precision.
   Strong body correspondence did not establish source identity. Vptr stores on allocated objects

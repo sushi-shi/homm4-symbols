@@ -1,7 +1,7 @@
 // can_cast.cpp — generated source carcass, not a buildable reconstruction.
 // Source [B]: inferred .cpp basename from map object; extension not recorded
 // Target: chs-1.1; sha256=749411d9854988cbdf6e4a6d3d9b67fe9bb517cf95c32840e6eb6957bb7f3c18
-// Accounted 220/312 (A:29 B:9 C:182); unaccounted 92; skipped std 2.
+// Accounted 219/312 (A:29 B:9 C:181); unaccounted 93; skipped std 2.
 // Debug signatures; arg_N names are synthetic. Bodies and initial values are unavailable.
 // map:N identifies ../symbols.tsv map_id (full signatures, evidence, and address provenance).
 // VA_CHS_1_1/DATA_CHS_1_1: absolute VAs; confidence: A/B/C. Pointer-chain evidence uses RVAs.
@@ -915,16 +915,16 @@ std::string replace_spell_keywords(
 }
 
 // confidence:C; dyninit-init; owner-conf-C; map:68743; name:C (dyninit; see ledger)
-VA_CHS_1_1_COMPGEN(0x00599cf0, 0x11, STATIC_INIT_DISPATCH, k_text_cannot_see)
+VA_CHS_1_1_COMPGEN(0x00599cf0, 0x11, STATIC_INIT_DISPATCH, "can_cast#62")
 
 // confidence:C; dyninit-ctor; owner-conf-C; map:68744; name:C (dyninit; see ledger)
-VA_CHS_1_1_COMPGEN(0x00599d10, 0xd2, STATIC_CTOR, k_text_cannot_see)
+VA_CHS_1_1_COMPGEN(0x00599d10, 0xd2, STATIC_CTOR, "can_cast#62")
 
 // name:C; dyninit; see ledger; map:68745
-VA_CHS_1_1_COMPGEN(UNACCOUNTED, UNKNOWN_SIZE, STATIC_ATEXIT, k_text_cannot_see)
+VA_CHS_1_1_COMPGEN(UNACCOUNTED, UNKNOWN_SIZE, STATIC_ATEXIT, "can_cast#62")
 
 // confidence:C; dyninit-dtor; owner-conf-C; map:68746; name:C (dyninit; see ledger)
-VA_CHS_1_1_COMPGEN(0x00599df0, 0xa, STATIC_DTOR, k_text_cannot_see)
+VA_CHS_1_1_COMPGEN(0x00599df0, 0xa, STATIC_DTOR, "can_cast#62")
 
 // confidence:A; read; spell flag 0x80000 and t_battlefield::can_see(caster, target), text k_text_cannot_see, replace_spell_keywords; called from another obj, so not the static can_see; map:18957
 VA_CHS_1_1(0x00599e00, 0x195)
@@ -1265,8 +1265,8 @@ t_external_string const k_text_cannot_see_cell; // Initial value unavailable.
 DATA_CHS_1_1(0x009f26b8)
 t_external_string const k_text_cast_spell; // Initial value unavailable.
 
-// confidence:C; dyninit-global; owner-conf-C; map:60095
-DATA_CHS_1_1(0x009f26d0)
+// name:A; map symbol; map:60095
+DATA_CHS_1_1(UNACCOUNTED)
 t_external_string const k_text_cannot_see; // Initial value unavailable.
 
 // confidence:B; dyninit-global; owner-conf-B; map:60096

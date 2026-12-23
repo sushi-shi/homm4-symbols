@@ -1,7 +1,7 @@
 // adventure_frame.cpp — generated source carcass, not a buildable reconstruction.
 // Source [A]: anonymous-namespace source tag: C:\work\game\adventure_frame.cpp
 // Target: chs-1.1; sha256=749411d9854988cbdf6e4a6d3d9b67fe9bb517cf95c32840e6eb6957bb7f3c18
-// Accounted 989/1798 (A:500 B:42 C:447); unaccounted 809; skipped std 165.
+// Accounted 987/1798 (A:500 B:42 C:445); unaccounted 811; skipped std 165.
 // Debug signatures; arg_N names are synthetic. Bodies and initial values are unavailable.
 // map:N identifies ../symbols.tsv map_id (full signatures, evidence, and address provenance).
 // VA_CHS_1_1/DATA_CHS_1_1: absolute VAs; confidence: A/B/C. Pointer-chain evidence uses RVAs.
@@ -281,16 +281,16 @@ VA_CHS_1_1_COMPGEN(UNACCOUNTED, UNKNOWN_SIZE, STATIC_ATEXIT, "adventure_frame#23
 VA_CHS_1_1_COMPGEN(0x00497e80, 0xa, STATIC_DTOR, "adventure_frame#23")
 
 // confidence:C; dyninit-init; owner-conf-C; map:69983; name:C (dyninit; see ledger)
-VA_CHS_1_1_COMPGEN(0x00497e90, 0x1b, STATIC_INIT_DISPATCH, k_text_marketplace)
+VA_CHS_1_1_COMPGEN(0x00497e90, 0x1b, STATIC_INIT_DISPATCH, "adventure_frame#24")
 
 // name:C; dyninit; see ledger; map:69984
-VA_CHS_1_1_COMPGEN(UNACCOUNTED, UNKNOWN_SIZE, STATIC_CTOR, k_text_marketplace)
+VA_CHS_1_1_COMPGEN(UNACCOUNTED, UNKNOWN_SIZE, STATIC_CTOR, "adventure_frame#24")
 
 // name:C; dyninit; see ledger; map:69985
-VA_CHS_1_1_COMPGEN(UNACCOUNTED, UNKNOWN_SIZE, STATIC_ATEXIT, k_text_marketplace)
+VA_CHS_1_1_COMPGEN(UNACCOUNTED, UNKNOWN_SIZE, STATIC_ATEXIT, "adventure_frame#24")
 
 // confidence:C; dyninit-dtor; owner-conf-C; map:69986; name:C (dyninit; see ledger)
-VA_CHS_1_1_COMPGEN(0x00497eb0, 0xa, STATIC_DTOR, k_text_marketplace)
+VA_CHS_1_1_COMPGEN(0x00497eb0, 0xa, STATIC_DTOR, "adventure_frame#24")
 
 // confidence:C; dyninit-init; owner-conf-C; map:69987; name:C (dyninit; see ledger)
 VA_CHS_1_1_COMPGEN(0x00497ec0, 0x1b, STATIC_INIT_DISPATCH, "adventure_frame#25")
@@ -641,16 +641,16 @@ VA_CHS_1_1_COMPGEN(UNACCOUNTED, UNKNOWN_SIZE, STATIC_ATEXIT, "adventure_frame#53
 VA_CHS_1_1_COMPGEN(0x004999e0, 0xa, STATIC_DTOR, "adventure_frame#53")
 
 // confidence:C; dyninit-init; owner-conf-C; map:70103; name:C (dyninit; see ledger)
-VA_CHS_1_1_COMPGEN(0x004999f0, 0x11, STATIC_INIT_DISPATCH, g_quit_dialog)
+VA_CHS_1_1_COMPGEN(0x004999f0, 0x11, STATIC_INIT_DISPATCH, "adventure_frame#54")
 
 // confidence:C; dyninit-ctor; owner-conf-C; map:70104; name:C (dyninit; see ledger)
-VA_CHS_1_1_COMPGEN(0x00499a10, 0xd2, STATIC_CTOR, g_quit_dialog)
+VA_CHS_1_1_COMPGEN(0x00499a10, 0xd2, STATIC_CTOR, "adventure_frame#54")
 
 // name:C; dyninit; see ledger; map:70105
-VA_CHS_1_1_COMPGEN(UNACCOUNTED, UNKNOWN_SIZE, STATIC_ATEXIT, g_quit_dialog)
+VA_CHS_1_1_COMPGEN(UNACCOUNTED, UNKNOWN_SIZE, STATIC_ATEXIT, "adventure_frame#54")
 
 // confidence:C; dyninit-dtor; owner-conf-C; map:70106; name:C (dyninit; see ledger)
-VA_CHS_1_1_COMPGEN(0x00499af0, 0xa, STATIC_DTOR, g_quit_dialog)
+VA_CHS_1_1_COMPGEN(0x00499af0, 0xa, STATIC_DTOR, "adventure_frame#54")
 
 // confidence:C; dyninit-init; owner-conf-C; map:70107; name:C (dyninit; see ledger)
 VA_CHS_1_1_COMPGEN(0x00499b00, 0x11, STATIC_INIT_DISPATCH, "adventure_frame#55")
@@ -8295,8 +8295,8 @@ DATA_CHS_1_1_COMPGEN(0x009a54e0, "t_conversion_cache_data<t_bitmap_group_24, t_b
 
 // === .bss (8 symbols) ===
 
-// confidence:C; dyninit-global; owner-conf-C; map:59999
-DATA_CHS_1_1(0x009e63d0)
+// name:A; map symbol; map:59999
+DATA_CHS_1_1(UNACCOUNTED)
 t_external_string const k_text_marketplace; // Initial value unavailable.
 
 // confidence:B; dyninit-global; owner-conf-B; map:60000
@@ -8313,8 +8313,8 @@ namespace {
 DATA_CHS_1_1(UNACCOUNTED)
 t_counted_ptr<t_dialog_cheat> g_cheats_window; // Initial value unavailable.
 
-// confidence:C; dyninit-global; owner-conf-C; map:60003
-DATA_CHS_1_1(0x009e5940)
+// name:A; map symbol; map:60003
+DATA_CHS_1_1(UNACCOUNTED)
 t_counted_ptr<t_basic_dialog> g_quit_dialog; // Initial value unavailable.
 
 } // anonymous namespace

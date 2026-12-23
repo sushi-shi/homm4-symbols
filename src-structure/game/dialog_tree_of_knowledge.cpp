@@ -1,7 +1,7 @@
 // dialog_tree_of_knowledge.cpp — generated source carcass, not a buildable reconstruction.
 // Source [B]: inferred .cpp basename from map object; extension not recorded
 // Target: chs-1.1; sha256=749411d9854988cbdf6e4a6d3d9b67fe9bb517cf95c32840e6eb6957bb7f3c18
-// Accounted 42/60 (A:28 B:4 C:10); unaccounted 18; skipped std 1.
+// Accounted 41/60 (A:28 B:4 C:9); unaccounted 19; skipped std 1.
 // Debug signatures; arg_N names are synthetic. Bodies and initial values are unavailable.
 // map:N identifies ../symbols.tsv map_id (full signatures, evidence, and address provenance).
 // VA_CHS_1_1/DATA_CHS_1_1: absolute VAs; confidence: A/B/C. Pointer-chain evidence uses RVAs.
@@ -11,16 +11,16 @@
 // === .text (37 symbols) ===
 
 // confidence:C; dyninit-init; owner-conf-C; map:65605; name:C (dyninit; see ledger)
-VA_CHS_1_1_COMPGEN(0x00698090, 0x11, STATIC_INIT_DISPATCH, k_large_material_bitmaps)
+VA_CHS_1_1_COMPGEN(0x00698090, 0x11, STATIC_INIT_DISPATCH, "dialog_tree_of_knowledge#1")
 
 // confidence:C; dyninit-ctor; owner-conf-C; map:65606; name:C (dyninit; see ledger)
-VA_CHS_1_1_COMPGEN(0x006980b0, 0xd8, STATIC_CTOR, k_large_material_bitmaps)
+VA_CHS_1_1_COMPGEN(0x006980b0, 0xd8, STATIC_CTOR, "dialog_tree_of_knowledge#1")
 
 // name:C; dyninit; see ledger; map:65607
-VA_CHS_1_1_COMPGEN(UNACCOUNTED, UNKNOWN_SIZE, STATIC_ATEXIT, k_large_material_bitmaps)
+VA_CHS_1_1_COMPGEN(UNACCOUNTED, UNKNOWN_SIZE, STATIC_ATEXIT, "dialog_tree_of_knowledge#1")
 
 // confidence:C; dyninit-dtor; owner-conf-C; map:65608; name:C (dyninit; see ledger)
-VA_CHS_1_1_COMPGEN(0x00698190, 0xa, STATIC_DTOR, k_large_material_bitmaps)
+VA_CHS_1_1_COMPGEN(0x00698190, 0xa, STATIC_DTOR, "dialog_tree_of_knowledge#1")
 
 // confidence:C; dyninit-init; owner-conf-C; map:65609; name:C (dyninit; see ledger)
 VA_CHS_1_1_COMPGEN(0x006981a0, 0x11, STATIC_INIT_DISPATCH, "dialog_tree_of_knowledge#2")
@@ -287,6 +287,6 @@ DATA_CHS_1_1_COMPGEN(0x009bce90, "t_bound_handler_1<t_dialog_tree_of_knowledge, 
 
 // === .bss (1 symbols) ===
 
-// confidence:C; dyninit-global; owner-conf-C; map:60215
-DATA_CHS_1_1(0x00a04570)
+// name:A; map symbol; map:60215
+DATA_CHS_1_1(UNACCOUNTED)
 t_bitmap_group_cache const k_large_material_bitmaps; // Initial value unavailable.

@@ -1,7 +1,7 @@
 // new_map_options_dialog.cpp — generated source carcass, not a buildable reconstruction.
 // Source [A]: anonymous-namespace source tag: C:\work\game\new_map_options_dialog.cpp
 // Target: chs-1.1; sha256=749411d9854988cbdf6e4a6d3d9b67fe9bb517cf95c32840e6eb6957bb7f3c18
-// Accounted 170/256 (A:67 B:10 C:93); unaccounted 86; skipped std 22.
+// Accounted 167/256 (A:67 B:10 C:90); unaccounted 89; skipped std 22.
 // Debug signatures; arg_N names are synthetic. Bodies and initial values are unavailable.
 // map:N identifies ../symbols.tsv map_id (full signatures, evidence, and address provenance).
 // VA_CHS_1_1/DATA_CHS_1_1: absolute VAs; confidence: A/B/C. Pointer-chain evidence uses RVAs.
@@ -35,16 +35,16 @@ VA_CHS_1_1_COMPGEN(UNACCOUNTED, UNKNOWN_SIZE, STATIC_ATEXIT, "new_map_options_di
 VA_CHS_1_1_COMPGEN(0x00748110, 0xa, STATIC_DTOR, "new_map_options_dialog#2")
 
 // confidence:C; dyninit-init; owner-conf-C; map:63964; name:C (dyninit; see ledger)
-VA_CHS_1_1_COMPGEN(0x00748120, 0x11, STATIC_INIT_DISPATCH, k_text_back_button)
+VA_CHS_1_1_COMPGEN(0x00748120, 0x11, STATIC_INIT_DISPATCH, "new_map_options_dialog#3")
 
 // confidence:C; dyninit-ctor; owner-conf-C; map:63965; name:C (dyninit; see ledger)
-VA_CHS_1_1_COMPGEN(0x00748140, 0xd2, STATIC_CTOR, k_text_back_button)
+VA_CHS_1_1_COMPGEN(0x00748140, 0xd2, STATIC_CTOR, "new_map_options_dialog#3")
 
 // name:C; dyninit; see ledger; map:63966
-VA_CHS_1_1_COMPGEN(UNACCOUNTED, UNKNOWN_SIZE, STATIC_ATEXIT, k_text_back_button)
+VA_CHS_1_1_COMPGEN(UNACCOUNTED, UNKNOWN_SIZE, STATIC_ATEXIT, "new_map_options_dialog#3")
 
 // confidence:C; dyninit-dtor; owner-conf-C; map:63967; name:C (dyninit; see ledger)
-VA_CHS_1_1_COMPGEN(0x00748220, 0xa, STATIC_DTOR, k_text_back_button)
+VA_CHS_1_1_COMPGEN(0x00748220, 0xa, STATIC_DTOR, "new_map_options_dialog#3")
 
 // confidence:C; dyninit-init; owner-conf-C; map:63968; name:C (dyninit; see ledger)
 VA_CHS_1_1_COMPGEN(0x00748230, 0x11, STATIC_INIT_DISPATCH, "new_map_options_dialog#4")
@@ -215,16 +215,16 @@ VA_CHS_1_1_COMPGEN(UNACCOUNTED, UNKNOWN_SIZE, STATIC_ATEXIT, "new_map_options_di
 VA_CHS_1_1_COMPGEN(0x007490d0, 0xa, STATIC_DTOR, "new_map_options_dialog#17")
 
 // confidence:C; dyninit-init; owner-conf-C; map:64024; name:C (dyninit; see ledger)
-VA_CHS_1_1_COMPGEN(0x007490e0, 0x11, STATIC_INIT_DISPATCH, k_text_computer_player)
+VA_CHS_1_1_COMPGEN(0x007490e0, 0x11, STATIC_INIT_DISPATCH, "new_map_options_dialog#18")
 
 // confidence:C; dyninit-ctor; owner-conf-C; map:64025; name:C (dyninit; see ledger)
-VA_CHS_1_1_COMPGEN(0x00749100, 0xd2, STATIC_CTOR, k_text_computer_player)
+VA_CHS_1_1_COMPGEN(0x00749100, 0xd2, STATIC_CTOR, "new_map_options_dialog#18")
 
 // name:C; dyninit; see ledger; map:64026
-VA_CHS_1_1_COMPGEN(UNACCOUNTED, UNKNOWN_SIZE, STATIC_ATEXIT, k_text_computer_player)
+VA_CHS_1_1_COMPGEN(UNACCOUNTED, UNKNOWN_SIZE, STATIC_ATEXIT, "new_map_options_dialog#18")
 
 // confidence:C; dyninit-dtor; owner-conf-C; map:64027; name:C (dyninit; see ledger)
-VA_CHS_1_1_COMPGEN(0x007491e0, 0xa, STATIC_DTOR, k_text_computer_player)
+VA_CHS_1_1_COMPGEN(0x007491e0, 0xa, STATIC_DTOR, "new_map_options_dialog#18")
 
 // confidence:B; dyninit-init; owner-conf-B; map:64028; name:A (dyninit; see ledger)
 VA_CHS_1_1_COMPGEN(0x007491f0, 0x11, STATIC_INIT_DISPATCH, k_text_begin)
@@ -312,16 +312,16 @@ void t_new_map_options_dialog::set_alignment(int arg_0, t_town_type arg_1)
 }
 
 // confidence:C; dyninit-init; owner-conf-C; map:64040; name:C (dyninit; see ledger)
-VA_CHS_1_1_COMPGEN(0x0074ab10, 0x11, STATIC_INIT_DISPATCH, k_difficulty_help)
+VA_CHS_1_1_COMPGEN(0x0074ab10, 0x11, STATIC_INIT_DISPATCH, "new_map_options_dialog#22")
 
 // confidence:C; dyninit-ctor; owner-conf-C; map:64041; name:C (dyninit; see ledger)
-VA_CHS_1_1_COMPGEN(0x0074ab30, 0x2ad, STATIC_CTOR, k_difficulty_help)
+VA_CHS_1_1_COMPGEN(0x0074ab30, 0x2ad, STATIC_CTOR, "new_map_options_dialog#22")
 
 // name:C; dyninit; see ledger; map:64042
-VA_CHS_1_1_COMPGEN(UNACCOUNTED, UNKNOWN_SIZE, STATIC_ATEXIT, k_difficulty_help)
+VA_CHS_1_1_COMPGEN(UNACCOUNTED, UNKNOWN_SIZE, STATIC_ATEXIT, "new_map_options_dialog#22")
 
 // confidence:C; dyninit-dtor; owner-conf-C; map:64043; name:C (dyninit; see ledger)
-VA_CHS_1_1_COMPGEN(0x0074ade0, 0x14, STATIC_DTOR, k_difficulty_help)
+VA_CHS_1_1_COMPGEN(0x0074ade0, 0x14, STATIC_DTOR, "new_map_options_dialog#22")
 
 // confidence:C; dyninit-init; owner-conf-C; map:64044; name:C (dyninit; see ledger)
 VA_CHS_1_1_COMPGEN(0x0074ae00, 0x11, STATIC_INIT_DISPATCH, "new_map_options_dialog#23")
@@ -1041,18 +1041,18 @@ t_external_string const k_text_begin; // Initial value unavailable.
 DATA_CHS_1_1(UNACCOUNTED)
 t_external_string const* const k_difficult_balloon_help; // Initial value unavailable.
 
-// confidence:C; dyninit-global; owner-conf-C; map:60316
-DATA_CHS_1_1(0x00a09400)
+// name:A; map symbol; map:60316
+DATA_CHS_1_1(UNACCOUNTED)
 t_external_string const* const k_difficulty_help; // Initial value unavailable.
 
-// confidence:C; dyninit-global; owner-conf-C; map:60317
-DATA_CHS_1_1(0x00a095f8)
+// name:A; map symbol; map:60317
+DATA_CHS_1_1(UNACCOUNTED)
 t_external_string const k_text_back_button; // Initial value unavailable.
 
 // confidence:C; dyninit-global; owner-conf-C; map:60318
 DATA_CHS_1_1(0x00a09770)
 t_bitmap_group_cache g_banners_38; // Initial value unavailable.
 
-// confidence:C; dyninit-global; owner-conf-C; map:60319
-DATA_CHS_1_1(0x00a09380)
+// name:A; map symbol; map:60319
+DATA_CHS_1_1(UNACCOUNTED)
 t_external_string const k_text_computer_player; // Initial value unavailable.

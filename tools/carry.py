@@ -16,22 +16,28 @@ Routes compare code with its addresses masked, so all of them can swap two class
   source  ~t_witch_hut:  store vftable A, call D        A and D are masked, the bodies are equal.
   target  f1:            store vftable B, call D'       The class of B (RTTI) and the pairs of D decide.
 
-A pair is dropped when the vtables it sits in or stores belong to other classes, or when more of its texts and
-callees disagree than agree. The extension then finds the right partner. The lists are the calls of a function, the functions it hands to others (atexit), its vtables, and the start-up table.
+A pair is dropped when the vtables it sits in or stores belong to other classes, when more of its texts and
+callees disagree than agree, or when a member function pops other arguments and has quite another size. Other
+arguments at a similar size are a changed signature: the pair stays, but only as a guess. So does a pair with less
+than three quarters of its instructions in common; below .6 it is dropped. What readers of the newer build
+decided (maps/<target>/asm-reviews.tsv) stands, and helps to place its neighbours. The extension then finds the right partner. The lists are the calls of a function, the functions it hands to others (atexit), its vtables, and the start-up table.
 
   p 1.0  three or more routes, all ending at the same function
-  p 0.8  fewer routes, or an extension that at least two places support
+  p 0.8  fewer routes, one route of four or more that ends elsewhere, or an extension that two places support
   p 0.6  an extension that one place supports
 Only p 1.0 counts as proven (asmview.py ANCHOR); HELD of those are kept open so that readers measure them.
 """
 import collections
 import csv
+import difflib
+import functools
 import os
 import pickle
 import random
 import re
 import sys
 
+import capstone
 import pefile
 
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
@@ -103,6 +109,12 @@ class Build:
             for y in slots:
                 self.within[y].add(k)
 
+    @functools.lru_cache(None)
+    def ops(self, x):
+        """The first instructions without operands (and without the filler between functions)."""
+        md = capstone.Cs(capstone.CS_ARCH_X86, capstone.CS_MODE_32)
+        return [i[2] for i in md.disasm_lite(self.img[x:x + min(self.F[x]["size"], 1500)], x) if i[2] not in ("nop", "int3")]
+
     @staticmethod
     def key(cls):
         """Class name without what changes from build to build: the case and time stamp of an anonymous namespace."""
@@ -113,12 +125,43 @@ class Build:
         return s if len(s) > 3 and all(32 <= c < 127 for c in s) else None
 
 
+def other_arguments(S, T, x, y):
+    """Do two member functions pop different argument bytes? (Free functions differ by calling convention.)"""
+    a, b = S.F[x]["ret"], T.F[y]["ret"]
+    return x in S.members and a >= 0 and b >= 0 and a != b
+
+
+@functools.lru_cache(None)
+def likeness(S, T, x, y):
+    """Share of equal instructions, 0 to 1; None for bodies too small to tell.
+
+    Measured on names that readers decided: from .75 on 257 of 259 pairs are right, below .6 one in three is wrong.
+    """
+    a, b = S.ops(x), T.ops(y)
+    return difflib.SequenceMatcher(None, a, b, False).ratio() if len(a) > 7 else None
+
+
+def alike(S, T, x, y, most):
+    return 1 / most < (S.F[x]["size"] + 24) / (T.F[y]["size"] + 24) < most
+
+
 def contradicted(S, T, pairs):
     """Pairs whose masked parts say something else."""
     bad = {}
     for x, y in pairs.items():
+        if x in S.fixed:
+            continue
+        if (likeness(S, T, x, y) or 1) < .6:
+            bad[x] = "has other instructions"
+            continue
         if S.within.get(x) and T.within.get(y) and not S.within[x] & T.within[y]:
             bad[x] = "sits in vtables of another class"
+            continue
+        if x in S.free and T.within.get(y) and not S.within.get(x):
+            bad[x] = "is not virtual, but the target is"
+            continue
+        if other_arguments(S, T, x, y) and not alike(S, T, x, y, 1.6):
+            bad[x] = "pops other arguments"
             continue
         a, b = S.F[x], T.F[y]
         good = wrong = 0
@@ -179,14 +222,45 @@ def statics(T, target):
     return out
 
 
+def fixed(target, names):
+    """Pairs that readers of the target decided: their map id leads back to the function of the source."""
+    p = paths.maps(target, "asm-reviews.tsv")
+    ids = collections.defaultdict(list)
+    for x, r in names.items():
+        if r["map_id"]:
+            ids[r["map_id"]].append(x)
+    rows = [r for r in read_tsv(p) if r["verdict"] in ("confirmed", "renamed", "changed")] if os.path.exists(p) else []
+    count = collections.Counter(r["map_id"] for r in rows)
+    return {ids[r["map_id"]][0]: int(r["rva"], 16) for r in rows if len(ids[r["map_id"]]) == 1 and count[r["map_id"]] == 1}
+
+
+def moved(pairs, p, names, merged):
+    """Bodies that stand for several functions and lie among another file's functions than in the source.
+
+    The linker keeps one copy of equal bodies, and a newer build may keep another one.
+    """
+    objs = [(y, names[x]["obj"]) for x, y in sorted(pairs.items(), key=lambda q: q[1]) if x in names and p[x] == 1]
+    near = {y: {o for _, o in objs[max(0, i - 6):i] + objs[i + 1:i + 7]} for i, (y, _) in enumerate(objs)}
+    return [x for x, y in pairs.items() if x in merged and x in names and names[x]["obj"] not in near.get(y, {names[x]["obj"]})]
+
+
 def main(target, source, chain, *specs):
     S, T = Build(source), Build(target)
+    names = {int(r["rva"], 16): r for r in read_tsv(paths.maps(source, "names.tsv")) if r["kind"] == "func"}
+    S.free = {x for x, r in names.items() if r["demangled"] and "virtual" not in r["demangled"] and "deleting dtor" not in r["demangled"]}
+    S.members = {x for x, r in names.items() if "__thiscall" in r["demangled"]}
+    S.fixed = fixed(target, names)
     votes = routes(chain, specs)
     p = {}
-    sure = one_to_one([(c.most_common(1)[0][1], x, c.most_common(1)[0][0]) for x, c in votes.items() if len(c) == 1 and x in S.F and c.most_common(1)[0][0] in T.F])
+    clear = lambda c: len(c) == 1 or c.most_common(2)[0][1] >= 3 and c.most_common(2)[1][1] == 1
+    sure = one_to_one([(c.most_common(1)[0][1], x, c.most_common(1)[0][0]) for x, c in votes.items() if clear(c) and x in S.F and c.most_common(1)[0][0] in T.F])
     for x, y in sure.items():
-        p[x] = 1.0 if votes[x][y] >= 3 else .8
-    pairs, log = dict(sure), collections.Counter(routes=len(sure))
+        p[x] = 1.0 if votes[x][y] >= 3 and len(votes[x]) == 1 else .8
+    decided = set(S.fixed.values())
+    sure = {**{x: y for x, y in sure.items() if y not in decided}, **S.fixed}
+    p.update(dict.fromkeys(S.fixed, 1.0))
+    p = {x: p[x] for x in sure}
+    pairs, log = dict(sure), collections.Counter(routes=len(sure), read=len(S.fixed))
     barred = set()
 
     def weed():
@@ -197,8 +271,7 @@ def main(target, source, chain, *specs):
     weed()
     for level in range(12):
         new = [(sum(c.values()), x, c.most_common(1)[0][0]) for x, c in extend(S, T, pairs).items() if len(c) == 1]
-        size = lambda x, y: .4 < (S.F[x]["size"] + 24) / (T.F[y]["size"] + 24) < 2.5
-        got = one_to_one([(s, x, y) for s, x, y in new if x in S.F and y in T.F and size(x, y) and (x, y) not in barred])
+        got = one_to_one([(s, x, y) for s, x, y in new if x in S.F and y in T.F and alike(S, T, x, y, 2.5) and (x, y) not in barred])
         n = {x: s for s, x, _ in new}
         for x, y in got.items():
             pairs[x], p[x] = y, .8 if n[x] >= 2 else .6
@@ -206,16 +279,25 @@ def main(target, source, chain, *specs):
         weed()
         if not got:
             break
-    names = {int(r["rva"], 16): r for r in read_tsv(paths.maps(source, "names.tsv")) if r["kind"] == "func"}
+    for x, y in pairs.items():
+        if x not in S.fixed and (other_arguments(S, T, x, y) or (likeness(S, T, x, y) or 1) < .75):
+            p[x] = .6
+        elif x not in S.fixed and x in names and "bitset<" in names[x]["demangled"]:
+            p[x] = min(p[x], .8)                                   # sized by an enumeration, which a newer build may extend
+    also = {int(r["rva"], 16) for r in read_tsv(paths.maps(source, "asm-reviews.tsv")) if r["also"]}
+    for x in moved(pairs, p, names, also):
+        p[x] = min(p[x], .8) if x not in S.fixed else p[x]
+        log["merged body, now among another file's functions"] += 1
     rows = {y: (p[x], x, names[x]) for x, y in pairs.items() if x in names}
     can = sorted(y for y, (q, x, r) in rows.items() if q == 1 and r["method"] == "read")
     held = set(random.Random(20021224).sample(can, min(HELD, len(can))))
     with open(paths.maps(target, "chain-names.tsv"), "w") as f:
         w = csv.writer(f, delimiter="\t", lineterminator="\n")
-        w.writerow(["rva", "p", "name", "demangled", "map_id", "obj", "source_rva", "source_tier", "source_method"])
+        w.writerow(["rva", "p", "name", "demangled", "map_id", "obj", "source_rva", "source_tier", "source_method", "note"])
         for y in sorted(rows):
             q, x, r = rows[y]
-            w.writerow([f"{y:x}", q, r["name"], r["demangled"], r["map_id"], r["obj"], f"{x:x}", r["tier"], r["method"]])
+            w.writerow([f"{y:x}", q, r["name"], r["demangled"], r["map_id"], r["obj"], f"{x:x}", r["tier"], r["method"],
+                        f"argument bytes {S.F[x]['ret']} there, {T.F[y]['ret']} here" if other_arguments(S, T, x, y) else ""])
     with open(paths.work(target, "posterior.tsv"), "w") as f, open(paths.work(target, "inline.tsv"), "w") as g:
         head = "rva\tmap_id\tp\tsecond\tanchor\tname\n"
         f.write(head); g.write(head)

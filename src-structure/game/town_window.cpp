@@ -1,7 +1,7 @@
 // town_window.cpp — generated source carcass, not a buildable reconstruction.
 // Source [A]: anonymous-namespace source tag: C:\work\game\town_window.cpp
 // Target: chs-1.1; sha256=749411d9854988cbdf6e4a6d3d9b67fe9bb517cf95c32840e6eb6957bb7f3c18
-// Accounted 455/698 (A:239 B:34 C:182); unaccounted 243; skipped std 309.
+// Accounted 455/698 (A:239 B:35 C:181); unaccounted 243; skipped std 309.
 // Debug signatures; arg_N names are synthetic. Bodies and initial values are unavailable.
 // map:N identifies ../symbols.tsv map_id (full signatures, evidence, and address provenance).
 // VA_CHS_1_1/DATA_CHS_1_1: absolute VAs; confidence: A/B/C. Pointer-chain evidence uses RVAs.
@@ -20,10 +20,10 @@ VA_CHS_1_1_COMPGEN(UNACCOUNTED, UNKNOWN_SIZE, STATIC_CTOR, "town_window#1")
 VA_CHS_1_1_COMPGEN(0x0081fa70, 0x1b, STATIC_INIT_DISPATCH, g_divide_button)
 
 // name:C; dyninit; see ledger; map:61356
-VA_CHS_1_1_COMPGEN(UNACCOUNTED, UNKNOWN_SIZE, STATIC_CTOR, g_divide_button)
+VA_CHS_1_1_COMPGEN(UNACCOUNTED, UNKNOWN_SIZE, STATIC_CTOR, "town_window#2")
 
 // name:C; dyninit; see ledger; map:61357
-VA_CHS_1_1_COMPGEN(UNACCOUNTED, UNKNOWN_SIZE, STATIC_ATEXIT, g_divide_button)
+VA_CHS_1_1_COMPGEN(UNACCOUNTED, UNKNOWN_SIZE, STATIC_ATEXIT, "town_window#2")
 
 // confidence:C; dyninit-dtor; owner-conf-C; map:61358; name:C (dyninit; see ledger)
 VA_CHS_1_1_COMPGEN(0x0081fa90, 0xa, STATIC_DTOR, g_divide_button)
@@ -89,40 +89,40 @@ VA_CHS_1_1_COMPGEN(UNACCOUNTED, UNKNOWN_SIZE, STATIC_ATEXIT, k_buy_building_not_
 VA_CHS_1_1_COMPGEN(0x0081fd40, 0xa, STATIC_DTOR, k_buy_building_not_owner)
 
 // confidence:C; dyninit-init; owner-conf-C; map:61379; name:C (dyninit; see ledger)
-VA_CHS_1_1_COMPGEN(0x0081fd50, 0x11, STATIC_INIT_DISPATCH, g_interface_1024)
+VA_CHS_1_1_COMPGEN(0x0081fd50, 0x11, STATIC_INIT_DISPATCH, g_interface_800)
 
 // confidence:C; dyninit-ctor; owner-conf-C; map:61380; name:C (dyninit; see ledger)
-VA_CHS_1_1_COMPGEN(0x0081fd70, 0xd8, STATIC_CTOR, g_interface_1024)
+VA_CHS_1_1_COMPGEN(0x0081fd70, 0xd8, STATIC_CTOR, g_interface_800)
 
 // name:C; dyninit; see ledger; map:61381
-VA_CHS_1_1_COMPGEN(UNACCOUNTED, UNKNOWN_SIZE, STATIC_ATEXIT, g_interface_1024)
-
-// confidence:C; dyninit-dtor; owner-conf-C; map:61382; name:C (dyninit; see ledger)
-VA_CHS_1_1_COMPGEN(0x0081fe50, 0xa, STATIC_DTOR, g_interface_1024)
-
-// confidence:C; dyninit-init; owner-conf-C; map:61383; name:C (dyninit; see ledger)
-VA_CHS_1_1_COMPGEN(0x0081fe60, 0x11, STATIC_INIT_DISPATCH, g_interface_1280)
-
-// confidence:C; dyninit-ctor; owner-conf-C; map:61384; name:C (dyninit; see ledger)
-VA_CHS_1_1_COMPGEN(0x0081fe80, 0xd8, STATIC_CTOR, g_interface_1280)
-
-// name:C; dyninit; see ledger; map:61385
-VA_CHS_1_1_COMPGEN(UNACCOUNTED, UNKNOWN_SIZE, STATIC_ATEXIT, g_interface_1280)
-
-// confidence:C; dyninit-dtor; owner-conf-C; map:61386; name:C (dyninit; see ledger)
-VA_CHS_1_1_COMPGEN(0x0081ff60, 0xa, STATIC_DTOR, g_interface_1280)
-
-// confidence:C; dyninit-init; owner-conf-C; map:61387; name:C (dyninit; see ledger)
-VA_CHS_1_1_COMPGEN(0x0081ff70, 0x11, STATIC_INIT_DISPATCH, g_interface_800)
-
-// confidence:C; dyninit-ctor; owner-conf-C; map:61388; name:C (dyninit; see ledger)
-VA_CHS_1_1_COMPGEN(0x0081ff90, 0xd8, STATIC_CTOR, g_interface_800)
-
-// name:C; dyninit; see ledger; map:61389
 VA_CHS_1_1_COMPGEN(UNACCOUNTED, UNKNOWN_SIZE, STATIC_ATEXIT, g_interface_800)
 
+// confidence:C; dyninit-dtor; owner-conf-C; map:61382; name:C (dyninit; see ledger)
+VA_CHS_1_1_COMPGEN(0x0081fe50, 0xa, STATIC_DTOR, g_interface_800)
+
+// confidence:C; dyninit-init; owner-conf-C; map:61383; name:C (dyninit; see ledger)
+VA_CHS_1_1_COMPGEN(0x0081fe60, 0x11, STATIC_INIT_DISPATCH, g_interface_1024)
+
+// confidence:C; dyninit-ctor; owner-conf-C; map:61384; name:C (dyninit; see ledger)
+VA_CHS_1_1_COMPGEN(0x0081fe80, 0xd8, STATIC_CTOR, g_interface_1024)
+
+// name:C; dyninit; see ledger; map:61385
+VA_CHS_1_1_COMPGEN(UNACCOUNTED, UNKNOWN_SIZE, STATIC_ATEXIT, g_interface_1024)
+
+// confidence:C; dyninit-dtor; owner-conf-C; map:61386; name:C (dyninit; see ledger)
+VA_CHS_1_1_COMPGEN(0x0081ff60, 0xa, STATIC_DTOR, g_interface_1024)
+
+// confidence:C; dyninit-init; owner-conf-C; map:61387; name:C (dyninit; see ledger)
+VA_CHS_1_1_COMPGEN(0x0081ff70, 0x11, STATIC_INIT_DISPATCH, g_interface_1280)
+
+// confidence:C; dyninit-ctor; owner-conf-C; map:61388; name:C (dyninit; see ledger)
+VA_CHS_1_1_COMPGEN(0x0081ff90, 0xd8, STATIC_CTOR, g_interface_1280)
+
+// name:C; dyninit; see ledger; map:61389
+VA_CHS_1_1_COMPGEN(UNACCOUNTED, UNKNOWN_SIZE, STATIC_ATEXIT, g_interface_1280)
+
 // confidence:C; dyninit-dtor; owner-conf-C; map:61390; name:C (dyninit; see ledger)
-VA_CHS_1_1_COMPGEN(0x00820070, 0xa, STATIC_DTOR, g_interface_800)
+VA_CHS_1_1_COMPGEN(0x00820070, 0xa, STATIC_DTOR, g_interface_1280)
 
 // confidence:C; dyninit-init; owner-conf-C; map:61391; name:C (dyninit; see ledger)
 VA_CHS_1_1_COMPGEN(0x00820080, 0x11, STATIC_INIT_DISPATCH, "town_window#11")
@@ -3195,7 +3195,7 @@ DATA_CHS_1_1_COMPGEN(0x009d6818, "t_add_handler<t_button*> `RTTI Type Descriptor
 // === .bss (14 symbols) ===
 
 // confidence:C; dyninit-global; owner-conf-C; map:60415
-DATA_CHS_1_1(0x00a18a40)
+DATA_CHS_1_1(0x00a184a0)
 t_bitmap_group_cache g_interface_1024; // Initial value unavailable.
 
 // confidence:B; dyninit-global; owner-conf-B; map:60416
@@ -3207,7 +3207,7 @@ DATA_CHS_1_1(0x00a186b0)
 t_button_cache const k_move_up_button; // Initial value unavailable.
 
 // confidence:C; dyninit-global; owner-conf-C; map:60418
-DATA_CHS_1_1(0x00a184a0)
+DATA_CHS_1_1(0x00a18708)
 t_bitmap_group_cache g_interface_1280; // Initial value unavailable.
 
 namespace {
@@ -3231,14 +3231,14 @@ DATA_CHS_1_1(0x00a18870)
 t_external_string const k_buy_building_not_owner; // Initial value unavailable.
 
 // confidence:C; dyninit-global; owner-conf-C; map:60423
-DATA_CHS_1_1(0x00a18708)
+DATA_CHS_1_1(0x00a18a40)
 t_bitmap_group_cache g_interface_800; // Initial value unavailable.
 
 // confidence:B; dyninit-global; owner-conf-B; map:60424
 DATA_CHS_1_1(0x00a18a48)
 t_button_cache const k_move_garrison_down_button; // Initial value unavailable.
 
-// confidence:C; dyninit-global; owner-conf-C; map:60425
+// confidence:B; dyninit-global; owner-conf-B; map:60425
 DATA_CHS_1_1(0x00a18a68)
 t_button_cache g_divide_button; // Initial value unavailable.
 

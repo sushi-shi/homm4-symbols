@@ -89,7 +89,7 @@ adventure_events_spells_effect.obj	game/adventure_events_spells_effect.cpp	A	ano
 adventure_events_teleport.obj	game/adventure_events_teleport.cpp	B	inferred .cpp basename from map object; extension not recorded	87	28	1	27	19	8	14	4	1	0
 adventure_events_update.obj	game/adventure_events_update.cpp	B	inferred .cpp basename from map object; extension not recorded	88	26	1	25	19	6	14	4	1	0
 adventure_events_visiblity.obj	game/adventure_events_visiblity.cpp	B	inferred .cpp basename from map object; extension not recorded	89	27	1	26	18	8	14	3	1	0
-adventure_frame.obj	game/adventure_frame.cpp	A	anonymous-namespace source tag: C:\work\game\adventure_frame.cpp	90	1963	165	1798	989	809	500	42	447	0
+adventure_frame.obj	game/adventure_frame.cpp	A	anonymous-namespace source tag: C:\work\game\adventure_frame.cpp	90	1963	165	1798	987	811	500	42	445	0
 adventure_map.obj	game/adventure_map.cpp	A	anonymous-namespace source tag: C:\work\game\adventure_map.cpp	91	2524	1684	840	354	486	348	4	2	0
 adventure_map_window.obj	game/adventure_map_window.cpp	B	inferred .cpp basename from map object; extension not recorded	92	237	13	224	141	83	95	18	28	0
 adventure_map_window_base.obj	game/adventure_map_window_base.cpp	B	inferred .cpp basename from map object; extension not recorded	93	27	1	26	14	12	9	4	1	0
@@ -129,7 +129,7 @@ attack.obj	game/attack.cpp	A	anonymous-namespace source tag: C:\work\game\attack
 attackable_object.obj	game/attackable_object.cpp	B	inferred .cpp basename from map object; extension not recorded	127	31	1	30	13	17	6	1	6	0
 attackable_obstacle.obj	game/attackable_obstacle.cpp	B	inferred .cpp basename from map object; extension not recorded	128	112	26	86	51	35	29	13	9	0
 automatic_spells.obj	game/automatic_spells.cpp	B	inferred .cpp basename from map object; extension not recorded	129	50	41	9	3	6	2	1	0	0
-basic_dialog.obj	game/basic_dialog.cpp	B	inferred .cpp basename from map object; extension not recorded	130	268	8	260	160	100	102	34	24	0
+basic_dialog.obj	game/basic_dialog.cpp	B	inferred .cpp basename from map object; extension not recorded	130	268	8	260	160	100	102	42	16	0
 battlefield.obj	game/battlefield.cpp	A	anonymous-namespace source tag: C:\work\game\battlefield.cpp	131	2200	577	1623	928	695	741	43	144	0
 battlefield_cell.obj	game/battlefield_cell.cpp	B	inferred .cpp basename from map object; extension not recorded	132	35	3	32	24	8	16	2	6	0
 battlefield_metrics.obj	game/battlefield_metrics.cpp	B	inferred .cpp basename from map object; extension not recorded	133	17	0	17	9	8	2	1	6	0
@@ -154,7 +154,7 @@ bitmap_pool.obj	game/bitmap_pool.cpp	A	anonymous-namespace source tag: C:\work\g
 bitmap_raw.obj	game/bitmap_raw.cpp	A	anonymous-namespace source tag: C:\work\game\bitmap_raw.cpp	152	60	1	59	35	24	32	3	0	0
 bitmap_raw_cache.obj	game/bitmap_raw_cache.cpp	A	anonymous-namespace source tag: C:\work\game\bitmap_raw_cache.cpp	153	71	1	70	45	25	41	4	0	0
 bitmap_raw_window.obj	game/bitmap_raw_window.cpp	B	inferred .cpp basename from map object; extension not recorded	154	20	1	19	10	9	7	3	0	0
-blacksmith_window.obj	game/blacksmith_window.cpp	B	inferred .cpp basename from map object; extension not recorded	155	185	2	183	107	76	72	19	16	0
+blacksmith_window.obj	game/blacksmith_window.cpp	B	inferred .cpp basename from map object; extension not recorded	155	185	2	183	106	77	72	19	15	0
 blend_window.obj	game/blend_window.cpp	B	inferred .cpp basename from map object; extension not recorded	156	14	1	13	9	4	7	2	0	0
 blended_bitmap_window.obj	game/blended_bitmap_window.cpp	B	inferred .cpp basename from map object; extension not recorded	157	15	1	14	11	3	9	2	0	0
 bool_array.obj	game/bool_array.cpp	B	inferred .cpp basename from map object; extension not recorded	158	2	0	2	2	0	2	0	0	0
@@ -171,7 +171,7 @@ campaign_file.obj	game/campaign_file.cpp	A	anonymous-namespace source tag: C:\wo
 campaign_file_header.obj	game/campaign_file_header.cpp	A	anonymous-namespace source tag: C:\work\game\campaign_file_header.cpp	169	288	51	237	117	120	110	3	4	0
 campaign_file_ref.obj	game/campaign_file_ref.cpp	A	anonymous-namespace source tag: C:\work\game\campaign_file_ref.cpp	170	54	1	53	33	20	29	4	0	0
 campfire.obj	game/campfire.cpp	B	inferred .cpp basename from map object; extension not recorded	171	39	1	38	25	13	18	6	1	0
-can_cast.obj	game/can_cast.cpp	B	inferred .cpp basename from map object; extension not recorded	172	314	2	312	220	92	29	9	182	0
+can_cast.obj	game/can_cast.cpp	B	inferred .cpp basename from map object; extension not recorded	172	314	2	312	219	93	29	9	181	0
 caravan.obj	game/caravan.cpp	B	inferred .cpp basename from map object; extension not recorded	173	38	1	37	25	12	20	4	1	0
 caravan_set.obj	game/caravan_set.cpp	A	anonymous-namespace source tag: C:\work\game\caravan_set.cpp	174	17	6	11	7	4	6	1	0	0
 carryover_data.obj	game/carryover_data.cpp	A	anonymous-namespace source tag: C:\work\game\carryover_data.cpp	175	113	63	50	29	21	27	2	0	0
@@ -224,7 +224,7 @@ combat_sounds.obj	game/combat_sounds.cpp	B	inferred .cpp basename from map objec
 combat_spell.obj	game/combat_spell.cpp	A	anonymous-namespace source tag: C:\work\game\combat_spell.cpp	222	153	1	152	92	60	61	7	24	0
 combat_spell_cell_target.obj	game/combat_spell_cell_target.cpp	B	inferred .cpp basename from map object; extension not recorded	223	29	1	28	21	7	13	2	6	0
 combat_spell_registration.obj	game/combat_spell_registration.cpp	B	inferred .cpp basename from map object; extension not recorded	224	4	0	4	3	1	3	0	0	0
-combat_spell_single_target.obj	game/combat_spell_single_target.cpp	A	anonymous-namespace source tag: C:\work\game\combat_spell_single_target.cpp	225	1560	3	1557	1147	410	898	176	73	0
+combat_spell_single_target.obj	game/combat_spell_single_target.cpp	A	anonymous-namespace source tag: C:\work\game\combat_spell_single_target.cpp	225	1560	3	1557	1134	423	898	181	55	0
 combat_start_position.obj	game/combat_start_position.cpp	B	inferred .cpp basename from map object; extension not recorded	226	5	1	4	3	1	0	1	2	0
 combat_terrain_map.obj	game/combat_terrain_map.cpp	B	inferred .cpp basename from map object; extension not recorded	227	59	33	26	14	12	7	1	6	0
 combat_user_action.obj	game/combat_user_action.cpp	A	anonymous-namespace source tag: C:\work\game\combat_user_action.cpp	228	128	1	127	83	44	54	11	18	0
@@ -263,7 +263,7 @@ dialog_blacksmith.obj	game/dialog_blacksmith.cpp	B	inferred .cpp basename from m
 dialog_booty.obj	game/dialog_booty.cpp	A	anonymous-namespace source tag: C:\work\game\dialog_booty.cpp	261	68	1	67	47	20	38	4	5	0
 dialog_box.obj	game/dialog_box.cpp	B	inferred .cpp basename from map object; extension not recorded	262	18	1	17	12	5	6	4	2	0
 dialog_box_bitmaps.obj	game/dialog_box_bitmaps.cpp	B	inferred .cpp basename from map object; extension not recorded	263	12	1	11	9	2	8	1	0	0
-dialog_campaign.obj	game/dialog_campaign.cpp	A	anonymous-namespace source tag: C:\work\game\dialog_campaign.cpp	264	180	2	178	115	63	60	7	48	0
+dialog_campaign.obj	game/dialog_campaign.cpp	A	anonymous-namespace source tag: C:\work\game\dialog_campaign.cpp	264	180	2	178	114	64	60	7	47	0
 dialog_campaign_score.obj	game/dialog_campaign_score.cpp	B	inferred .cpp basename from map object; extension not recorded	265	128	44	84	45	39	27	5	13	0
 dialog_campaign_selection.obj	game/dialog_campaign_selection.cpp	B	inferred .cpp basename from map object; extension not recorded	266	89	1	88	57	31	25	4	28	0
 dialog_caravan_arrivals.obj	game/dialog_caravan_arrivals.cpp	B	inferred .cpp basename from map object; extension not recorded	267	131	20	111	68	43	44	7	17	0
@@ -282,7 +282,7 @@ dialog_file.obj	game/dialog_file.cpp	B	inferred .cpp basename from map object; e
 dialog_full_army.obj	game/dialog_full_army.cpp	B	inferred .cpp basename from map object; extension not recorded	280	60	1	59	41	18	28	4	9	0
 dialog_garrison.obj	game/dialog_garrison.cpp	B	inferred .cpp basename from map object; extension not recorded	281	155	1	154	92	62	71	13	8	0
 dialog_high_score.obj	game/dialog_high_score.cpp	A	anonymous-namespace source tag: C:\work\game\dialog_high_score.cpp	282	108	1	107	70	37	32	9	29	0
-dialog_kingdom_trade.obj	game/dialog_kingdom_trade.cpp	B	inferred .cpp basename from map object; extension not recorded	283	97	16	81	52	29	38	6	8	0
+dialog_kingdom_trade.obj	game/dialog_kingdom_trade.cpp	B	inferred .cpp basename from map object; extension not recorded	283	97	16	81	52	29	38	10	4	0
 dialog_load_game.obj	game/dialog_load_game.cpp	B	inferred .cpp basename from map object; extension not recorded	284	47	3	44	31	13	17	5	9	0
 dialog_magic_gem.obj	game/dialog_magic_gem.cpp	B	inferred .cpp basename from map object; extension not recorded	285	48	1	47	31	16	27	4	0	0
 dialog_magic_university.obj	game/dialog_magic_university.cpp	B	inferred .cpp basename from map object; extension not recorded	286	4	2	2	2	0	1	1	0	0
@@ -295,7 +295,7 @@ dialog_save_game.obj	game/dialog_save_game.cpp	B	inferred .cpp basename from map
 dialog_school_of_magic.obj	game/dialog_school_of_magic.cpp	B	inferred .cpp basename from map object; extension not recorded	293	67	1	66	42	24	34	5	3	0
 dialog_score.obj	game/dialog_score.cpp	B	inferred .cpp basename from map object; extension not recorded	294	208	1	207	141	66	30	5	106	0
 dialog_teleporter_entrance.obj	game/dialog_teleporter_entrance.cpp	A	anonymous-namespace source tag: C:\work\game\dialog_teleporter_entrance.cpp	295	191	88	103	64	39	47	16	1	0
-dialog_tree_of_knowledge.obj	game/dialog_tree_of_knowledge.cpp	B	inferred .cpp basename from map object; extension not recorded	296	61	1	60	42	18	28	4	10	0
+dialog_tree_of_knowledge.obj	game/dialog_tree_of_knowledge.cpp	B	inferred .cpp basename from map object; extension not recorded	296	61	1	60	41	19	28	4	9	0
 dialog_view_world.obj	game/dialog_view_world.cpp	A	anonymous-namespace source tag: C:\work\game\dialog_view_world.cpp	297	368	30	338	206	132	156	41	9	0
 dialog_war_institute.obj	game/dialog_war_institute.cpp	B	inferred .cpp basename from map object; extension not recorded	298	59	5	54	36	18	26	4	6	0
 dib_section.obj	game/dib_section.cpp	B	inferred .cpp basename from map object; extension not recorded	299	26	1	25	10	15	9	1	0	0
@@ -331,7 +331,7 @@ gateway_base.obj	game/gateway_base.cpp	A	anonymous-namespace source tag: C:\work
 get_artifact_damage_modifier.obj	game/get_artifact_damage_modifier.cpp	A	anonymous-namespace source tag: C:\work\game\get_artifact_damage_modifier.cpp	329	247	12	235	156	79	138	9	9	0
 global_event.obj	game/global_event.cpp	A	anonymous-namespace source tag: C:\work\game\global_event.cpp	330	31	11	20	10	10	9	1	0	0
 help_balloon.obj	game/help_balloon.cpp	B	inferred .cpp basename from map object; extension not recorded	331	20	1	19	17	2	14	3	0	0
-hero.obj	game/hero.cpp	A	anonymous-namespace source tag: C:\work\game\hero.cpp	332	496	190	306	187	119	139	5	43	0
+hero.obj	game/hero.cpp	A	anonymous-namespace source tag: C:\work\game\hero.cpp	332	496	190	306	186	120	139	5	42	0
 hero_class_properties.obj	game/hero_class_properties.cpp	A	anonymous-namespace source tag: C:\work\game\hero_class_properties.cpp	333	87	48	39	29	10	26	1	2	0
 hero_events.obj	game/hero_events.cpp	A	anonymous-namespace source tag: C:\work\game\hero_events.cpp	334	9	1	8	8	0	7	1	0	0
 hero_keyword_replacer.obj	game/hero_keyword_replacer.cpp	B	inferred .cpp basename from map object; extension not recorded	335	32	2	30	25	5	11	2	12	0
@@ -345,14 +345,14 @@ image_sequence.obj	game/image_sequence.cpp	A	anonymous-namespace source tag: C:\
 interface_help.obj	game/interface_help.cpp	A	anonymous-namespace source tag: C:\work\game\interface_help.cpp	343	187	134	53	30	23	24	3	3	0
 isometric_map.obj	game/isometric_map.cpp	B	inferred .cpp basename from map object; extension not recorded	344	50	28	22	11	11	10	1	0	0
 keyword_replacer.obj	game/keyword_replacer.cpp	B	inferred .cpp basename from map object; extension not recorded	345	40	8	32	27	5	17	5	5	0
-kingdom_overview_window.obj	game/kingdom_overview_window.cpp	A	anonymous-namespace source tag: C:\work\game\kingdom_overview_window.cpp	346	405	42	363	220	143	164	34	22	0
+kingdom_overview_window.obj	game/kingdom_overview_window.cpp	A	anonymous-namespace source tag: C:\work\game\kingdom_overview_window.cpp	346	405	42	363	217	146	164	22	31	0
 library.obj	game/library.cpp	B	inferred .cpp basename from map object; extension not recorded	347	70	1	69	26	43	20	5	1	0
 lighthouse.obj	game/lighthouse.cpp	A	anonymous-namespace source tag: C:\work\game\lighthouse.cpp	348	48	1	47	26	21	16	9	1	0
 link_type.obj	game/link_type.cpp	B	inferred .cpp basename from map object; extension not recorded	349	6	1	5	2	3	1	1	0	0
 linkage_data.obj	game/linkage_data.cpp	B	inferred .cpp basename from map object; extension not recorded	350	14	1	13	8	5	5	2	1	0
 luck_icon_window.obj	game/luck_icon_window.cpp	B	inferred .cpp basename from map object; extension not recorded	351	25	1	24	19	5	8	2	9	0
 luck_object.obj	game/luck_object.cpp	A	anonymous-namespace source tag: C:\work\game\luck_object.cpp	352	164	1	163	101	62	75	16	10	0
-mage_guild_window.obj	game/mage_guild_window.cpp	A	anonymous-namespace source tag: C:\work\game\mage_guild_window.cpp	353	299	45	254	155	99	103	22	30	0
+mage_guild_window.obj	game/mage_guild_window.cpp	A	anonymous-namespace source tag: C:\work\game\mage_guild_window.cpp	353	299	45	254	154	100	103	22	29	0
 magic_mirror.obj	game/magic_mirror.cpp	B	inferred .cpp basename from map object; extension not recorded	354	44	1	43	31	12	22	3	6	0
 magic_university.obj	game/magic_university.cpp	A	anonymous-namespace source tag: C:\work\game\magic_university.cpp	355	128	8	120	58	62	39	18	1	0
 main_menu.obj	game/main_menu.cpp	A	anonymous-namespace source tag: C:\work\game\main_menu.cpp	356	348	39	309	179	130	84	12	83	0
@@ -378,7 +378,7 @@ mine.obj	game/mine.cpp	A	anonymous-namespace source tag: C:\work\game\mine.cpp	3
 mini_map_renderer.obj	game/mini_map_renderer.cpp	A	anonymous-namespace source tag: C:\work\game\mini_map_renderer.cpp	376	297	115	182	101	81	74	26	1	0
 mini_map_window.obj	game/mini_map_window.cpp	B	inferred .cpp basename from map object; extension not recorded	377	33	1	32	21	11	15	5	1	0
 missile_type.obj	game/missile_type.cpp	B	inferred .cpp basename from map object; extension not recorded	378	8	1	7	4	3	2	2	0	0
-morale_icon_window.obj	game/morale_icon_window.cpp	B	inferred .cpp basename from map object; extension not recorded	379	48	1	47	40	7	20	3	17	0
+morale_icon_window.obj	game/morale_icon_window.cpp	B	inferred .cpp basename from map object; extension not recorded	379	48	1	47	40	7	20	11	9	0
 mouse_window.obj	game/mouse_window.cpp	B	inferred .cpp basename from map object; extension not recorded	380	11	0	11	8	3	7	1	0	0
 move_missile.obj	game/move_missile.cpp	B	inferred .cpp basename from map object; extension not recorded	381	33	1	32	19	13	10	3	6	0
 mp3_stream.obj	game/mp3_stream.cpp	A	anonymous-namespace source tag: C:\work\game\mp3_stream.cpp	382	57	0	57	26	31	24	2	0	0
@@ -386,8 +386,8 @@ music.obj	game/music.cpp	A	anonymous-namespace source tag: C:\work\game\music.cp
 network_event.obj	game/network_event.cpp	B	inferred .cpp basename from map object; extension not recorded	384	2	0	2	2	0	2	0	0	0
 network_session.obj	game/network_session.cpp	B	inferred .cpp basename from map object; extension not recorded	385	78	30	48	34	14	28	2	4	0
 new_game_details.obj	game/new_game_details.cpp	B	inferred .cpp basename from map object; extension not recorded	386	116	1	115	74	41	40	4	30	0
-new_map_dialog.obj	game/new_map_dialog.cpp	A	anonymous-namespace source tag: C:\work\game\new_map_dialog.cpp	387	461	129	332	196	136	143	22	31	0
-new_map_options_dialog.obj	game/new_map_options_dialog.cpp	A	anonymous-namespace source tag: C:\work\game\new_map_options_dialog.cpp	388	278	22	256	170	86	67	10	93	0
+new_map_dialog.obj	game/new_map_dialog.cpp	A	anonymous-namespace source tag: C:\work\game\new_map_dialog.cpp	387	461	129	332	194	138	143	22	29	0
+new_map_options_dialog.obj	game/new_map_options_dialog.cpp	A	anonymous-namespace source tag: C:\work\game\new_map_options_dialog.cpp	388	278	22	256	167	89	67	10	90	0
 null_grail_data_source.obj	game/null_grail_data_source.cpp	B	inferred .cpp basename from map object; extension not recorded	389	13	0	13	10	3	10	0	0	0
 obelisk_data.obj	game/obelisk_data.cpp	B	inferred .cpp basename from map object; extension not recorded	390	24	14	10	6	4	5	1	0	0
 obelisk_marker.obj	game/obelisk_marker.cpp	A	anonymous-namespace source tag: C:\work\game\obelisk_marker.cpp	391	49	2	47	26	21	17	8	1	0
@@ -535,7 +535,7 @@ spellbook_window.obj	game/spellbook_window.cpp	A	anonymous-namespace source tag:
 split_creatures_dialog.obj	game/split_creatures_dialog.cpp	B	inferred .cpp basename from map object; extension not recorded	533	33	1	32	23	9	17	3	3	0
 standard_c_file.obj	game/standard_c_file.cpp	B	inferred .cpp basename from map object; extension not recorded	534	19	1	18	16	2	14	2	0	0
 standard_campaign_id.obj	game/standard_campaign_id.cpp	B	inferred .cpp basename from map object; extension not recorded	535	6	1	5	4	1	3	1	0	0
-standard_fonts.obj	game/standard_fonts.cpp	A	anonymous-namespace source tag: C:\work\game\standard_fonts.cpp	536	92	9	83	64	19	1	0	63	0
+standard_fonts.obj	game/standard_fonts.cpp	A	anonymous-namespace source tag: C:\work\game\standard_fonts.cpp	536	92	9	83	60	23	1	44	15	0
 stationary_adventure_object.obj	game/stationary_adventure_object.cpp	B	inferred .cpp basename from map object; extension not recorded	537	32	1	31	16	15	8	7	1	0
 stationary_combat_object.obj	game/stationary_combat_object.cpp	B	inferred .cpp basename from map object; extension not recorded	538	67	2	65	43	22	30	3	10	0
 steal_enchantment.obj	game/steal_enchantment.cpp	A	anonymous-namespace source tag: C:\work\game\steal_enchantment.cpp	539	86	2	84	57	27	40	6	11	0
@@ -562,13 +562,13 @@ timed_window.obj	game/timed_window.cpp	B	inferred .cpp basename from map object;
 toggle_button.obj	game/toggle_button.cpp	B	inferred .cpp basename from map object; extension not recorded	560	18	1	17	15	2	12	3	0	0
 town.obj	game/town.cpp	A	anonymous-namespace source tag: C:\work\game\town.cpp	561	680	182	498	305	193	179	41	85	0
 town_drawing.obj	game/town_drawing.cpp	A	anonymous-namespace source tag: C:\work\game\town_drawing.cpp	562	9	2	7	5	2	4	1	0	0
-town_list_window.obj	game/town_list_window.cpp	A	anonymous-namespace source tag: C:\work\game\town_list_window.cpp	563	155	47	108	67	41	42	10	15	0
+town_list_window.obj	game/town_list_window.cpp	A	anonymous-namespace source tag: C:\work\game\town_list_window.cpp	563	155	47	108	66	42	42	14	10	0
 town_prison_window.obj	game/town_prison_window.cpp	A	anonymous-namespace source tag: C:\work\game\town_prison_window.cpp	564	105	19	86	55	31	34	14	7	0
 town_properties.obj	game/town_properties.cpp	B	inferred .cpp basename from map object; extension not recorded	565	9	1	8	6	2	5	1	0	0
 town_school_skills.obj	game/town_school_skills.cpp	B	inferred .cpp basename from map object; extension not recorded	566	6	1	5	5	0	4	1	0	0
 town_type.obj	game/town_type.cpp	B	inferred .cpp basename from map object; extension not recorded	567	4	1	3	2	1	1	1	0	0
 town_type_set.obj	game/town_type_set.cpp	B	inferred .cpp basename from map object; extension not recorded	568	5	1	4	2	2	1	1	0	0
-town_window.obj	game/town_window.cpp	A	anonymous-namespace source tag: C:\work\game\town_window.cpp	569	1007	309	698	455	243	239	34	182	0
+town_window.obj	game/town_window.cpp	A	anonymous-namespace source tag: C:\work\game\town_window.cpp	569	1007	309	698	455	243	239	35	181	0
 transition_calculator.obj	game/transition_calculator.cpp	A	anonymous-namespace source tag: C:\work\game\transition_calculator.cpp	570	227	84	143	46	97	41	2	3	0
 transition_coordinates.obj	game/transition_coordinates.cpp	B	inferred .cpp basename from map object; extension not recorded	571	6	0	6	2	4	2	0	0	0
 transition_mask.obj	game/transition_mask.cpp	B	inferred .cpp basename from map object; extension not recorded	572	78	49	29	11	18	9	1	1	0

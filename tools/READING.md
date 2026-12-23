@@ -129,8 +129,13 @@ Complete has the two expansions: about four in five functions still have a map s
   in the same slot of related classes. With two votes or more and none against it was
   right in 1,197 of 1,201 tests; the other four are small bodies merged with an unrelated function. Its class comes
   from the exe's own type data. Take it, but look at the body.
-- **Classes changed.** If the exe's own class (in `vtable=`) differs from the class in the map symbol, the exe is
-  right: `new` with the class the exe gives (`t_script_action<52>::write`), not the map symbol.
+- **`changed`**: the function of map symbol `map_id`, but its signature or class is another one now. `name` holds the
+  new declaration, `evidence` says what changed. Typical cases:
+    - another number of arguments (`ret` differs, `check` refuses the map id). Dialogs whose class now also derives
+      from `t_adventure_frame_listener` take a `t_adventure_frame *`; `read_data` functions take a version.
+    - the exe's own class (in `vtable=`) differs from the class of the map symbol: the exe is right
+      (`t_script_action<52>::write`).
+    - a size in a template: enumerations grew, so `bitset<67>` is now 74 and `bitset<232>` is 248. Read the constant.
 - **`new`**: no map symbol exists. Write a full declaration in `name`, in the style of the code base (`snake_case`,
   classes `t_...`): `virtual void __thiscall t_quest_window::on_idle(void)`, `bool __cdecl is_expansion_active(int)`.
   The class: from the vtable, from the type a caller passes in ECX, or from the constructor. A file-static helper
@@ -139,6 +144,13 @@ Complete has the two expansions: about four in five functions still have a map s
                     library template with its type, a text that names it
     - `described:`  you chose the name for what the code does
   Search the map first (`sym REGEX`): most small functions of an old class are old. Two different functions never get the same declaration.
+  Then search what other readers chose (`asmview.py complete-3.0 chosen REGEX`): one class or slot gets one name in
+  all packets.
+- **Script actions** have other slots here: 3 read, 4 read_from_map, 5 write, 6 add_icons, 7 to 11 execute for global,
+  army, object, town, hero (each with the execution context by reference), 12 finish_execute, which runs after the dialog.
+- **Merged bodies.** The linker keeps the first of several equal bodies, and that can be another one than in chs-1.1. The
+  name that fits this place (obj, neighbours, table slot) goes into `map_id`, the old one into `also`.
+- `map::~map` calls `begin` (de90); `_Tree::~_Tree` does the same work without that call.
 - Do not invent when the purpose is unclear: `unsure`, with what the code does in the evidence.
 
 ## Verdicts
@@ -152,6 +164,7 @@ one row for **every** release function printed in the packet that is not marked 
 - `confirmed`  the code does what the proposed guess says
 - `renamed`    the code is another map symbol (or had no guess): `map_id` says which
 - `rejected`   the guess is wrong and you cannot prove another symbol; leave `map_id` empty
+- `changed`    (newer builds) map symbol `map_id` with another signature or class: `name` holds the new declaration
 - `new`        (newer builds) no map symbol: `name` holds the declaration, `map_id` stays empty
 - `unsure`     not decided; `map_id` = best candidate or empty
 - A piece of another function, or data, is `rejected` with an empty `map_id` and evidence that

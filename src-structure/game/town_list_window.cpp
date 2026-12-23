@@ -1,7 +1,7 @@
 // town_list_window.cpp — generated source carcass, not a buildable reconstruction.
 // Source [A]: anonymous-namespace source tag: C:\work\game\town_list_window.cpp
 // Target: chs-1.1; sha256=749411d9854988cbdf6e4a6d3d9b67fe9bb517cf95c32840e6eb6957bb7f3c18
-// Accounted 67/108 (A:42 B:10 C:15); unaccounted 41; skipped std 47.
+// Accounted 66/108 (A:42 B:14 C:10); unaccounted 42; skipped std 47.
 // Debug signatures; arg_N names are synthetic. Bodies and initial values are unavailable.
 // map:N identifies ../symbols.tsv map_id (full signatures, evidence, and address provenance).
 // VA_CHS_1_1/DATA_CHS_1_1: absolute VAs; confidence: A/B/C. Pointer-chain evidence uses RVAs.
@@ -29,27 +29,27 @@ VA_CHS_1_1_COMPGEN(UNACCOUNTED, UNKNOWN_SIZE, STATIC_ATEXIT, g_small_town_list_b
 VA_CHS_1_1_COMPGEN(0x008190f0, 0xa, STATIC_DTOR, g_small_town_list_bitmaps)
 
 // confidence:C; dyninit-init; owner-conf-C; map:61675; name:C (dyninit; see ledger)
-VA_CHS_1_1_COMPGEN(0x00819100, 0x11, STATIC_INIT_DISPATCH, g_town_marker)
+VA_CHS_1_1_COMPGEN(0x00819100, 0x11, STATIC_INIT_DISPATCH, "town_list_window#3")
 
 // confidence:C; dyninit-ctor; owner-conf-C; map:61676; name:C (dyninit; see ledger)
-VA_CHS_1_1_COMPGEN(0x00819120, 0x138, STATIC_CTOR, g_town_marker)
+VA_CHS_1_1_COMPGEN(0x00819120, 0x138, STATIC_CTOR, "town_list_window#3")
 
 // name:C; dyninit; see ledger; map:61677
-VA_CHS_1_1_COMPGEN(UNACCOUNTED, UNKNOWN_SIZE, STATIC_ATEXIT, g_town_marker)
+VA_CHS_1_1_COMPGEN(UNACCOUNTED, UNKNOWN_SIZE, STATIC_ATEXIT, "town_list_window#3")
 
 // confidence:C; dyninit-dtor; owner-conf-C; map:61678; name:C (dyninit; see ledger)
-VA_CHS_1_1_COMPGEN(0x00819260, 0xa, STATIC_DTOR, g_town_marker)
+VA_CHS_1_1_COMPGEN(0x00819260, 0xa, STATIC_DTOR, "town_list_window#3")
 
-// confidence:C; dyninit-init; owner-conf-C; map:61679; name:C (dyninit; see ledger)
+// confidence:B; dyninit-init; owner-conf-B; map:61679; name:B (dyninit; see ledger)
 VA_CHS_1_1_COMPGEN(0x00819270, 0x11, STATIC_INIT_DISPATCH, g_town_list_bitmaps)
 
-// confidence:C; dyninit-ctor; owner-conf-C; map:61680; name:C (dyninit; see ledger)
+// confidence:B; dyninit-ctor; owner-conf-B; map:61680; name:B (dyninit; see ledger)
 VA_CHS_1_1_COMPGEN(0x00819290, 0xd8, STATIC_CTOR, g_town_list_bitmaps)
 
-// name:C; dyninit; see ledger; map:61681
+// name:B; dyninit; see ledger; map:61681
 VA_CHS_1_1_COMPGEN(UNACCOUNTED, UNKNOWN_SIZE, STATIC_ATEXIT, g_town_list_bitmaps)
 
-// confidence:C; dyninit-dtor; owner-conf-C; map:61682; name:C (dyninit; see ledger)
+// confidence:B; dyninit-dtor; owner-conf-B; map:61682; name:B (dyninit; see ledger)
 VA_CHS_1_1_COMPGEN(0x00819370, 0xa, STATIC_DTOR, g_town_list_bitmaps)
 
 // confidence:C; dyninit-init; owner-conf-C; map:61683; name:C (dyninit; see ledger)
@@ -525,7 +525,7 @@ DATA_CHS_1_1_COMPGEN(0x009d57d8, "t_bound_handler_2<t_town_list_window, t_scroll
 DATA_CHS_1_1(UNACCOUNTED)
 t_bitmap_layer_cache g_small_town_marker; // Initial value unavailable.
 
-// confidence:C; dyninit-global; owner-conf-C; map:60409
+// confidence:B; dyninit-global; owner-conf-B; map:60409
 DATA_CHS_1_1(0x00a18258)
 t_bitmap_group_cache g_town_list_bitmaps; // Initial value unavailable.
 
@@ -533,8 +533,8 @@ t_bitmap_group_cache g_town_list_bitmaps; // Initial value unavailable.
 DATA_CHS_1_1(0x00a18260)
 t_bitmap_group_cache g_small_town_list_bitmaps; // Initial value unavailable.
 
-// confidence:C; dyninit-global; owner-conf-C; map:60411
-DATA_CHS_1_1(0x00a18248)
+// name:A; map symbol; map:60411
+DATA_CHS_1_1(UNACCOUNTED)
 t_bitmap_layer_cache g_town_marker; // Initial value unavailable.
 
 namespace {
