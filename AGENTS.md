@@ -73,7 +73,7 @@ Planned: typed `this`-calls (an ECX=`this` call inside `C::m` must reach a metho
 - **`/Gr` in the 1.x builds only** (CHT, CHS, RU 1.0, and the campaign editor); 2.2 to Complete use
   the default convention. There, map `__cdecl` is release `__fastcall` (first two dword integral args in ECX/EDX,
   hidden return pointer first; callee pops the rest; modelled in `tools/sig.py`). Library code
-  (zlib, comm_library, CRT) stays cdecl. Ctors of classes with virtual bases take a hidden int
+  (comm_library, CRT) stays cdecl; zlib is `__fastcall` in every build, Complete included. Ctors of classes with virtual bases take a hidden int
   (extra `ret 4`).
 - **Inline COMDATs sit next to their first user** (debug: end of TU), possibly in a later TU if
   earlier ones inline every use. Hence `align.py`'s two passes: ordered DP, then unordered
