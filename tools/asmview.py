@@ -170,7 +170,7 @@ class View:
             src = paths.target_meta(target)["names_from"]
             seen = {r["rva"]: r["evidence"] for r in read_tsv(paths.maps(src, "asm-reviews.tsv"))}
             self.origin = {int(r["rva"], 16): f"{src} @{r['source_rva']} ({r['p']}): {seen.get(r['source_rva'], r['source_method'])}" for r in read_tsv(p)}
-            self.origin.update({x: re.sub(r"\([\d.]+\)", f"({self.cand[x][0][0]})", self.origin[y], count=1) for x, y in hint.items()})
+            self.origin.update({x: re.sub(r"\([\d.]+\)", f"({self.cand[x][0][0]})", self.origin[y], count=1) for x, y in hint.items() if y in self.origin})
         self.static = {int(r["rva"], 16): r["sema"] for r in read_tsv(paths.work(target, "dyninit.tsv")) if r["role"] != "global"}
         p = paths.work(target, "statics.tsv")                # roles found by carry.py in builds without exact static-init pairs
         for r in read_tsv(p) if os.path.exists(p) else ():
