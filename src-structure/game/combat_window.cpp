@@ -630,8 +630,8 @@ static void place_terrain(
     // Body unavailable.
 }
 
-// confidence:A; read; fastcall, one terrain type: fills a 9-entry array from the 12-byte table at 8eade0 and returns the entry for the terrain, whose low bit create_battlefield puts into bit 5 (texture) of a tile; map:67264
-VA_CHS_1_1(0x005ff1e0, 0x36)
+// name:A; map symbol; map:67264
+VA_CHS_1_1(UNACCOUNTED, UNKNOWN_SIZE)
 static int get_preferred_texture(t_terrain_type arg_0)
 {
     // Body unavailable.
@@ -702,8 +702,8 @@ static void place_alternate_texture(t_battlefield_terrain_map& arg_0)
     // Body unavailable.
 }
 
-// name:A; map symbol; map:67272
-VA_CHS_1_1(UNACCOUNTED, UNKNOWN_SIZE)
+// confidence:A; read; fills a 9-entry array from the 12-byte table at 8eade0 with the third field of each row and returns the entry for the terrain. create_battlefield 1feaf0 calls it where place_alternate_texture is expanded: for 15 in 100 of the tiles, and puts the low bit into bit 5 (texture). In the map it follows place_alternate_texture; get_preferred_texture follows place_terrain 1ff300 (67263), which has the second field expanded; map:67272
+VA_CHS_1_1(0x005ff1e0, 0x36)
 static int get_alternate_texture(t_terrain_type arg_0)
 {
     // Body unavailable.

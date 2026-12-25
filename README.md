@@ -23,7 +23,7 @@ leaked debug-build linker map (Oct 2002). Applies to IDA or Ghidra. Not a decomp
 
 **Complete DVD, English 3.0WoW** (`complete-3.0`)
 - `heroes4.exe` sha256: `2eb82f32ab744ad7c272e32a950adcef3f20d8ab27572023f1084fd6519f61f2`
-- All 24,611 functions decided: 24,586 named (A 5,427 · B 12,439 · C 6,720), 20 are parts of other functions, 5 are undecided.
+- All 24,611 functions decided: 24,586 named (A 5,428 · B 12,438 · C 6,720), 20 are parts of other functions, 5 are undecided.
   Names were carried from Simplified Chinese 1.1 through the builds between them (B, C); the 6,240 functions that this left open
   or in doubt were read one by one
 - 2,687 vftables (A 1,795 · B 892), 9,858 RTTI descriptors (A)
