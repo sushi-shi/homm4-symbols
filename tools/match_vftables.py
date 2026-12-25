@@ -3,13 +3,13 @@
 
 usage: match_vftables.py <target_id>
 reads  symbols/symbols.tsv, work/<target>/features/vftables.tsv
-writes work/<target>/vftables.tsv: map_id, map_name, rva, nslots, map_nslots, how
+writes work/<target>/vftables.tsv: map_id, map_name, rva, nslots, map_nslots, how (name or order)
 
-Pairing is per class: exact normalized name first, then remaining vftables of the
-same class in address order (both .rdata layouts follow link order). Slot counts are
-bounds on both sides (map: gap to the next symbol; target: scan until a non-code
-pointer, which can run into adjacent tables), so the emitted slot list is clamped to
-the smaller count.
+Pairing is per class: exact normalized name first, then what is left if both sides have
+equally many: a slot count that only one of each has, then address order (both .rdata
+layouts follow link order). Slot counts are bounds on both sides (map: gap to the next
+symbol; target: scan until a non-code pointer, which can run into adjacent tables), so the
+emitted slot list is clamped to the smaller count.
 """
 import collections
 import csv
@@ -41,6 +41,11 @@ def read_tsv(path):
         return list(csv.DictReader(f, delimiter="\t"))
 
 
+def similar(m, t):
+    """Whether the slot counts allow the pair: a release may have a few functions more or less."""
+    return abs(m["nslots"] - t["n"]) <= max(2, t["n"] // 4)
+
+
 def main(target):
     syms = read_tsv(paths.symbols("symbols.tsv"))
     mvft = [s for s in syms if s["mangled"].startswith("??_7")]
@@ -62,30 +67,31 @@ def main(target):
     pairs = []
     for cls, tl in tby.items():
         ml = list(mby.get(cls, []))
-        # 1. exact normalized names
+        # 1. exact normalized names; of several tables, one that holds much more or less is another one
         mnames = collections.defaultdict(list)
         for m in ml:
             mnames[norm(m["mangled"])].append(m)
         rest_t = []
         for t in tl:
-            c = mnames.get(norm(t["map_name"]))
-            if c and len(c) == 1 and len(tl) == len(ml):
+            c = mnames.get(norm(t["map_name"])) if t["map_name"] else None
+            if c and len(c) == 1 and c[0] in ml and (len(tl) == 1 or similar(c[0], t)):
                 pairs.append((c[0], t, "name"))
                 ml.remove(c[0])
             else:
                 rest_t.append(t)
-        # 2. order within class, slot counts must match
-        if rest_t and len(rest_t) == len(ml):
-            for m, t in zip(ml, rest_t):
-                if abs(m["nslots"] - t["n"]) <= max(2, t["n"] // 4) or m is ml[-1]:
-                    pairs.append((m, t, "order"))
-        elif rest_t:
-            # counts differ: pair by unique slot count only
-            for t in rest_t:
-                c = [m for m in ml if m["nslots"] == t["n"]]
-                if len(c) == 1:
-                    pairs.append((c[0], t, "nslots"))
-                    ml.remove(c[0])
+        # 2. as many tables left on both sides: a slot count that only one of each has, then the order.
+        # Unequal numbers mean that a table was added or removed, and nothing tells which.
+        if len(rest_t) != len(ml):
+            continue
+        for t in list(rest_t):
+            same = [m for m in ml if m["nslots"] == t["n"]]
+            if len(same) == 1 and sum(o["n"] == t["n"] for o in rest_t) == 1:
+                pairs.append((same[0], t, "order"))
+                ml.remove(same[0])
+                rest_t.remove(t)
+        for m, t in zip(ml, rest_t):
+            if similar(m, t) or m is ml[-1]:
+                pairs.append((m, t, "order"))
 
     with open(paths.work(target, "vftables.tsv"), "w") as f:
         f.write("map_id\tmap_name\trva\tnslots\tmap_nslots\thow\tobj\tslots\n")

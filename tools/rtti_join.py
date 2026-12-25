@@ -108,7 +108,7 @@ def unique_pairs(symbols, candidates, prefix="??_R"):
         rows = next(iter(addresses.values()))
         if len({(r["size"], r["method"]) for r in rows}) != 1:
             continue
-        row = dict(rows[0], map_id=maps[name][0]["id"], tier="A")
+        row = dict(rows[0], map_id=maps[name][0]["id"], tier=max(r.get("tier", "A") for r in rows))
         row["evidence"] = " | ".join(sorted({r["evidence"] for r in rows}))
         possible.append(row)
     aliases = collections.Counter(r["rva"] for r in possible)
@@ -155,8 +155,8 @@ def join(target):
     reader = RTTIReader(image, pe.OPTIONAL_HEADER.ImageBase, sections, types)
     candidates = []
 
-    def add(name, rva, size, method, evidence):
-        candidates.append(dict(name=name, rva=rva, size=size, method=method, evidence=evidence))
+    def add(name, rva, size, method, evidence, tier="A"):
+        candidates.append(dict(name=name, rva=rva, size=size, method=method, evidence=evidence, tier=tier))
 
     for td in sorted(types):
         try:
@@ -166,8 +166,6 @@ def join(target):
         add("??_R0" + name[1:] + "@8", td, size, "rtti-type-name", f"type-name={name};td={td:x};validated-header")
 
     for vft in read_tsv(paths.work(target, "vftables.tsv")):
-        if vft["how"] != "name":
-            continue  # ordered vftable pairing alone is not an exact COL identity
         rva = int(vft["rva"], 16)
         try:
             h = reader.hierarchy(rva)
@@ -184,7 +182,9 @@ def join(target):
         evidence = (f"type-name={h['name']};vft={rva:x};col={h['col']:x};td={h['td']:x};"
                     f"chd={h['chd']:x};offset={h['offset']};cdOffset={h['cd_offset']};validated-hierarchy")
         body = h["name"][4:]
-        add("??_R4" + vft["map_name"][4:], h["col"], 20, "rtti-col-pointer", evidence)
+        # The locator is as certain as the name of its vftable; the other records name themselves.
+        add("??_R4" + vft["map_name"][4:], h["col"], 20, "rtti-col-pointer", evidence,
+            "A" if vft["how"] == "name" else "B")
         add("??_R3" + body + "8", h["chd"], 16, "rtti-hierarchy-pointer", evidence)
         add("??_R2" + body + "8", h["array"], 4 * len(h["entries"]), "rtti-base-array-pointer", evidence)
         for entry in h["entries"]:
